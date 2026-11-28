@@ -108,5 +108,27 @@
   "tpa": 0,
   "ftm": 1,
   "fta": 2
+ },
+ {
+  "event_id": "401920917",
+  "date": "2026-11-28",
+  "opponent": "Eastern Illinois Panthers",
+  "home": false,
+  "result": "W",
+  "score": "72-68",
+  "min": 15,
+  "pts": 5,
+  "reb": 4,
+  "ast": 0,
+  "stl": 0,
+  "blk": 3,
+  "to": 1,
+  "pf": 3,
+  "fgm": 2,
+  "fga": 5,
+  "tpm": 0,
+  "tpa": 0,
+  "ftm": 1,
+  "fta": 4
  }
 ]

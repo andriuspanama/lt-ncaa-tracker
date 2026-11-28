@@ -1,6 +1,6 @@
 {
  "updated": "2026-11-28",
- "newest": "2026-11-27",
+ "newest": "2026-11-28",
  "players": {
   "motiejus-krivas": {
    "gp": 8,
@@ -357,13 +357,13 @@
    "new": []
   },
   "modestas-babraitis": {
-   "gp": 1,
+   "gp": 2,
    "records": {},
    "counts": {},
    "new": []
   },
   "armandas-bancevicius": {
-   "gp": 8,
+   "gp": 9,
    "records": {
     "pts": {
      "v": 9,
@@ -373,10 +373,10 @@
      "home": true
     },
     "reb": {
-     "v": 4,
-     "date": "2026-11-13",
-     "eid": "401926732",
-     "opp": "Champion Christian Tigers",
+     "v": 6,
+     "date": "2026-11-28",
+     "eid": "401926734",
+     "opp": "Kentucky Christian Knights",
      "home": true
     },
     "ast": {
@@ -483,7 +483,7 @@
    ]
   },
   "gabrielius-bubnys": {
-   "gp": 5,
+   "gp": 6,
    "records": {
     "pts": {
      "v": 10,
@@ -525,7 +525,7 @@
    "new": []
   },
   "matas-buteliauskas": {
-   "gp": 6,
+   "gp": 7,
    "records": {
     "pts": {
      "v": 14,
@@ -574,7 +574,7 @@
    "new": []
   },
   "dovydas-butka": {
-   "gp": 7,
+   "gp": 8,
    "records": {
     "pts": {
      "v": 22,
@@ -592,9 +592,9 @@
     },
     "ast": {
      "v": 3,
-     "date": "2026-11-08",
-     "eid": "401902277",
-     "opp": "Butler Bulldogs",
+     "date": "2026-11-28",
+     "eid": "401929172",
+     "opp": "North Texas Mean Green",
      "home": true
     },
     "stl": {
@@ -620,19 +620,11 @@
     }
    },
    "counts": {
-    "dd": 1,
+    "dd": 2,
     "p20": 1,
     "s3": 1
    },
-   "new": [
-    {
-     "stat": "pts",
-     "v": 22,
-     "prev": 18,
-     "date": "2026-11-27",
-     "opp": "Drake Bulldogs"
-    }
-   ]
+   "new": []
   },
   "emilis-butkus": {
    "gp": 1,
@@ -1632,7 +1624,7 @@
    "new": []
   },
   "nikas-stuknys": {
-   "gp": 8,
+   "gp": 9,
    "records": {
     "pts": {
      "v": 9,
@@ -1649,10 +1641,10 @@
      "home": true
     },
     "ast": {
-     "v": 7,
-     "date": "2026-11-23",
-     "eid": "401921210",
-     "opp": "Temple Owls",
+     "v": 8,
+     "date": "2026-11-28",
+     "eid": "401926734",
+     "opp": "Kentucky Christian Knights",
      "home": true
     },
     "stl": {
@@ -1674,15 +1666,15 @@
    "new": [
     {
      "stat": "ast",
-     "v": 7,
-     "prev": 6,
-     "date": "2026-11-23",
-     "opp": "Temple Owls"
+     "v": 8,
+     "prev": 7,
+     "date": "2026-11-28",
+     "opp": "Kentucky Christian Knights"
     }
    ]
   },
   "arminas-vilkas": {
-   "gp": 8,
+   "gp": 9,
    "records": {
     "pts": {
      "v": 20,
@@ -1723,15 +1715,7 @@
    "counts": {
     "p20": 1
    },
-   "new": [
-    {
-     "stat": "pts",
-     "v": 20,
-     "prev": 16,
-     "date": "2026-11-23",
-     "opp": "Temple Owls"
-    }
-   ]
+   "new": []
   },
   "matas-vokietaitis": {
    "gp": 8,
@@ -1834,7 +1818,7 @@
    "new": []
   },
   "mykolas-ivanauskas": {
-   "gp": 5,
+   "gp": 6,
    "records": {
     "pts": {
      "v": 12,
@@ -1865,15 +1849,25 @@
      "home": true
     },
     "blk": {
-     "v": 2,
-     "date": "2026-11-05",
-     "eid": "401920913",
-     "opp": "Tulsa Golden Hurricane",
+     "v": 3,
+     "date": "2026-11-28",
+     "eid": "401920917",
+     "opp": "Eastern Illinois Panthers",
      "home": false
     }
    },
-   "counts": {},
-   "new": []
+   "counts": {
+    "b3": 1
+   },
+   "new": [
+    {
+     "stat": "blk",
+     "v": 3,
+     "prev": 2,
+     "date": "2026-11-28",
+     "opp": "Eastern Illinois Panthers"
+    }
+   ]
   },
   "ernas-valauskas": {
    "gp": 7,

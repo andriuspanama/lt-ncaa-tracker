@@ -152,5 +152,27 @@
   "tpa": 3,
   "ftm": 0,
   "fta": 3
+ },
+ {
+  "event_id": "401929172",
+  "date": "2026-11-28",
+  "opponent": "North Texas Mean Green",
+  "home": true,
+  "result": "W",
+  "score": "84-71",
+  "min": 35,
+  "pts": 17,
+  "reb": 11,
+  "ast": 3,
+  "stl": 0,
+  "blk": 0,
+  "to": 0,
+  "pf": 2,
+  "fgm": 5,
+  "fga": 5,
+  "tpm": 0,
+  "tpa": 0,
+  "ftm": 7,
+  "fta": 9
  }
 ]

@@ -3041,9 +3041,9 @@
   "team": "Kansas City",
   "opponent": "Southeast Missouri State Redhawks",
   "home": true,
-  "state": "pre",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "91",
+  "against": "83",
   "opp_rank": null
  },
  {
@@ -3052,9 +3052,9 @@
   "team": "Northern Illinois Huskies",
   "opponent": "Eastern Illinois Panthers",
   "home": false,
-  "state": "pre",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "72",
+  "against": "68",
   "opp_rank": null
  },
  {
@@ -3063,9 +3063,9 @@
   "team": "UT Martin",
   "opponent": "Kentucky Christian Knights",
   "home": true,
-  "state": "pre",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "108",
+  "against": "65",
   "opp_rank": null
  },
  {
@@ -3074,9 +3074,9 @@
   "team": "Boise State",
   "opponent": "North Texas Mean Green",
   "home": true,
-  "state": "pre",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "84",
+  "against": "71",
   "opp_rank": null
  },
  {
@@ -3084,10 +3084,10 @@
   "date": "2026-11-28T20:30Z",
   "team": "Buffalo",
   "opponent": "Towson Tigers",
-  "home": true,
-  "state": "pre",
-  "for": null,
-  "against": null,
+  "home": false,
+  "state": "post",
+  "for": "69",
+  "against": "73",
   "opp_rank": null
  },
  {
@@ -3096,9 +3096,9 @@
   "team": "Utah Valley",
   "opponent": "San José State Spartans",
   "home": true,
-  "state": "pre",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "66",
+  "against": "81",
   "opp_rank": null
  },
  {
@@ -3107,7 +3107,7 @@
   "team": "VMI Keydets",
   "opponent": "Richmond Spiders",
   "home": false,
-  "state": "pre",
+  "state": "in",
   "for": null,
   "against": null,
   "opp_rank": null
@@ -3586,17 +3586,6 @@
   "opp_rank": null
  },
  {
-  "event_id": "401921011",
-  "date": "2026-12-05T05:00Z",
-  "team": "Kansas City",
-  "opponent": "Duquesne Dukes",
-  "home": false,
-  "state": "pre",
-  "for": null,
-  "against": null,
-  "opp_rank": null
- },
- {
   "event_id": "401906809",
   "date": "2026-12-05T17:00Z",
   "team": "Arizona State Sun Devils",
@@ -3652,17 +3641,6 @@
   "opp_rank": null
  },
  {
-  "event_id": "401911042",
-  "date": "2026-12-05T19:00Z",
-  "team": "Buffalo",
-  "opponent": "Miami (OH) RedHawks",
-  "home": true,
-  "state": "pre",
-  "for": null,
-  "against": null,
-  "opp_rank": null
- },
- {
   "event_id": "401920744",
   "date": "2026-12-05T19:00Z",
   "team": "Campbell",
@@ -3679,17 +3657,6 @@
   "team": "Georgia State",
   "opponent": "UL Monroe Warhawks",
   "home": false,
-  "state": "pre",
-  "for": null,
-  "against": null,
-  "opp_rank": null
- },
- {
-  "event_id": "401911823",
-  "date": "2026-12-05T19:00Z",
-  "team": "Mercer",
-  "opponent": "Wofford Terriers",
-  "home": true,
   "state": "pre",
   "for": null,
   "against": null,
@@ -3784,10 +3751,32 @@
   "opp_rank": null
  },
  {
+  "event_id": "401911823",
+  "date": "2026-12-05T21:00Z",
+  "team": "Mercer",
+  "opponent": "Wofford Terriers",
+  "home": true,
+  "state": "pre",
+  "for": null,
+  "against": null,
+  "opp_rank": null
+ },
+ {
   "event_id": "401917382",
   "date": "2026-12-05T21:00Z",
   "team": "Utah Valley",
   "opponent": "Sacramento State Hornets",
+  "home": true,
+  "state": "pre",
+  "for": null,
+  "against": null,
+  "opp_rank": null
+ },
+ {
+  "event_id": "401911042",
+  "date": "2026-12-05T22:00Z",
+  "team": "Buffalo",
+  "opponent": "Miami (OH) RedHawks",
   "home": true,
   "state": "pre",
   "for": null,
@@ -3832,6 +3821,17 @@
   "date": "2026-12-06T00:00Z",
   "team": "Boise State",
   "opponent": "Wichita State Shockers",
+  "home": false,
+  "state": "pre",
+  "for": null,
+  "against": null,
+  "opp_rank": null
+ },
+ {
+  "event_id": "401921011",
+  "date": "2026-12-06T00:00Z",
+  "team": "Kansas City",
+  "opponent": "Duquesne Dukes",
   "home": false,
   "state": "pre",
   "for": null,
