@@ -3084,7 +3084,7 @@
   "date": "2026-11-28T20:30Z",
   "team": "Buffalo",
   "opponent": "Towson Tigers",
-  "home": false,
+  "home": true,
   "state": "pre",
   "for": null,
   "against": null,
