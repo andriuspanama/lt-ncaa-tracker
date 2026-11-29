@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28",
+ "updated": "2026-11-29",
  "newest": "2026-11-28",
  "players": {
   "motiejus-krivas": {
@@ -226,14 +226,14 @@
    "new": []
   },
   "paulius-narvilas": {
-   "gp": 8,
+   "gp": 9,
    "records": {
     "pts": {
-     "v": 10,
-     "date": "2026-11-24",
-     "eid": "401923395",
-     "opp": "Southern Indiana Screaming Eagles",
-     "home": true
+     "v": 17,
+     "date": "2026-11-28",
+     "eid": "401911242",
+     "opp": "Richmond Spiders",
+     "home": false
     },
     "reb": {
      "v": 10,
@@ -244,10 +244,10 @@
     },
     "ast": {
      "v": 2,
-     "date": "2026-11-21",
-     "eid": "401911394",
-     "opp": "Gardner-Webb Runnin' Bulldogs",
-     "home": true
+     "date": "2026-11-28",
+     "eid": "401911242",
+     "opp": "Richmond Spiders",
+     "home": false
     },
     "stl": {
      "v": 2,
@@ -262,10 +262,25 @@
      "eid": "401911394",
      "opp": "Gardner-Webb Runnin' Bulldogs",
      "home": true
+    },
+    "tpm": {
+     "v": 1,
+     "date": "2026-11-28",
+     "eid": "401911242",
+     "opp": "Richmond Spiders",
+     "home": false
     }
    },
    "counts": {},
-   "new": []
+   "new": [
+    {
+     "stat": "pts",
+     "v": 17,
+     "prev": 10,
+     "date": "2026-11-28",
+     "opp": "Richmond Spiders"
+    }
+   ]
   },
   "liutauras-lelevicius": {
    "gp": 7,
@@ -828,7 +843,7 @@
    "new": []
   },
   "dominykas-daubaris": {
-   "gp": 5,
+   "gp": 6,
    "records": {
     "pts": {
      "v": 9,
@@ -868,7 +883,7 @@
    },
    "counts": {
     "b3": 1,
-    "s3": 1
+    "s3": 2
    },
    "new": []
   },
@@ -918,7 +933,7 @@
    "new": []
   },
   "nojus-indrusaitis": {
-   "gp": 7,
+   "gp": 8,
    "records": {
     "pts": {
      "v": 30,
@@ -948,6 +963,13 @@
      "opp": "Utah Tech Trailblazers",
      "home": true
     },
+    "blk": {
+     "v": 1,
+     "date": "2026-11-28",
+     "eid": "401916308",
+     "opp": "Minnesota Golden Gophers",
+     "home": false
+    },
     "tpm": {
      "v": 6,
      "date": "2026-11-04",
@@ -961,15 +983,7 @@
     "p30": 1,
     "t3": 4
    },
-   "new": [
-    {
-     "stat": "ast",
-     "v": 5,
-     "prev": 3,
-     "date": "2026-11-23",
-     "opp": "Alabama State Hornets"
-    }
-   ]
+   "new": []
   },
   "dovydas-jencius": {
    "gp": 1,

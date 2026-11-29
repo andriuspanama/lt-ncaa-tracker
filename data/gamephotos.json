@@ -175,6 +175,28 @@
     "link": "http://www.espn.com/ncb/recap?gameId=401921715",
     "player": "motiejus-krivas"
    }
+  ],
+  "401921718": [
+   {
+    "url": "https://a.espncdn.com/photo/2026/1128/r1752284_1296x729_16-9.jpg",
+    "caption": "Matas Vokietaitis had a bounce-back game to help Texas to the Rady Children's Invitational title. Matas Vokietaitis [1296x729]",
+    "credit": "Karl Anderson/Imagn Images",
+    "w": 1296,
+    "h": 729,
+    "link": "https://www.espn.com/mens-college-basketball/story/_/id/50575102/feast-week-matchups-analysis",
+    "player": "matas-vokietaitis"
+   }
+  ],
+  "401906869": [
+   {
+    "url": "https://a.espncdn.com/photo/2026/1128/r1752284_1296x729_16-9.jpg",
+    "caption": "Matas Vokietaitis had a bounce-back game to help Texas to the Rady Children's Invitational title. Matas Vokietaitis [1296x729]",
+    "credit": "Karl Anderson/Imagn Images",
+    "w": 1296,
+    "h": 729,
+    "link": "https://www.espn.com/mens-college-basketball/story/_/id/50575102/feast-week-matchups-analysis",
+    "player": "matas-vokietaitis"
+   }
   ]
  },
  "checked": {
@@ -363,31 +385,33 @@
   "401922023": "2026-11-28",
   "401929359": "2026-11-28",
   "401920709": "2026-11-28",
-  "401921715": "2026-11-28",
-  "401921669": "2026-11-28",
-  "401921670": "2026-11-28",
-  "401929406": "2026-11-28",
-  "401920067": "2026-11-28",
-  "401928850": "2026-11-28",
-  "401920237": "2026-11-28",
-  "401921108": "2026-11-28",
-  "401920076": "2026-11-28",
-  "401924897": "2026-11-28",
-  "401921703": "2026-11-28",
-  "401921674": "2026-11-28",
-  "401920529": "2026-11-28",
-  "401906869": "2026-11-28",
-  "401917547": "2026-11-28",
-  "401929407": "2026-11-28",
-  "401911212": "2026-11-28",
-  "401920533": "2026-11-28",
-  "401927366": "2026-11-28",
-  "401921718": "2026-11-28",
-  "401920436": "2026-11-28",
-  "401926734": "2026-11-28",
-  "401911032": "2026-11-28",
-  "401929172": "2026-11-28",
-  "401920917": "2026-11-28"
+  "401921715": "2026-11-29",
+  "401921669": "2026-11-29",
+  "401921670": "2026-11-29",
+  "401929406": "2026-11-29",
+  "401920067": "2026-11-29",
+  "401928850": "2026-11-29",
+  "401920237": "2026-11-29",
+  "401921108": "2026-11-29",
+  "401920076": "2026-11-29",
+  "401924897": "2026-11-29",
+  "401921703": "2026-11-29",
+  "401921674": "2026-11-29",
+  "401920529": "2026-11-29",
+  "401906869": "2026-11-29",
+  "401917547": "2026-11-29",
+  "401929407": "2026-11-29",
+  "401911212": "2026-11-29",
+  "401920533": "2026-11-29",
+  "401927366": "2026-11-29",
+  "401921718": "2026-11-29",
+  "401920436": "2026-11-29",
+  "401926734": "2026-11-29",
+  "401911032": "2026-11-29",
+  "401929172": "2026-11-29",
+  "401920917": "2026-11-29",
+  "401911242": "2026-11-29",
+  "401916308": "2026-11-29"
  },
  "videos": {
   "401920692": [
@@ -626,6 +650,16 @@
     "thumb": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1125/bcab3801-58c2-4aa9-a24d-613a9ded2d0a/bcab3801-58c2-4aa9-a24d-613a9ded2d0a.jpg",
     "src": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1125/bcab3801-58c2-4aa9-a24d-613a9ded2d0a/bcab3801-58c2-4aa9-a24d-613a9ded2d0a.mp4",
     "link": "https://www.espn.com/video/clip/_/id/50599105/ernas-valauskas-1-bucket"
+   }
+  ],
+  "401911242": [
+   {
+    "player": "paulius-narvilas",
+    "headline": "Paulius Narvilas somehow gets the and-1 to fall",
+    "duration": 15,
+    "thumb": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1129/0e450d24-cda8-49b0-a6ba-b6bc65c44efe/0e450d24-cda8-49b0-a6ba-b6bc65c44efe.jpg",
+    "src": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1129/0e450d24-cda8-49b0-a6ba-b6bc65c44efe/0e450d24-cda8-49b0-a6ba-b6bc65c44efe.mp4",
+    "link": "https://www.espn.com/video/clip/_/id/50627343/paulius-narvilas-somehow-gets-1-fall"
    }
   ]
  },

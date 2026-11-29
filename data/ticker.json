@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28",
+ "updated": "2026-11-29",
  "items": [
   {
    "id": "matas-vokietaitis",
@@ -82,6 +82,22 @@
    "gs": 16.4
   },
   {
+   "id": "paulius-narvilas",
+   "name": "Paulius Narvilas",
+   "team": "VMI Keydets",
+   "date": "2026-11-28",
+   "opp": "Richmond Spiders",
+   "home": false,
+   "res": "L",
+   "score": "87-89",
+   "pts": 17,
+   "reb": 4,
+   "ast": 2,
+   "stl": 0,
+   "blk": 0,
+   "gs": 15.0
+  },
+  {
    "id": "gabrielius-bubnys",
    "name": "Gabrielius Bubnys",
    "team": "UT Martin",
@@ -114,6 +130,22 @@
    "gs": 6.7
   },
   {
+   "id": "dominykas-daubaris",
+   "name": "Dominykas Daubaris",
+   "team": "California",
+   "date": "2026-11-28",
+   "opp": "Minnesota Golden Gophers",
+   "home": false,
+   "res": "W",
+   "score": "66-54",
+   "pts": 6,
+   "reb": 0,
+   "ast": 0,
+   "stl": 3,
+   "blk": 0,
+   "gs": 6.3
+  },
+  {
    "id": "nikas-stuknys",
    "name": "Nikas Stuknys",
    "team": "UT Martin",
@@ -128,38 +160,6 @@
    "stl": 1,
    "blk": 0,
    "gs": 5.6
-  },
-  {
-   "id": "regimantas-ciunys",
-   "name": "Regimantas Ciunys",
-   "team": "UMBC",
-   "date": "2026-11-27",
-   "opp": "George Washington Revolutionaries",
-   "home": false,
-   "res": "L",
-   "score": "51-91",
-   "pts": 6,
-   "reb": 4,
-   "ast": 0,
-   "stl": 0,
-   "blk": 0,
-   "gs": 4.3
-  },
-  {
-   "id": "mantas-juzenas",
-   "name": "Mantas Juzėnas",
-   "team": "Saint Mary's",
-   "date": "2026-11-27",
-   "opp": "Texas Longhorns",
-   "home": true,
-   "res": "L",
-   "score": "73-76",
-   "pts": 8,
-   "reb": 1,
-   "ast": 2,
-   "stl": 1,
-   "blk": 1,
-   "gs": 3.8
   }
  ]
 }

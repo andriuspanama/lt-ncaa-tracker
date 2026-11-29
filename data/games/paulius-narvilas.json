@@ -174,5 +174,27 @@
   "tpa": 3,
   "ftm": 6,
   "fta": 8
+ },
+ {
+  "event_id": "401911242",
+  "date": "2026-11-28",
+  "opponent": "Richmond Spiders",
+  "home": false,
+  "result": "L",
+  "score": "87-89",
+  "min": 28,
+  "pts": 17,
+  "reb": 4,
+  "ast": 2,
+  "stl": 0,
+  "blk": 0,
+  "to": 0,
+  "pf": 2,
+  "fgm": 7,
+  "fga": 10,
+  "tpm": 1,
+  "tpa": 2,
+  "ftm": 2,
+  "fta": 3
  }
 ]

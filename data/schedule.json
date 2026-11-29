@@ -3107,9 +3107,9 @@
   "team": "VMI Keydets",
   "opponent": "Richmond Spiders",
   "home": false,
-  "state": "in",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "87",
+  "against": "89",
   "opp_rank": null
  },
  {
@@ -3118,9 +3118,9 @@
   "team": "Portland State",
   "opponent": "Southern Illinois Salukis",
   "home": false,
-  "state": "pre",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "85",
+  "against": "80",
   "opp_rank": null
  },
  {
@@ -3129,9 +3129,9 @@
   "team": "California",
   "opponent": "Minnesota Golden Gophers",
   "home": false,
-  "state": "pre",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "66",
+  "against": "54",
   "opp_rank": null
  },
  {
