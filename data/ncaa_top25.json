@@ -14,7 +14,7 @@
     "cat": "fgp",
     "label": "Metimų iš žaidimo taiklumas (FG%)",
     "value": 72.36841917037964,
-    "rank": 23
+    "rank": 24
    }
   ]
  },
@@ -43,8 +43,8 @@
     14.0
    ],
    [
-    "William Berg",
-    13.0
+    "Ivan Juric",
+    13.375
    ]
   ],
   "apg": [
@@ -63,15 +63,15 @@
   ],
   "spg": [
    [
-    "Tayden Owens",
-    6.0
-   ],
-   [
     "Tyler Shephard",
     5.0
    ],
    [
     "Jamir Smith",
+    5.0
+   ],
+   [
+    "Dontrell Johnson",
     5.0
    ]
   ],
@@ -119,15 +119,15 @@
   ],
   "ftp": [
    [
-    "Justin Begg",
-    100.0
-   ],
-   [
     "Ethan Roberts",
     100.0
    ],
    [
     "Rob Dix",
+    100.0
+   ],
+   [
+    "Lorenzo Sparks",
     100.0
    ]
   ]
