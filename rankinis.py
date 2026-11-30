@@ -1,10 +1,32 @@
 """Rankiniu būdu pridėtos nuorodos: data/rungtynes.txt → data/rankinis.json ir data/media.json.
-Priimami tik oficialūs kanalai (ALLOWED). Paleidžiama iš fetch_media.py."""
+Priimami tik oficialūs kanalai (konferencijos ir koledžai). Paleidžiama iš fetch_media.py."""
 import json, re, requests
 
 TXT, OUT, MEDIA = "data/rungtynes.txt", "data/rankinis.json", "data/media.json"
-ALLOWED = {"big 12 conference", "acc digital network", "ncaa march madness", "march madness",
-           "sec", "southeastern conference", "atlantic 10 conference"}
+# visų Division I konferencijų ir oficialių transliuotojų kanalų pavadinimai
+CONFS = """acc digital network|atlantic coast conference|big 12 conference|big 12|sec|southeastern conference|big ten|big ten conference|big east|big east conference
+|american conference|american athletic conference|atlantic 10|atlantic 10 conference|mountain west|mountain west conference|west coast conference|wcc|pac 12|pac 12 conference
+|missouri valley conference|sun belt|sun belt conference|conference usa|mid american conference|mac|coastal athletic association|caa|caa sports|big west|big west conference
+|western athletic conference|wac|united athletic conference|the summit league|summit league|horizon league|ivy league|maac|metro atlantic athletic conference|southern conference|socon
+|southland conference|ohio valley conference|ovc|big south|big south conference|big sky|big sky conference|america east|america east conference|asun|asun conference|atlantic sun conference
+|patriot league|northeast conference|nec|meac|swac|ncaa march madness|march madness|ncaa|flocollege"""
+ALLOWED = {c.strip() for c in CONFS.split("|")}
+
+def key(s): return re.sub(r"[^a-z0-9]+", " ", (s or "").lower().replace("'", "")).strip()
+
+def school_channels():
+    """Koledžų kanalai: „UT Martin Skyhawks“, „UT Martin Athletics“, „Skyhawks Athletics“ ir pan."""
+    out = set()
+    for full, t in load("data/conferences.json", {}).get("teams", {}).items():
+        f, loc = key(full), key(t.get("location"))
+        mascot = f[len(loc):].strip() if loc and f.startswith(loc + " ") else ""
+        for base in (f, loc, mascot):
+            if base: out |= {base + " athletics", base + " sports"}
+        if mascot: out.add(f)
+        if loc: out |= {loc + " mens basketball", loc + " basketball"}
+    return out
+
+def official(name): return key(name) in ALLOWED or key(name) in school_channels()
 
 def load(p, d):
     try: return json.load(open(p, encoding="utf-8"))
@@ -38,7 +60,7 @@ def run(evs, vmap, order):
         if not info:
             try: j = oembed(vid)
             except Exception as ex: print("Rankinis: nepavyko patikrinti", vid, str(ex)[:60]); continue
-            if j.get("author_name", "").strip().lower() not in ALLOWED:
+            if not official(j.get("author_name")):
                 print("Rankinis: praleista, ne oficialus kanalas:", vid, j.get("author_name")); continue
             info = {"kind": "yt", "id": vid, "title": j.get("title", "")[:160], "ch": j["author_name"], "manual": True}
         info["eid"] = find_event(info["title"], evs, vmap, order) or info.get("eid")
