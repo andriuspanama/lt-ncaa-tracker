@@ -15,11 +15,34 @@ const rk=r=>r?`<span class="rk">#${r}</span>`:'';
 const CATS=[['pts','TAŠKAI','tšk.'],['reb','ATKOVOTI','atk.'],['ast','PERDAVIMAI','perd.'],['stl','PERIMTI','perim.'],['blk','BLOKAI','blok.']];
 const S={players:[],byId:{},sched:[],photos:{photos:{}},res:[],rows:[],evDate:{},day:null,week:null,f:''};
 
+const media=eid=>((S.media&&S.media.events)||{})[eid]||{};
+const short=n=>{const w=String(n).split(' ');return w.length>1?w[0][0]+'. '+w.slice(1).join(' '):n};
+/* Rungtynių kortelė: rezultatų lentelė, lietuviai, veiksmų juosta (Boxscore · Pilnos rungtynės · Highlights) ir grotuvas */
 function resCard(r){
-  return `<div class="rc ${esc(r.result)}"><div class="m">${teamLogo(r.team,'tl xs')}${esc(r.team)}${confChip(r.team)}</div>
-  <div class="sc"><span class="${r.result==='W'?'w':'l'}">${esc(r.result||'?')}</span> ${sc(r)} ${r.home?'prieš':'@'} ${esc(r.opp||'?')}${oppChip(r.opp)||rk(r.rank)}</div>
-  <div class="mt">Žaidė lietuvių: ${r.pl.length} · kartu pelnė ${r.pl.reduce((t,p)=>t+p.pts,0)} tšk. <button class="bx" data-e="${esc(r.eid)}">Boxscore</button></div>
-  <div class="who">${r.pl.map(p=>`<div><a href="players/${esc(p.id)}.html" style="color:var(--ac);text-decoration:none"><b>${esc(p.name)}</b></a> ${p.pts} PTS · ${p.reb} REB · ${p.ast} AST · ${p.min} min</div>`).join('')}</div></div>`}
+  const m=media(r.eid),win=r.result==='W',fo=r.for,ag=r.against,has=fo!=null&&ag!=null;
+  const chips=r.pl.map(p=>{const pp=S.byId[p.id]||{id:p.id,name:p.name,team:r.team};
+    return `<a class="pch" href="players/${esc(p.id)}.html">${avatar(pp,'sm')}<span class="pcn"><b>${esc(short(p.name))}</b><i>${p.pts} tšk. · ${p.reb} atk. · ${p.ast} perd.</i></span></a>`}).join('');
+  const tab=(k,ic,l,s)=>`<button type="button" class="gt mv" data-k="${k}">${ic}<span class="long">${l}</span><span class="short">${s}</span></button>`;
+  return `<article class="gc ${win?'W':'L'}" data-e="${esc(r.eid)}">
+   <div class="gc-meta">${win?'PERGALĖ':'PRALAIMĖJIMAS'} · ${r.home?'NAMUOSE':'IŠVYKOJE'}</div>
+   <div class="gc-b"><div class="gc-t"><span class="gc-n">${teamLogo(r.team,'tl')}<b>${esc(r.team)}</b>${confChip(r.team)}</span><span class="gc-s${win?' w':''}">${has?esc(fo):sc(r)}</span></div>
+   <div class="gc-t op"><span class="gc-n">${teamLogo(r.opp,'tl')}<span>${esc(r.opp||'?')}</span>${oppChip(r.opp)||rk(r.rank)}</span>${has?`<span class="gc-s${win?'':' w'}">${esc(ag)}</span>`:''}</div></div>
+   <div class="gc-who">${chips}</div>
+   <div class="gc-act"><button type="button" class="gt bx" data-e="${esc(r.eid)}">📋<span class="long">Boxscore</span><span class="short">Boxscore</span></button>${m.full?tab('full','<i class="yt">▶</i>','Pilnos rungtynės','Pilnos'):''}${m.hl?tab('hl','⚡','Highlights','Highlights'):''}</div>
+   <div class="gc-pl" hidden></div></article>`}
+/* grotuvas kortelės viduje: YouTube (nocookie) arba ESPN video; nieko nesiunčiama ir nesaugoma */
+function openPlayer(card,k){
+  const m=media(card.dataset.e)[k==='full'?'full':'hl'];if(!m)return;
+  const box=card.querySelector('.gc-pl'),same=!box.hidden&&box.dataset.k===k;
+  document.querySelectorAll('.gc-pl').forEach(b=>{b.hidden=true;b.innerHTML='';b.dataset.k=''});document.querySelectorAll('.gt.mv.on').forEach(b=>b.classList.remove('on'));
+  if(same)return;
+  card.querySelector(`.mv[data-k="${k}"]`).classList.add('on');box.dataset.k=k;box.hidden=false;
+  const cap=(t,l,u)=>`<div class="vcap"><span>${esc(t)}</span><a href="${esc(l)}" target="_blank" rel="noopener">${u} ↗</a></div>`;
+  if(m.kind==='yt')box.innerHTML=`<div class="vwrap"><iframe src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(m.id)}?autoplay=1&rel=0&playsinline=1" title="${esc(m.title)}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>`+cap((m.ch?m.ch+' · ':'')+m.title,'https://www.youtube.com/watch?v='+m.id,'YouTube');
+  else if(m.src)box.innerHTML=`<div class="vwrap"><video controls autoplay playsinline src="${esc(m.src)}"${m.thumb?` poster="${esc(m.thumb)}"`:''}></video></div>`+cap(m.title,m.link||'#','ESPN');
+  else box.innerHTML=`<a class="vwrap vlink" href="${esc(m.link||'#')}" target="_blank" rel="noopener">${m.thumb?`<img src="${esc(m.thumb)}" alt="" referrerpolicy="no-referrer">`:''}<span class="pbtn">▶</span><span class="vtag">ESPN · žiūrėti</span></a>`+cap(m.title,m.link||'#','ESPN');
+  box.scrollIntoView({block:'nearest',behavior:'smooth'});
+}
 function upCard(g){
   const ltp=S.players.filter(p=>p.team===g.team);
   return `<div class="rc"><div class="m">${teamLogo(g.team,'tl xs')}${esc(g.team)}${confChip(g.team)} · ${g.home?'namuose':'išvykoje'}</div>
@@ -116,7 +139,7 @@ function drawDay(){
   const res=S.res.filter(r=>r.date===day&&(!S.f||r.result===S.f));
   const up=S.sched.filter(g=>g.state!=='post'&&usDate(g.date)===day).sort((a,b)=>a.date.localeCompare(b.date));
   let h='';
-  if(res.length)h+=`<div class="dayh">Rezultatai · ${res.length}</div>`+res.map(resCard).join('');
+  if(res.length)h+=`<div class="dayh">Rezultatai · ${res.length}</div>`+`<div class="gcs">${res.map(resCard).join('')}</div>`;
   if(up.length&&!S.f)h+=`<div class="dayh">Dar nesužaista / artimiausios · ${up.length}</div>`+up.map(upCard).join('');
   $('#list').innerHTML=h||`<p class="empty">${S.f?'Pagal pasirinktą filtrą nieko nėra':'Šią dieną lietuvių komandų rungtynių nebuvo'}</p>`;
 }
@@ -134,13 +157,13 @@ function go(day){S.day=day;S.week=monday(day);drawWeek();drawDay()}
 (async()=>{
   await mediaReady;
   S.players=(await load('data/players.json'))?.players||[];S.players.forEach(p=>S.byId[p.id]=p);
-  S.sched=(await load('data/schedule.json'))||[];S.hero=(await load('data/hero.json'))||{};S.photos=(await load('data/gamephotos.json'))||{photos:{}};
+  S.sched=(await load('data/schedule.json'))||[];S.hero=(await load('data/hero.json'))||{};S.media=(await load('data/media.json'))||{events:{}};S.photos=(await load('data/gamephotos.json'))||{photos:{}};
   const stt=await load('data/stats.json');$('#upd').textContent=stt?.updated?`Atnaujinta: ${stt.updated}`:'';
   const files=await Promise.all(S.players.map(p=>load(`data/games/${p.id}.json`)));
-  const rank={},map={};S.sched.forEach(g=>rank[g.event_id+'|'+g.team]=g.opp_rank);
+  const rank={},fa={},map={};S.sched.forEach(g=>{rank[g.event_id+'|'+g.team]=g.opp_rank;fa[g.event_id+'|'+g.team]=[g.for,g.against]});
   S.players.forEach((p,i)=>(files[i]||[]).forEach(g=>{
     if(!(g.min>0))return;S.evDate[g.event_id]=g.date;S.rows.push({p,g,eid:g.event_id,gs:GS(g)});
-    const k=g.event_id+'|'+p.team;map[k]=map[k]||{eid:g.event_id,date:g.date,team:p.team,opp:g.opponent,home:g.home,result:g.result,score:g.score,rank:rank[k],pl:[]};
+    const k=g.event_id+'|'+p.team;map[k]=map[k]||{eid:g.event_id,date:g.date,team:p.team,opp:g.opponent,home:g.home,result:g.result,score:g.score,rank:rank[k],for:(fa[k]||[])[0],against:(fa[k]||[])[1],pl:[]};
     map[k].pl.push({id:p.id,name:p.name,pts:g.pts,reb:g.reb,ast:g.ast,min:g.min})}));
   S.res=Object.values(map).sort((a,b)=>b.date.localeCompare(a.date));
   /* pradinė diena: naujausia su rezultatais; jei nėra – artimiausia suplanuota */
@@ -149,6 +172,7 @@ function go(day){S.day=day;S.week=monday(day);drawWeek();drawDay()}
   $('#wdate').onchange=e=>{if(e.target.value)go(e.target.value)};
   $('.wcal').addEventListener('click',e=>{const i=$('#wdate');if(e.target!==i&&i.showPicker){try{i.showPicker()}catch(_){}}});
   document.querySelectorAll('#hf button').forEach(b=>b.onclick=()=>{S.f=b.dataset.f;document.querySelectorAll('#hf button').forEach(x=>x.classList.toggle('on',x===b));drawDay()});
+  $('#list').addEventListener('click',e=>{const b=e.target.closest('.mv');if(!b)return;e.preventDefault();openPlayer(b.closest('.gc'),b.dataset.k)});
   $('#hph').addEventListener('click',e=>{
     const a=e.target.closest('.vplay');if(!a||!a.dataset.src)return;e.preventDefault();
     const box=a.closest('.hph-img'),v=document.createElement('video');v.controls=true;v.autoplay=true;v.playsInline=true;v.src=a.dataset.src;if(a.dataset.poster)v.poster=a.dataset.poster;

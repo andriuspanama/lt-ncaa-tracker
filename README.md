@@ -52,3 +52,8 @@ Nėra oficialaus NCAA API; naudojami viešieji ESPN endpointai, jie gali pasikei
 ## Titulinio „Vakaro žaidėjas“ pasirinkimas
 1. ESPN video su žaidėju (jei yra) → 2. to vakaro nuotrauka, jei ji praeina kokybės patikrą (`photoScore` / `PHOTO_MIN` faile `home.js`) → 3. gera archyvinė nuotrauka su tuo žaidėju → 4. maketas iš ESPN portreto su 3 išsiskyrusiais rodikliais (galima parsisiųsti kaip PNG per „Dalintis“).
 Rankinis pakeitimas: `data/hero.json`, pvz. `{"2026-11-10": "poster"}` (visada maketas) arba `{"2026-11-10": {"photo": "https://...jpg", "caption": "..."}}` (tavo pasirinkta nuotrauka); `"photo"` išjungia video.
+
+## Rungtynių vaizdo įrašai (highlights ir pilnos rungtynės)
+- Kiekvienoje rezultatų kortelėje šalia „Boxscore“ atsiranda „Pilnos rungtynės“ ir „Highlights“, **tik jei vaizdo įrašas rastas**. Grotuvas atsidaro kortelės viduje (YouTube per `youtube-nocookie`, ESPN video – jei yra tiesioginė nuoroda, kitaip atveria ESPN). Niekas nesiunčiama ir nesaugoma, laikomos tik nuorodos (`data/media.json`).
+- `fetch_media.py` (workflow žingsnis): ESPN rungtynių highlights + YouTube kanalų RSS iš `data/yt_channels.json`. Vaizdo įrašas priskiriamas rungtynėms, jei pavadinime yra abi komandos (pagal `data/conferences.json` pavadinimus) ir jis paskelbtas po rungtynių pradžios per 14 d.
+- **Kanalai**: redaguok `data/yt_channels.json` – `kind: "full"` (pilnos rungtynės) arba `"highlights"` (konferencijų kanalai); pakanka `handle` (pvz. `"@BigTen"`) arba `channel_id`. YouTube RSS rodo tik paskutinius ~15 kanalo vaizdo įrašų, todėl workflow turi veikti pakankamai dažnai.

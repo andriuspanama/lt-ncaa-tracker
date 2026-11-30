@@ -404,3 +404,35 @@ body{position:relative}
 @media (max-width:430px){.wm b,.wm span{font-size:15px}.wm span{letter-spacing:.04em;margin-left:4px}.topbar .brand{gap:8px;padding-right:100px}.brand .lg.own .bl{height:46px!important}}
 @media (max-width:360px){.wm b,.wm span{font-size:13.5px}.topbar .brand{padding-right:96px}.tools{gap:6px}.tools .theme-btn,.tools .bell-btn{width:36px!important;height:36px!important}}
 @media (max-width:340px){.wm span{display:none}}
+
+/* ===== Rungtynių kortelės (Boxscore · Pilnos rungtynės · Highlights) ===== */
+.av.sm{width:34px;height:34px;font-size:11px;border-width:2px}
+.gcs{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,430px),1fr));gap:12px;margin-bottom:6px}
+.gc{position:relative;display:flex;flex-direction:column;gap:12px;padding:14px 16px 14px;border-radius:18px;border:1px solid var(--edge);border-left:4px solid var(--rd);background:linear-gradient(180deg,var(--glass),var(--glass2));min-width:0}
+[data-theme=light] .gc{background:var(--card)}
+.gc.W{border-left-color:var(--gr)}
+.gc-meta{font:700 10.5px var(--disp);letter-spacing:.16em;color:var(--rd)}.gc.W .gc-meta{color:var(--gr)}
+.gc-b{display:grid;gap:6px}
+.gc-t{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.gc-n{display:flex;align-items:center;gap:8px;flex-wrap:wrap;min-width:0;font-size:14px;color:var(--mu)}
+.gc-t:not(.op) .gc-n{font-size:17px;color:var(--tx)}.gc-t:not(.op) .gc-n b{font:700 17px var(--disp)}
+.gc-n .tl{flex:none}
+.gc-s{font:800 32px/1 "Barlow Condensed",sans-serif;color:var(--mu);min-width:44px;text-align:right}.gc-s.w{color:var(--tx)}
+.gc-who{display:flex;flex-wrap:wrap;gap:8px}
+.pch{display:flex;align-items:center;gap:8px;padding:5px 12px 5px 6px;border-radius:999px;background:var(--chip);border:1px solid var(--edge);color:var(--tx);text-decoration:none;min-width:0}
+.pch:hover{border-color:var(--ac)}
+.pcn{display:flex;flex-direction:column;line-height:1.2;min-width:0}.pcn b{font:600 13px var(--disp)}.pcn i{font-style:normal;font-size:11.5px;color:var(--mu)}
+.gc-act{display:flex;gap:6px}
+.gt{flex:1 1 0;min-width:0;min-height:44px;display:flex;align-items:center;justify-content:center;gap:7px;padding:0 10px;border-radius:12px;border:1px solid var(--edge);background:var(--glass);color:var(--tx);font:600 13px var(--disp);cursor:pointer;white-space:nowrap;transition:border-color .15s,background .15s}
+.gt:hover{border-color:var(--ac)}
+.gt.on{background:linear-gradient(135deg,var(--ac),#ffb36b);color:#1a0c00;border-color:transparent}
+.gt .yt{font-style:normal;color:#ff4d4d;font-size:12px}.gt.on .yt{color:#7a1500}
+.gt .short{display:none}
+.gc-pl{border-radius:14px;overflow:hidden;border:1px solid var(--edge);background:#000}
+.vwrap{position:relative;display:block;aspect-ratio:16/9;background:#000}
+.vwrap iframe,.vwrap video{position:absolute;inset:0;width:100%;height:100%;border:0;background:#000}
+.vlink img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.75}
+.vlink .pbtn{top:50%}
+.vcap{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:9px 12px;background:var(--card);font-size:12px;color:var(--mu)}
+.vcap span{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.vcap a{flex:none;color:var(--ac);text-decoration:none;font-weight:600}
+@media (max-width:480px){.gt .long{display:none}.gt .short{display:inline}.gt{padding:0 6px;font-size:12.5px;gap:5px}.gc{padding:12px 12px 12px}.gc-s{font-size:28px}}
