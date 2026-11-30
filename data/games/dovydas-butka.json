@@ -174,5 +174,27 @@
   "tpa": 0,
   "ftm": 7,
   "fta": 9
+ },
+ {
+  "event_id": "401925831",
+  "date": "2026-11-29",
+  "opponent": "North Dakota State Bison",
+  "home": true,
+  "result": "W",
+  "score": "97-73",
+  "min": 29,
+  "pts": 21,
+  "reb": 10,
+  "ast": 4,
+  "stl": 1,
+  "blk": 2,
+  "to": 2,
+  "pf": 1,
+  "fgm": 10,
+  "fga": 12,
+  "tpm": 0,
+  "tpa": 0,
+  "ftm": 1,
+  "fta": 3
  }
 ]

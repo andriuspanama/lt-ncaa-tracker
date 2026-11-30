@@ -1,21 +1,21 @@
 {
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "items": [
   {
-   "id": "matas-vokietaitis",
-   "name": "Matas Vokietaitis",
-   "team": "Texas",
-   "date": "2026-11-27",
-   "opp": "Saint Mary's Gaels",
-   "home": false,
+   "id": "dovydas-butka",
+   "name": "Dovydas Butka",
+   "team": "Boise State",
+   "date": "2026-11-29",
+   "opp": "North Dakota State Bison",
+   "home": true,
    "res": "W",
-   "score": "76-73",
-   "pts": 29,
-   "reb": 11,
-   "ast": 2,
-   "stl": 0,
-   "blk": 0,
-   "gs": 29.2
+   "score": "97-73",
+   "pts": 21,
+   "reb": 10,
+   "ast": 4,
+   "stl": 1,
+   "blk": 2,
+   "gs": 23.6
   },
   {
    "id": "dovydas-butka",
@@ -34,54 +34,6 @@
    "gs": 21.5
   },
   {
-   "id": "dovydas-butka",
-   "name": "Dovydas Butka",
-   "team": "Boise State",
-   "date": "2026-11-27",
-   "opp": "Drake Bulldogs",
-   "home": true,
-   "res": "W",
-   "score": "88-71",
-   "pts": 22,
-   "reb": 8,
-   "ast": 2,
-   "stl": 2,
-   "blk": 0,
-   "gs": 19.2
-  },
-  {
-   "id": "dominykas-pleta",
-   "name": "Dominykas Pleta",
-   "team": "Iowa State",
-   "date": "2026-11-27",
-   "opp": "St. John's Red Storm",
-   "home": false,
-   "res": "L",
-   "score": "75-80",
-   "pts": 15,
-   "reb": 6,
-   "ast": 3,
-   "stl": 3,
-   "blk": 1,
-   "gs": 17.3
-  },
-  {
-   "id": "vince-buzelis",
-   "name": "Vince Buzelis",
-   "team": "South Dakota",
-   "date": "2026-11-27",
-   "opp": "Clarke Pride",
-   "home": true,
-   "res": "W",
-   "score": "99-47",
-   "pts": 14,
-   "reb": 3,
-   "ast": 4,
-   "stl": 3,
-   "blk": 0,
-   "gs": 16.4
-  },
-  {
    "id": "paulius-narvilas",
    "name": "Paulius Narvilas",
    "team": "VMI Keydets",
@@ -96,6 +48,22 @@
    "stl": 0,
    "blk": 0,
    "gs": 15.0
+  },
+  {
+   "id": "ernas-valauskas",
+   "name": "Ernas Valauskas",
+   "team": "Dartmouth Big Green",
+   "date": "2026-11-29",
+   "opp": "App State Mountaineers",
+   "home": false,
+   "res": "L",
+   "score": "84-85",
+   "pts": 19,
+   "reb": 4,
+   "ast": 0,
+   "stl": 0,
+   "blk": 0,
+   "gs": 13.5
   },
   {
    "id": "gabrielius-bubnys",
@@ -160,6 +128,38 @@
    "stl": 1,
    "blk": 0,
    "gs": 5.6
+  },
+  {
+   "id": "petras-padegimas",
+   "name": "Petras Padegimas",
+   "team": "Mercer",
+   "date": "2026-11-29",
+   "opp": "Georgia Southern-East Georgia Golden Eagles",
+   "home": true,
+   "res": "W",
+   "score": "95-56",
+   "pts": 4,
+   "reb": 4,
+   "ast": 0,
+   "stl": 1,
+   "blk": 0,
+   "gs": 5.0
+  },
+  {
+   "id": "nojus-indrusaitis",
+   "name": "Nojus Indrušaitis",
+   "team": "California",
+   "date": "2026-11-28",
+   "opp": "Minnesota Golden Gophers",
+   "home": false,
+   "res": "W",
+   "score": "66-54",
+   "pts": 7,
+   "reb": 5,
+   "ast": 2,
+   "stl": 1,
+   "blk": 1,
+   "gs": 4.2
   }
  ]
 }

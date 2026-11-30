@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-29",
- "newest": "2026-11-28",
+ "updated": "2026-11-30",
+ "newest": "2026-11-29",
  "players": {
   "motiejus-krivas": {
    "gp": 8,
@@ -589,7 +589,7 @@
    "new": []
   },
   "dovydas-butka": {
-   "gp": 8,
+   "gp": 9,
    "records": {
     "pts": {
      "v": 22,
@@ -606,10 +606,10 @@
      "home": true
     },
     "ast": {
-     "v": 3,
-     "date": "2026-11-28",
-     "eid": "401929172",
-     "opp": "North Texas Mean Green",
+     "v": 4,
+     "date": "2026-11-29",
+     "eid": "401925831",
+     "opp": "North Dakota State Bison",
      "home": true
     },
     "stl": {
@@ -620,10 +620,10 @@
      "home": true
     },
     "blk": {
-     "v": 1,
-     "date": "2026-11-11",
-     "eid": "401928814",
-     "opp": "Oakland Golden Grizzlies",
+     "v": 2,
+     "date": "2026-11-29",
+     "eid": "401925831",
+     "opp": "North Dakota State Bison",
      "home": true
     },
     "tpm": {
@@ -635,8 +635,8 @@
     }
    },
    "counts": {
-    "dd": 2,
-    "p20": 1,
+    "dd": 3,
+    "p20": 2,
     "s3": 1
    },
    "new": []
@@ -724,7 +724,7 @@
    ]
   },
   "nedas-cholevinskas": {
-   "gp": 7,
+   "gp": 8,
    "records": {
     "pts": {
      "v": 8,
@@ -1104,7 +1104,7 @@
    "new": []
   },
   "domas-kauzonas": {
-   "gp": 5,
+   "gp": 6,
    "records": {
     "pts": {
      "v": 2,
@@ -1370,14 +1370,14 @@
    "new": []
   },
   "petras-padegimas": {
-   "gp": 7,
+   "gp": 8,
    "records": {
     "pts": {
-     "v": 2,
-     "date": "2026-11-24",
-     "eid": "401923262",
-     "opp": "Florida Atlantic Owls",
-     "home": false
+     "v": 4,
+     "date": "2026-11-29",
+     "eid": "401929389",
+     "opp": "Georgia Southern-East Georgia Golden Eagles",
+     "home": true
     },
     "reb": {
      "v": 5,
@@ -1388,9 +1388,9 @@
     },
     "stl": {
      "v": 1,
-     "date": "2026-11-02",
-     "eid": "401929384",
-     "opp": "Reinhardt Eagles",
+     "date": "2026-11-29",
+     "eid": "401929389",
+     "opp": "Georgia Southern-East Georgia Golden Eagles",
      "home": true
     },
     "blk": {
@@ -1405,7 +1405,7 @@
    "new": []
   },
   "rytis-petraitis": {
-   "gp": 4,
+   "gp": 5,
    "records": {
     "pts": {
      "v": 6,
@@ -1423,36 +1423,28 @@
     },
     "ast": {
      "v": 1,
-     "date": "2026-11-25",
-     "eid": "401924897",
-     "opp": "Mississippi Valley State Delta Devils",
+     "date": "2026-11-29",
+     "eid": "401924898",
+     "opp": "Utah State Aggies",
      "home": true
     },
     "stl": {
-     "v": 1,
-     "date": "2026-11-25",
-     "eid": "401924897",
-     "opp": "Mississippi Valley State Delta Devils",
+     "v": 2,
+     "date": "2026-11-29",
+     "eid": "401924898",
+     "opp": "Utah State Aggies",
      "home": true
     },
     "blk": {
      "v": 1,
-     "date": "2026-11-14",
-     "eid": "401917530",
-     "opp": "Santa Clara Broncos",
-     "home": false
+     "date": "2026-11-29",
+     "eid": "401924898",
+     "opp": "Utah State Aggies",
+     "home": true
     }
    },
    "counts": {},
-   "new": [
-    {
-     "stat": "reb",
-     "v": 8,
-     "prev": 5,
-     "date": "2026-11-25",
-     "opp": "Mississippi Valley State Delta Devils"
-    }
-   ]
+   "new": []
   },
   "dominykas-pleta": {
    "gp": 7,
@@ -1884,7 +1876,7 @@
    ]
   },
   "ernas-valauskas": {
-   "gp": 7,
+   "gp": 8,
    "records": {
     "pts": {
      "v": 24,
@@ -1922,19 +1914,27 @@
      "home": true
     },
     "tpm": {
-     "v": 4,
-     "date": "2026-11-04",
-     "eid": "401920232",
-     "opp": "Framingham State Rams",
-     "home": true
+     "v": 5,
+     "date": "2026-11-29",
+     "eid": "401920238",
+     "opp": "App State Mountaineers",
+     "home": false
     }
    },
    "counts": {
     "p20": 1,
-    "t3": 2,
+    "t3": 3,
     "ft": 1
    },
-   "new": []
+   "new": [
+    {
+     "stat": "tpm",
+     "v": 5,
+     "prev": 4,
+     "date": "2026-11-29",
+     "opp": "App State Mountaineers"
+    }
+   ]
   }
  }
 }

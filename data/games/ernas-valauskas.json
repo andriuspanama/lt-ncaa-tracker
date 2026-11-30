@@ -152,5 +152,27 @@
   "tpa": 4,
   "ftm": 2,
   "fta": 3
+ },
+ {
+  "event_id": "401920238",
+  "date": "2026-11-29",
+  "opponent": "App State Mountaineers",
+  "home": false,
+  "result": "L",
+  "score": "84-85",
+  "min": 21,
+  "pts": 19,
+  "reb": 4,
+  "ast": 0,
+  "stl": 0,
+  "blk": 0,
+  "to": 0,
+  "pf": 1,
+  "fgm": 7,
+  "fga": 13,
+  "tpm": 5,
+  "tpa": 8,
+  "ftm": 0,
+  "fta": 2
  }
 ]

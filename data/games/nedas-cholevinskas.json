@@ -152,5 +152,27 @@
   "tpa": 5,
   "ftm": 2,
   "fta": 2
+ },
+ {
+  "event_id": "401924745",
+  "date": "2026-11-29",
+  "opponent": "Yale Bulldogs",
+  "home": false,
+  "result": "L",
+  "score": "56-63",
+  "min": 8,
+  "pts": 3,
+  "reb": 1,
+  "ast": 0,
+  "stl": 0,
+  "blk": 0,
+  "to": 0,
+  "pf": 2,
+  "fgm": 1,
+  "fga": 3,
+  "tpm": 1,
+  "tpa": 3,
+  "ftm": 0,
+  "fta": 0
  }
 ]

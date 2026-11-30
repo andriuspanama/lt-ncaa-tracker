@@ -152,5 +152,27 @@
   "tpa": 1,
   "ftm": 0,
   "fta": 0
+ },
+ {
+  "event_id": "401929389",
+  "date": "2026-11-29",
+  "opponent": "Georgia Southern-East Georgia Golden Eagles",
+  "home": true,
+  "result": "W",
+  "score": "95-56",
+  "min": 10,
+  "pts": 4,
+  "reb": 4,
+  "ast": 0,
+  "stl": 1,
+  "blk": 0,
+  "to": 1,
+  "pf": 0,
+  "fgm": 1,
+  "fga": 2,
+  "tpm": 0,
+  "tpa": 1,
+  "ftm": 2,
+  "fta": 2
  }
 ]

@@ -374,22 +374,28 @@
   "401920076": "2026-11-29",
   "401924897": "2026-11-29",
   "401921703": "2026-11-29",
-  "401921674": "2026-11-29",
-  "401920529": "2026-11-29",
-  "401906869": "2026-11-29",
-  "401917547": "2026-11-29",
-  "401929407": "2026-11-29",
-  "401911212": "2026-11-29",
-  "401920533": "2026-11-29",
-  "401927366": "2026-11-29",
-  "401921718": "2026-11-29",
-  "401920436": "2026-11-29",
-  "401926734": "2026-11-29",
-  "401911032": "2026-11-29",
-  "401929172": "2026-11-29",
-  "401920917": "2026-11-29",
-  "401911242": "2026-11-29",
-  "401916308": "2026-11-29"
+  "401921674": "2026-11-30",
+  "401920529": "2026-11-30",
+  "401906869": "2026-11-30",
+  "401917547": "2026-11-30",
+  "401929407": "2026-11-30",
+  "401911212": "2026-11-30",
+  "401920533": "2026-11-30",
+  "401927366": "2026-11-30",
+  "401921718": "2026-11-30",
+  "401920436": "2026-11-30",
+  "401926734": "2026-11-30",
+  "401911032": "2026-11-30",
+  "401929172": "2026-11-30",
+  "401920917": "2026-11-30",
+  "401911242": "2026-11-30",
+  "401916308": "2026-11-30",
+  "401925831": "2026-11-30",
+  "401924745": "2026-11-30",
+  "401922049": "2026-11-30",
+  "401929389": "2026-11-30",
+  "401924898": "2026-11-30",
+  "401920238": "2026-11-30"
  },
  "videos": {
   "401920692": [
@@ -639,6 +645,34 @@
     "src": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1129/0e450d24-cda8-49b0-a6ba-b6bc65c44efe/0e450d24-cda8-49b0-a6ba-b6bc65c44efe.mp4",
     "link": "https://www.espn.com/video/clip/_/id/50627343/paulius-narvilas-somehow-gets-1-fall"
    }
+  ],
+  "401929389": [
+   {
+    "player": "petras-padegimas",
+    "headline": "Petras Padegimas slams it home with authority",
+    "duration": 16,
+    "thumb": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1129/489e8b2d-18f8-47f2-abd0-43c411d527e8/489e8b2d-18f8-47f2-abd0-43c411d527e8.jpg",
+    "src": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1129/489e8b2d-18f8-47f2-abd0-43c411d527e8/489e8b2d-18f8-47f2-abd0-43c411d527e8.mp4",
+    "link": "https://www.espn.com/video/clip/_/id/50636519/petras-padegimas-slams-home-authority"
+   }
+  ],
+  "401920238": [
+   {
+    "player": "ernas-valauskas",
+    "headline": "Ernas Valauskas drains trey vs. Appalachian St Mountaineers",
+    "duration": 15,
+    "thumb": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1129/da147182-1ca0-4872-910e-eb3e2feafec7/da147182-1ca0-4872-910e-eb3e2feafec7.jpg",
+    "src": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1129/da147182-1ca0-4872-910e-eb3e2feafec7/da147182-1ca0-4872-910e-eb3e2feafec7.mp4",
+    "link": "https://www.espn.com/video/clip/_/id/50636159/ernas-valauskas-drains-trey-vs-appalachian-st-mountaineers"
+   },
+   {
+    "player": "ernas-valauskas",
+    "headline": "Ernas Valauskas drills 3-point shot vs. Appalachian St Mountaineers",
+    "duration": 25,
+    "thumb": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1129/0d861b36-64a7-475f-be6e-cd5c3f206c76/0d861b36-64a7-475f-be6e-cd5c3f206c76.jpg",
+    "src": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1129/0d861b36-64a7-475f-be6e-cd5c3f206c76/0d861b36-64a7-475f-be6e-cd5c3f206c76.mp4",
+    "link": "https://www.espn.com/video/clip/_/id/50636262/ernas-valauskas-drills-3-point-shot-vs-appalachian-st-mountaineers"
+   }
   ]
  },
  "news": {
@@ -787,6 +821,13 @@
     "player": "matas-vokietaitis",
     "headline": "Vokietaitis has 29 points, 11 rebounds as No. 7 Texas beats Saint Mary's 76-73 to win Rady title",
     "link": "http://www.espn.com/ncb/recap?gameId=401921718"
+   }
+  ],
+  "401925831": [
+   {
+    "player": "dovydas-butka",
+    "headline": "Butka scores 21, Boise State beats North Dakota State 93-77 at Snake River Invitational",
+    "link": "http://www.espn.com/ncb/recap?gameId=401925831"
    }
   ]
  }

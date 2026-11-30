@@ -3140,9 +3140,9 @@
   "team": "Dartmouth Big Green",
   "opponent": "App State Mountaineers",
   "home": false,
-  "state": "pre",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "84",
+  "against": "85",
   "opp_rank": null
  },
  {
@@ -3151,9 +3151,9 @@
   "team": "Mercer",
   "opponent": "Georgia Southern-East Georgia Golden Eagles",
   "home": true,
-  "state": "pre",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "95",
+  "against": "56",
   "opp_rank": null
  },
  {
@@ -3162,9 +3162,9 @@
   "team": "New Mexico",
   "opponent": "Utah State Aggies",
   "home": true,
-  "state": "pre",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "77",
+  "against": "71",
   "opp_rank": null
  },
  {
@@ -3173,9 +3173,9 @@
   "team": "Quinnipiac",
   "opponent": "Yale Bulldogs",
   "home": false,
-  "state": "pre",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "56",
+  "against": "63",
   "opp_rank": null
  },
  {
@@ -3184,9 +3184,9 @@
   "team": "Longwood",
   "opponent": "Maryland Eastern Shore Hawks",
   "home": true,
-  "state": "pre",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "86",
+  "against": "68",
   "opp_rank": null
  },
  {
@@ -3195,9 +3195,9 @@
   "team": "Boise State",
   "opponent": "North Dakota State Bison",
   "home": true,
-  "state": "pre",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "97",
+  "against": "73",
   "opp_rank": null
  },
  {
@@ -3206,7 +3206,7 @@
   "team": "Lipscomb",
   "opponent": "Ohio State Buckeyes",
   "home": false,
-  "state": "pre",
+  "state": "in",
   "for": null,
   "against": null,
   "opp_rank": null

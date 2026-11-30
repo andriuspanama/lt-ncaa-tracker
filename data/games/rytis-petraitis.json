@@ -86,5 +86,27 @@
   "tpa": 0,
   "ftm": 0,
   "fta": 0
+ },
+ {
+  "event_id": "401924898",
+  "date": "2026-11-29",
+  "opponent": "Utah State Aggies",
+  "home": true,
+  "result": "W",
+  "score": "77-71",
+  "min": 16,
+  "pts": 2,
+  "reb": 2,
+  "ast": 1,
+  "stl": 2,
+  "blk": 1,
+  "to": 1,
+  "pf": 5,
+  "fgm": 1,
+  "fga": 2,
+  "tpm": 0,
+  "tpa": 0,
+  "ftm": 0,
+  "fta": 0
  }
 ]
