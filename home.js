@@ -21,12 +21,12 @@ const short=n=>{const w=String(n).split(' ');return w.length>1?w[0][0]+'. '+w.sl
 function resCard(r){
   const m=media(r.eid),win=r.result==='W',fo=r.for,ag=r.against,has=fo!=null&&ag!=null;
   const chips=r.pl.map(p=>{const pp=S.byId[p.id]||{id:p.id,name:p.name,team:r.team};
-    return `<a class="pch" href="players/${esc(p.id)}.html">${avatar(pp,'sm')}<span class="pcn"><b>${esc(short(p.name))}</b><i>${p.pts} tšk. · ${p.reb} atk. · ${p.ast} perd.</i></span></a>`}).join('');
+    return `<a class="pch" style="--tc:${teamColor(r.team)}" href="players/${esc(p.id)}.html">${avatar(pp,'sm')}<span class="pcn"><b>${esc(short(p.name))}</b>${[p.pts,p.reb,p.ast].filter(v=>v>=10).length>1?'<em>Double-double</em>':''}</span><span class="pst3">${[[p.pts,'tšk.'],[p.reb,'atk.'],[p.ast,'perd.']].map(([v,u])=>`<span><b>${v}</b><i>${u}</i></span>`).join('')}</span></a>`}).join('');
   const tab=(k,ic,l,s)=>`<button type="button" class="gt mv" data-k="${k}">${ic}<span class="long">${l}</span><span class="short">${s}</span></button>`;
   return `<article class="gc ${win?'W':'L'}" data-e="${esc(r.eid)}">
    <div class="gc-meta">${win?'PERGALĖ':'PRALAIMĖJIMAS'} · ${r.home?'NAMUOSE':'IŠVYKOJE'}</div>
    <div class="gc-b"><div class="gc-t"><span class="gc-n">${teamLogo(r.team,'tl')}<b>${esc(r.team)}</b>${confChip(r.team)}</span><span class="gc-s${win?' w':''}">${has?esc(fo):sc(r)}</span></div>
-   <div class="gc-t op"><span class="gc-n">${teamLogo(r.opp,'tl')}<span>${esc(r.opp||'?')}</span>${oppChip(r.opp)||rk(r.rank)}</span>${has?`<span class="gc-s${win?'':' w'}">${esc(ag)}</span>`:''}</div></div>
+   <div class="gc-t op"><span class="gc-n">${teamLogo(r.opp,'tl')}${teamLogo(r.opp,'tl')}<span>${esc(r.opp||'?')}</span>${oppChip(r.opp)||rk(r.rank)}</span>${has?`<span class="gc-s${win?'':' w'}">${esc(ag)}</span>`:''}</div></div>
    <div class="gc-who">${chips}</div>
    <div class="gc-act"><button type="button" class="gt bx" data-e="${esc(r.eid)}">📋<span class="long">Boxscore</span><span class="short">Boxscore</span></button>${m.full?tab('full','<i class="yt">▶</i>','Pilnos rungtynės','Pilnos'):''}${m.hl?tab('hl','⚡','Highlights','Highlights'):''}</div>
    <div class="gc-pl" hidden></div></article>`}
@@ -46,7 +46,7 @@ function openPlayer(card,k){
 function upCard(g){
   const ltp=S.players.filter(p=>p.team===g.team);
   return `<div class="rc"><div class="m">${teamLogo(g.team,'tl xs')}${esc(g.team)}${confChip(g.team)} · ${g.home?'namuose':'išvykoje'}</div>
-  <div class="sc">${lt(g.date,{hour:'2-digit',minute:'2-digit'})} · ${g.home?'prieš':'@'} ${esc(g.opponent)}${oppChip(g.opponent)||rk(g.opp_rank)}</div>
+  <div class="sc">${lt(g.date,{hour:'2-digit',minute:'2-digit'})} · ${g.home?'prieš':'@'} ${teamLogo(g.opponent,'tl xs')}${esc(g.opponent)}${oppChip(g.opponent)||rk(g.opp_rank)}</div>
   <div class="who">${ltp.map(p=>`<a href="players/${esc(p.id)}.html" style="color:var(--ac);text-decoration:none">${esc(p.name)}</a>`).join(' · ')}</div></div>`}
 
 /* ---- kuriais rodikliais žaidėjas išsiskyrė (3 ryškiausi) ---- */
@@ -136,7 +136,7 @@ function drawDay(){
   const day=S.day,rows=S.rows.filter(r=>r.g.date===day);
   $('#hph').innerHTML=heroHTML(rows);$('#hph').classList.toggle('empty',!rows.length);
   $('#cats').innerHTML=catsHTML(rows);$('#hero').classList.toggle('noday',!rows.length);
-  const res=S.res.filter(r=>r.date===day&&(!S.f||r.result===S.f));
+  const res=S.res.filter(r=>r.date===day&&(!S.f||(S.f==='V'?(media(r.eid).full||media(r.eid).hl):r.result===S.f)));
   const up=S.sched.filter(g=>g.state!=='post'&&usDate(g.date)===day).sort((a,b)=>a.date.localeCompare(b.date));
   let h='';
   if(res.length)h+=`<div class="dayh">Rezultatai · ${res.length}</div>`+`<div class="gcs">${res.map(resCard).join('')}</div>`;
@@ -178,5 +178,9 @@ function go(day){S.day=day;S.week=monday(day);drawWeek();drawDay()}
     const box=a.closest('.hph-img'),v=document.createElement('video');v.controls=true;v.autoplay=true;v.playsInline=true;v.src=a.dataset.src;if(a.dataset.poster)v.poster=a.dataset.poster;
     v.onerror=()=>{box.replaceChildren(a);$('#hph').classList.remove('playing');if(a.dataset.link)window.open(a.dataset.link,'_blank','noopener')};
     box.replaceChildren(v);$('#hph').classList.add('playing')});
+  let sx=null,sy=0;const L=$('#list');
+  L.addEventListener('touchstart',e=>{sx=e.touches[0].clientX;sy=e.touches[0].clientY},{passive:true});
+  L.addEventListener('touchend',e=>{if(sx==null)return;const dx=e.changedTouches[0].clientX-sx,dy=e.changedTouches[0].clientY-sy;sx=null;
+    if(Math.abs(dx)>90&&Math.abs(dx)>2*Math.abs(dy))go(addDays(S.day,dx<0?1:-1))},{passive:true});
   go(first);
 })();

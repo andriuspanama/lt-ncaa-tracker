@@ -6,7 +6,19 @@ window.NCAA={players:{}};
 window.FORM={players:{},hot:[],cold:[],tags:{},max_gp:0,eligible:0};
 window.REC={players:{}};
 window.CTX={teams:{},ap:{}};
-window.mediaReady=Promise.all([jl('data/teams.json'),jl('data/photos.json'),jl('data/ncaa_top25.json'),jl('data/conferences.json'),jl('data/rankings.json'),jl('data/form.json'),jl('data/records.json')]).then(function(r){window.FORM=r[5]&&r[5].players?r[5]:window.FORM;window.REC=r[6]&&r[6].players?r[6]:window.REC;window.TEAMS=r[0];window.PHOTOS=r[1];window.NCAA=r[2]&&r[2].players?r[2]:{players:{}};var tm=(r[3]&&r[3].teams)||{},cs={};Object.keys(tm).forEach(function(k){cs[tm[k].conf]=1});window.CTX={teams:Object.keys(cs).length>=3?tm:{},ap:(r[4]&&r[4].ap)||{}}});
+/* ESPN komandų logotipai (ir varžovams): tik nuorodos, įsimenamos naršyklėje parai */
+window.ESPNL={};
+window.lkey=function(n){return String(n||'').toLowerCase().replace(/[^a-z0-9]/g,'')};
+var espnLogos=new Promise(function(done){
+  var K='ltn-logos',old=null;try{old=JSON.parse(localStorage.getItem(K))}catch(e){}
+  if(old){window.ESPNL=old.m;if(Date.now()-old.t<864e5)return done()}
+  setTimeout(done,3500);
+  fetch('https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams?limit=500').then(function(r){return r.json()}).then(function(j){
+    var m={};j.sports[0].leagues[0].teams.forEach(function(x){var t=x.team,u=t.logos&&t.logos[0]&&t.logos[0].href;if(!u)return;
+      [t.location,t.shortDisplayName,t.displayName].forEach(function(n){if(n)m[window.lkey(n)]=u})});
+    window.ESPNL=m;try{localStorage.setItem(K,JSON.stringify({t:Date.now(),m:m}))}catch(e){}done()}).catch(done);
+});
+window.mediaReady=Promise.all([jl('data/teams.json'),jl('data/photos.json'),jl('data/ncaa_top25.json'),jl('data/conferences.json'),jl('data/rankings.json'),jl('data/form.json'),jl('data/records.json'),espnLogos]).then(function(r){window.FORM=r[5]&&r[5].players?r[5]:window.FORM;window.REC=r[6]&&r[6].players?r[6]:window.REC;window.TEAMS=r[0];window.PHOTOS=r[1];window.NCAA=r[2]&&r[2].players?r[2]:{players:{}};var tm=(r[3]&&r[3].teams)||{},cs={};Object.keys(tm).forEach(function(k){cs[tm[k].conf]=1});window.CTX={teams:Object.keys(cs).length>=3?tm:{},ap:(r[4]&&r[4].ap)||{}}});
 (function(){
   var e=function(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})};
 
@@ -31,7 +43,7 @@ window.mediaReady=Promise.all([jl('data/teams.json'),jl('data/photos.json'),jl('
   window.oppChip=function(name){var i=window.ctxInfo(name);if(!i)return '';
     return (i.rank?'<span class="rk">AP #'+i.rank+'</span>':'')+(i.conf?'<span class="cf'+(i.tier?' t-'+i.tier:'')+'"'+(i.tier?' title="'+TT[i.tier]+'"':'')+'>'+e(i.conf)+(i.tier?' · '+i.tier:'')+'</span>':'')};
   window.teamLogo=function(team,cls){
-    var t=window.TEAMS[team];if(!t||!t.logo_url)return '';
+    var t=window.TEAMS[team];if(!t||!t.logo_url){var u=window.ESPNL[window.lkey(team)];return u?'<img class="'+(cls||'tl')+'" src="'+e(u)+'" alt="" loading="lazy" onerror="this.remove()">':''}
     var src=t.file_page&&t.file_page.indexOf('/wiki/File:')>-1?t.file_page.replace('/wiki/File:','/wiki/Special:FilePath/')+'?width=120':t.logo_url;
     return '<img class="'+(cls||'tl')+'" src="'+e(src)+'" alt="'+e(team)+'" loading="lazy" onerror="this.remove()">';
   };

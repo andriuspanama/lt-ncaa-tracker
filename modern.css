@@ -436,3 +436,21 @@ body{position:relative}
 .vcap{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:9px 12px;background:var(--card);font-size:12px;color:var(--mu)}
 .vcap span{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.vcap a{flex:none;color:var(--ac);text-decoration:none;font-weight:600}
 @media (max-width:480px){.gt .long{display:none}.gt .short{display:inline}.gt{padding:0 6px;font-size:12.5px;gap:5px}.gc{padding:12px 12px 12px}.gc-s{font-size:28px}}
+
+/* žaidėjo eilutė: vardas kairėje, ryški statistika dešinėje */
+.gc-who{flex-direction:column;flex-wrap:nowrap}
+.pch{border-radius:14px;padding:8px 12px 8px 8px;gap:10px;background:linear-gradient(90deg,color-mix(in srgb,var(--tc,#27a7e6) 22%,var(--chip)),var(--chip) 65%)}
+.pch .pcn{flex:1}.pch .pcn b{font-size:15px;color:var(--tx)}.pcn em{font-style:normal;font-size:11px;font-weight:700;color:var(--ac)}
+.pst3{display:flex;flex:none}
+.pst3>span{display:flex;flex-direction:column;align-items:center;min-width:46px;border-left:1px solid var(--edge)}
+.pst3 b{font:800 24px/1 "Barlow Condensed",sans-serif;color:var(--tx);font-variant-numeric:tabular-nums}
+.pst3 i{font-style:normal;font-size:11px;font-weight:600;color:color-mix(in srgb,var(--tx) 75%,transparent)}
+.gc-t.op .gc-n{color:color-mix(in srgb,var(--tx) 78%,transparent)}
+img.tl.xs{width:18px;height:18px;object-fit:contain;vertical-align:-4px;margin-right:5px}
+.gc-n img.tl{width:26px;height:26px;object-fit:contain}
+.topbar .tabs{grid-template-columns:repeat(7,1fr)}
+@media (max-width:420px){.topbar .tabs a{font-size:8.5px}}
+.gate{max-width:360px;margin:40px auto;display:grid;gap:12px}
+.gate input,.gate button{min-height:48px;border-radius:12px;border:1px solid var(--line);font-size:16px;padding:0 14px;background:var(--card);color:var(--tx)}
+.gate button{background:var(--ac);color:#1a0c00;font-weight:700;cursor:pointer}
+.rg .gc-t .gc-n{color:var(--tx)}

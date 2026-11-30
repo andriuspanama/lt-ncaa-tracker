@@ -217,4 +217,5 @@ if __name__ == "__main__":
     out["updated"] = now.isoformat(timespec="seconds")
     json.dump(out, open(OUT, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     json.dump(ids, open(IDS, "w"), indent=1)
+    import rankinis; rankinis.run(evs, vmap, order)
     print(f"Baigta. Naujų ESPN highlights: {n_espn}, naujų YouTube: {n_yt}, rungtynių su media: {len(out['events'])}")
