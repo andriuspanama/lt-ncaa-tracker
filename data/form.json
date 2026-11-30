@@ -3,7 +3,7 @@
  "min_games": 10,
  "window": 5,
  "max_gp": 10,
- "eligible": 2,
+ "eligible": 3,
  "players": {
   "vince-buzelis": {
    "gp": 10,
@@ -90,6 +90,51 @@
     6,
     2
    ]
+  },
+  "titas-sargiunas": {
+   "gp": 10,
+   "season": {
+    "ppg": 9.8,
+    "mpg": 25.5,
+    "rpg": 3.4,
+    "apg": 2.1,
+    "imp": 5.9,
+    "fga": 8.3
+   },
+   "last5": {
+    "ppg": 8.2,
+    "mpg": 21.8,
+    "rpg": 3.2,
+    "apg": 1.8,
+    "imp": 5.2,
+    "fga": 6.8
+   },
+   "prev": {
+    "ppg": 11.4,
+    "mpg": 29.2,
+    "rpg": 3.6,
+    "apg": 2.4,
+    "imp": 6.6,
+    "fga": 9.8
+   },
+   "d_imp": -0.7,
+   "d_ppg": -1.6,
+   "d_mpg": -3.7,
+   "tags": [
+    "role_down"
+   ],
+   "spark": [
+    12,
+    6,
+    12,
+    17,
+    10,
+    12,
+    13,
+    7,
+    0,
+    9
+   ]
   }
  },
  "hot": [],
@@ -99,7 +144,9 @@
  "tags": {
   "progress": [],
   "best": [],
-  "role_down": [],
+  "role_down": [
+   "titas-sargiunas"
+  ],
   "minutes_up": []
  }
 }

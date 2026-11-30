@@ -3206,9 +3206,9 @@
   "team": "Lipscomb",
   "opponent": "Ohio State Buckeyes",
   "home": false,
-  "state": "in",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "71",
+  "against": "93",
   "opp_rank": null
  },
  {

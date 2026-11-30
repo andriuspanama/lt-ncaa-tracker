@@ -6,7 +6,7 @@
     "cat": "ppg",
     "label": "Taškai per rungtynes",
     "value": 26.571428,
-    "rank": 6
+    "rank": 7
    }
   ],
   "motiejus-krivas": [
@@ -14,7 +14,7 @@
     "cat": "fgp",
     "label": "Metimų iš žaidimo taiklumas (FG%)",
     "value": 72.36841917037964,
-    "rank": 24
+    "rank": 23
    }
   ]
  },
@@ -25,12 +25,12 @@
     35.0
    ],
    [
-    "Troy Santos",
+    "Jaylon Seymour",
     30.0
    ],
    [
-    "Dior Johnson",
-    27.625
+    "Troy Santos",
+    30.0
    ]
   ],
   "rpg": [
@@ -119,15 +119,15 @@
   ],
   "ftp": [
    [
-    "Ethan Roberts",
-    100.0
-   ],
-   [
     "Rob Dix",
     100.0
    ],
    [
     "Lorenzo Sparks",
+    100.0
+   ],
+   [
+    "Donovan Cooks",
     100.0
    ]
   ]

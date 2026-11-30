@@ -1499,7 +1499,7 @@
    ]
   },
   "titas-sargiunas": {
-   "gp": 9,
+   "gp": 10,
    "records": {
     "pts": {
      "v": 17,
@@ -1509,10 +1509,10 @@
      "home": true
     },
     "reb": {
-     "v": 5,
-     "date": "2026-11-14",
-     "eid": "401920705",
-     "opp": "Western Carolina Catamounts",
+     "v": 6,
+     "date": "2026-11-29",
+     "eid": "401916320",
+     "opp": "Ohio State Buckeyes",
      "home": false
     },
     "ast": {
@@ -1524,17 +1524,17 @@
     },
     "stl": {
      "v": 1,
-     "date": "2026-11-20",
-     "eid": "401920707",
-     "opp": "Alabama A&M Bulldogs",
+     "date": "2026-11-29",
+     "eid": "401916320",
+     "opp": "Ohio State Buckeyes",
      "home": false
     },
     "blk": {
      "v": 1,
-     "date": "2026-11-07",
-     "eid": "401920703",
-     "opp": "SIU Edwardsville Cougars",
-     "home": true
+     "date": "2026-11-29",
+     "eid": "401916320",
+     "opp": "Ohio State Buckeyes",
+     "home": false
     },
     "tpm": {
      "v": 3,

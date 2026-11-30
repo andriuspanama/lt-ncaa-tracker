@@ -196,5 +196,27 @@
   "tpa": 3,
   "ftm": 0,
   "fta": 0
+ },
+ {
+  "event_id": "401916320",
+  "date": "2026-11-29",
+  "opponent": "Ohio State Buckeyes",
+  "home": false,
+  "result": "L",
+  "score": "71-93",
+  "min": 26,
+  "pts": 9,
+  "reb": 6,
+  "ast": 4,
+  "stl": 1,
+  "blk": 1,
+  "to": 4,
+  "pf": 4,
+  "fgm": 4,
+  "fga": 9,
+  "tpm": 1,
+  "tpa": 5,
+  "ftm": 0,
+  "fta": 0
  }
 ]

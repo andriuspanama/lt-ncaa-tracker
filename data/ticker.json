@@ -114,6 +114,22 @@
    "gs": 6.3
   },
   {
+   "id": "titas-sargiunas",
+   "name": "Titas Sargiūnas",
+   "team": "Lipscomb",
+   "date": "2026-11-29",
+   "opp": "Ohio State Buckeyes",
+   "home": false,
+   "res": "L",
+   "score": "71-93",
+   "pts": 9,
+   "reb": 6,
+   "ast": 4,
+   "stl": 1,
+   "blk": 1,
+   "gs": 6.2
+  },
+  {
    "id": "nikas-stuknys",
    "name": "Nikas Stuknys",
    "team": "UT Martin",
@@ -144,22 +160,6 @@
    "stl": 1,
    "blk": 0,
    "gs": 5.0
-  },
-  {
-   "id": "nojus-indrusaitis",
-   "name": "Nojus Indrušaitis",
-   "team": "California",
-   "date": "2026-11-28",
-   "opp": "Minnesota Golden Gophers",
-   "home": false,
-   "res": "W",
-   "score": "66-54",
-   "pts": 7,
-   "reb": 5,
-   "ast": 2,
-   "stl": 1,
-   "blk": 1,
-   "gs": 4.2
   }
  ]
 }
