@@ -1,0 +1,45 @@
+{
+ "events": {
+  "401921715": {
+   "hl": {
+    "kind": "espn",
+    "title": "Ole Miss Rebels vs. Arizona Wildcats: Game Highlights",
+    "thumb": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1125/9d7909f5-732e-4dd8-90e2-59d23cfad7fd/9d7909f5-732e-4dd8-90e2-59d23cfad7fd.jpg",
+    "src": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1125/9d7909f5-732e-4dd8-90e2-59d23cfad7fd/9d7909f5-732e-4dd8-90e2-59d23cfad7fd.mp4",
+    "link": "https://www.espn.com/video/clip/_/id/50597712/game-highlights",
+    "dur": 81
+   }
+  },
+  "401926734": {
+   "hl": {
+    "kind": "espn",
+    "title": "Kentucky Christian Knights vs. UT Martin Skyhawks: Game Highlights",
+    "thumb": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1128/80cf466d-f520-4bb2-bebb-c6a07fbade27/80cf466d-f520-4bb2-bebb-c6a07fbade27.jpg",
+    "src": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1128/80cf466d-f520-4bb2-bebb-c6a07fbade27/80cf466d-f520-4bb2-bebb-c6a07fbade27.mp4",
+    "link": "https://www.espn.com/video/clip/_/id/50625238/game-highlights",
+    "dur": 84
+   }
+  },
+  "401929389": {
+   "hl": {
+    "kind": "espn",
+    "title": "Georgia Southern-East Georgia Golden Eagles vs. Mercer Bears: Game Highlights",
+    "thumb": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1129/92f3acc0-67a7-44b6-8efa-5c9a95c5dd60/92f3acc0-67a7-44b6-8efa-5c9a95c5dd60.jpg",
+    "src": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1129/92f3acc0-67a7-44b6-8efa-5c9a95c5dd60/92f3acc0-67a7-44b6-8efa-5c9a95c5dd60.mp4",
+    "link": "https://www.espn.com/video/clip/_/id/50637006/game-highlights",
+    "dur": 83
+   }
+  },
+  "401922049": {
+   "hl": {
+    "kind": "espn",
+    "title": "Maryland-Eastern Shore Hawks vs. Longwood Lancers: Game Highlights",
+    "thumb": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1129/bee0264a-9818-461b-b86a-351c23145560/bee0264a-9818-461b-b86a-351c23145560.jpg",
+    "src": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1129/bee0264a-9818-461b-b86a-351c23145560/bee0264a-9818-461b-b86a-351c23145560.mp4",
+    "link": "https://www.espn.com/video/clip/_/id/50637930/game-highlights",
+    "dur": 82
+   }
+  }
+ },
+ "updated": "2026-11-30T13:13:05+00:00"
+}
