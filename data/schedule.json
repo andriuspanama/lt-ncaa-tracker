@@ -3352,7 +3352,7 @@
   "state": "pre",
   "for": null,
   "against": null,
-  "opp_rank": 25
+  "opp_rank": 7
  },
  {
   "event_id": "401929177",
@@ -3374,7 +3374,7 @@
   "state": "pre",
   "for": null,
   "against": null,
-  "opp_rank": 16
+  "opp_rank": 13
  },
  {
   "event_id": "401917554",
@@ -3605,7 +3605,7 @@
   "state": "pre",
   "for": null,
   "against": null,
-  "opp_rank": 13
+  "opp_rank": 15
  },
  {
   "event_id": "401909538",
@@ -3957,7 +3957,7 @@
   "state": "pre",
   "for": null,
   "against": null,
-  "opp_rank": 14
+  "opp_rank": 12
  },
  {
   "event_id": "401926204",
@@ -4224,17 +4224,6 @@
   "opp_rank": null
  },
  {
-  "event_id": "401917569",
-  "date": "2026-12-12T05:00Z",
-  "team": "Utah Valley",
-  "opponent": "Pacific Tigers",
-  "home": false,
-  "state": "pre",
-  "for": null,
-  "against": null,
-  "opp_rank": null
- },
- {
   "event_id": "401920313",
   "date": "2026-12-12T17:00Z",
   "team": "Florida Gators",
@@ -4466,6 +4455,17 @@
   "opp_rank": null
  },
  {
+  "event_id": "401917569",
+  "date": "2026-12-12T22:00Z",
+  "team": "Utah Valley",
+  "opponent": "Pacific Tigers",
+  "home": false,
+  "state": "pre",
+  "for": null,
+  "against": null,
+  "opp_rank": null
+ },
+ {
   "event_id": "401906872",
   "date": "2026-12-12T22:30Z",
   "team": "Texas",
@@ -4474,7 +4474,7 @@
   "state": "pre",
   "for": null,
   "against": null,
-  "opp_rank": 17
+  "opp_rank": 20
  },
  {
   "event_id": "401909549",
@@ -4595,7 +4595,7 @@
   "state": "pre",
   "for": null,
   "against": null,
-  "opp_rank": 16
+  "opp_rank": 13
  },
  {
   "event_id": "401926110",
@@ -4771,7 +4771,7 @@
   "state": "pre",
   "for": null,
   "against": null,
-  "opp_rank": 24
+  "opp_rank": null
  },
  {
   "event_id": "401920437",
@@ -4815,7 +4815,7 @@
   "state": "pre",
   "for": null,
   "against": null,
-  "opp_rank": null
+  "opp_rank": 25
  },
  {
   "event_id": "401928851",
@@ -4980,7 +4980,7 @@
   "state": "pre",
   "for": null,
   "against": null,
-  "opp_rank": 6
+  "opp_rank": 14
  },
  {
   "event_id": "401920714",
@@ -5288,7 +5288,7 @@
   "state": "pre",
   "for": null,
   "against": null,
-  "opp_rank": 8
+  "opp_rank": 6
  },
  {
   "event_id": "401929451",
@@ -5442,7 +5442,7 @@
   "state": "pre",
   "for": null,
   "against": null,
-  "opp_rank": 18
+  "opp_rank": 22
  },
  {
   "event_id": "401929173",
@@ -5959,7 +5959,7 @@
   "state": "pre",
   "for": null,
   "against": null,
-  "opp_rank": 16
+  "opp_rank": 13
  },
  {
   "event_id": "401921018",
@@ -5992,7 +5992,7 @@
   "state": "pre",
   "for": null,
   "against": null,
-  "opp_rank": 20
+  "opp_rank": 17
  },
  {
   "event_id": "401913434",
@@ -6080,7 +6080,7 @@
   "state": "pre",
   "for": null,
   "against": null,
-  "opp_rank": 7
+  "opp_rank": 5
  },
  {
   "event_id": "401902310",
@@ -6124,7 +6124,7 @@
   "state": "pre",
   "for": null,
   "against": null,
-  "opp_rank": 8
+  "opp_rank": 6
  },
  {
   "event_id": "401911537",
@@ -6146,7 +6146,7 @@
   "state": "pre",
   "for": null,
   "against": null,
-  "opp_rank": 19
+  "opp_rank": 21
  },
  {
   "event_id": "401922770",
@@ -6641,7 +6641,7 @@
   "state": "pre",
   "for": null,
   "against": null,
-  "opp_rank": 14
+  "opp_rank": 12
  },
  {
   "event_id": "401922785",
@@ -6674,7 +6674,7 @@
   "state": "pre",
   "for": null,
   "against": null,
-  "opp_rank": null
+  "opp_rank": 23
  },
  {
   "event_id": "401913279",
@@ -6696,7 +6696,7 @@
   "state": "pre",
   "for": null,
   "against": null,
-  "opp_rank": 12
+  "opp_rank": 10
  },
  {
   "event_id": "401927233",
@@ -7048,7 +7048,7 @@
   "state": "pre",
   "for": null,
   "against": null,
-  "opp_rank": 14
+  "opp_rank": 12
  },
  {
   "event_id": "401902334",
@@ -7070,7 +7070,7 @@
   "state": "pre",
   "for": null,
   "against": null,
-  "opp_rank": 5
+  "opp_rank": 9
  },
  {
   "event_id": "401922794",
@@ -7081,7 +7081,7 @@
   "state": "pre",
   "for": null,
   "against": null,
-  "opp_rank": 19
+  "opp_rank": 21
  },
  {
   "event_id": "401922794",
@@ -7092,7 +7092,7 @@
   "state": "pre",
   "for": null,
   "against": null,
-  "opp_rank": 8
+  "opp_rank": 6
  },
  {
   "event_id": "401924902",
@@ -7147,7 +7147,7 @@
   "state": "pre",
   "for": null,
   "against": null,
-  "opp_rank": 25
+  "opp_rank": 7
  },
  {
   "event_id": "401927237",
@@ -7466,7 +7466,7 @@
   "state": "pre",
   "for": null,
   "against": null,
-  "opp_rank": 15
+  "opp_rank": 24
  },
  {
   "event_id": "401905707",
@@ -7532,7 +7532,7 @@
   "state": "pre",
   "for": null,
   "against": null,
-  "opp_rank": null
+  "opp_rank": 25
  },
  {
   "event_id": "401911861",
@@ -7631,7 +7631,7 @@
   "state": "pre",
   "for": null,
   "against": null,
-  "opp_rank": 8
+  "opp_rank": 6
  },
  {
   "event_id": "401922801",
@@ -7664,7 +7664,7 @@
   "state": "pre",
   "for": null,
   "against": null,
-  "opp_rank": 5
+  "opp_rank": 9
  },
  {
   "event_id": "401922808",
@@ -7697,7 +7697,7 @@
   "state": "pre",
   "for": null,
   "against": null,
-  "opp_rank": 22
+  "opp_rank": null
  },
  {
   "event_id": "401919249",
@@ -7851,7 +7851,7 @@
   "state": "pre",
   "for": null,
   "against": null,
-  "opp_rank": 20
+  "opp_rank": 17
  },
  {
   "event_id": "401911869",
@@ -7873,7 +7873,7 @@
   "state": "pre",
   "for": null,
   "against": null,
-  "opp_rank": 15
+  "opp_rank": 24
  },
  {
   "event_id": "401911869",
@@ -7961,7 +7961,7 @@
   "state": "pre",
   "for": null,
   "against": null,
-  "opp_rank": 19
+  "opp_rank": 21
  },
  {
   "event_id": "401911483",
@@ -8115,7 +8115,7 @@
   "state": "pre",
   "for": null,
   "against": null,
-  "opp_rank": 5
+  "opp_rank": 9
  },
  {
   "event_id": "401911405",
@@ -8492,17 +8492,6 @@
   "opp_rank": null
  },
  {
-  "event_id": "401911428",
-  "date": "2027-01-26T05:00Z",
-  "team": "New Mexico",
-  "opponent": "Hawai'i Rainbow Warriors",
-  "home": false,
-  "state": "pre",
-  "for": null,
-  "against": null,
-  "opp_rank": null
- },
- {
   "event_id": "401911116",
   "date": "2027-01-26T23:30Z",
   "team": "Buffalo",
@@ -8558,6 +8547,17 @@
   "opp_rank": null
  },
  {
+  "event_id": "401911428",
+  "date": "2027-01-27T04:59Z",
+  "team": "New Mexico",
+  "opponent": "Hawai'i Rainbow Warriors",
+  "home": false,
+  "state": "pre",
+  "for": null,
+  "against": null,
+  "opp_rank": null
+ },
+ {
   "event_id": "401922825",
   "date": "2027-01-28T00:00Z",
   "team": "BYU",
@@ -8577,7 +8577,7 @@
   "state": "pre",
   "for": null,
   "against": null,
-  "opp_rank": 17
+  "opp_rank": 20
  },
  {
   "event_id": "401911880",
@@ -8610,7 +8610,7 @@
   "state": "pre",
   "for": null,
   "against": null,
-  "opp_rank": 7
+  "opp_rank": 5
  },
  {
   "event_id": "401902363",
@@ -8863,7 +8863,7 @@
   "state": "pre",
   "for": null,
   "against": null,
-  "opp_rank": 16
+  "opp_rank": 13
  },
  {
   "event_id": "401902369",
@@ -8874,7 +8874,7 @@
   "state": "pre",
   "for": null,
   "against": null,
-  "opp_rank": 9
+  "opp_rank": 11
  },
  {
   "event_id": "401902370",
@@ -9644,7 +9644,7 @@
   "state": "pre",
   "for": null,
   "against": null,
-  "opp_rank": 7
+  "opp_rank": 5
  },
  {
   "event_id": "401902382",
@@ -9996,7 +9996,7 @@
   "state": "pre",
   "for": null,
   "against": null,
-  "opp_rank": 15
+  "opp_rank": 24
  },
  {
   "event_id": "401911132",
@@ -10018,7 +10018,7 @@
   "state": "pre",
   "for": null,
   "against": null,
-  "opp_rank": 12
+  "opp_rank": 10
  },
  {
   "event_id": "401917645",
@@ -10073,7 +10073,7 @@
   "state": "pre",
   "for": null,
   "against": null,
-  "opp_rank": 22
+  "opp_rank": null
  },
  {
   "event_id": "401902388",
@@ -10359,7 +10359,7 @@
   "state": "pre",
   "for": null,
   "against": null,
-  "opp_rank": 12
+  "opp_rank": 10
  },
  {
   "event_id": "401905440",
@@ -10403,7 +10403,7 @@
   "state": "pre",
   "for": null,
   "against": null,
-  "opp_rank": 14
+  "opp_rank": 12
  },
  {
   "event_id": "401911137",
@@ -10623,7 +10623,7 @@
   "state": "pre",
   "for": null,
   "against": null,
-  "opp_rank": 8
+  "opp_rank": 6
  },
  {
   "event_id": "401922719",
@@ -10656,7 +10656,7 @@
   "state": "pre",
   "for": null,
   "against": null,
-  "opp_rank": 17
+  "opp_rank": 20
  },
  {
   "event_id": "401917648",
@@ -10777,7 +10777,7 @@
   "state": "pre",
   "for": null,
   "against": null,
-  "opp_rank": null
+  "opp_rank": 25
  },
  {
   "event_id": "401912043",
@@ -10821,7 +10821,7 @@
   "state": "pre",
   "for": null,
   "against": null,
-  "opp_rank": 20
+  "opp_rank": 17
  },
  {
   "event_id": "401922733",
@@ -11041,7 +11041,7 @@
   "state": "pre",
   "for": null,
   "against": null,
-  "opp_rank": 12
+  "opp_rank": 10
  },
  {
   "event_id": "401918213",
@@ -11195,7 +11195,7 @@
   "state": "pre",
   "for": null,
   "against": null,
-  "opp_rank": null
+  "opp_rank": 23
  },
  {
   "event_id": "401925076",
@@ -11426,7 +11426,7 @@
   "state": "pre",
   "for": null,
   "against": null,
-  "opp_rank": 19
+  "opp_rank": 21
  },
  {
   "event_id": "401920526",
@@ -11437,7 +11437,7 @@
   "state": "pre",
   "for": null,
   "against": null,
-  "opp_rank": 8
+  "opp_rank": 6
  },
  {
   "event_id": "401912058",
@@ -11470,7 +11470,7 @@
   "state": "pre",
   "for": null,
   "against": null,
-  "opp_rank": 9
+  "opp_rank": 11
  },
  {
   "event_id": "401911157",
@@ -11510,17 +11510,6 @@
   "date": "2027-02-24T04:00Z",
   "team": "Arizona State Sun Devils",
   "opponent": "Utah Utes",
-  "home": true,
-  "state": "pre",
-  "for": null,
-  "against": null,
-  "opp_rank": null
- },
- {
-  "event_id": "401911435",
-  "date": "2027-02-24T05:00Z",
-  "team": "New Mexico",
-  "opponent": "Hawai'i Rainbow Warriors",
   "home": true,
   "state": "pre",
   "for": null,
@@ -11594,6 +11583,17 @@
   "opp_rank": null
  },
  {
+  "event_id": "401911435",
+  "date": "2027-02-25T01:00Z",
+  "team": "New Mexico",
+  "opponent": "Hawai'i Rainbow Warriors",
+  "home": true,
+  "state": "pre",
+  "for": null,
+  "against": null,
+  "opp_rank": null
+ },
+ {
   "event_id": "401905867",
   "date": "2027-02-25T01:00Z",
   "team": "UT Arlington",
@@ -11624,7 +11624,7 @@
   "state": "pre",
   "for": null,
   "against": null,
-  "opp_rank": null
+  "opp_rank": 23
  },
  {
   "event_id": "401917664",
@@ -11789,7 +11789,7 @@
   "state": "pre",
   "for": null,
   "against": null,
-  "opp_rank": 9
+  "opp_rank": 11
  },
  {
   "event_id": "401922751",
@@ -12141,7 +12141,7 @@
   "state": "pre",
   "for": null,
   "against": null,
-  "opp_rank": 12
+  "opp_rank": 10
  },
  {
   "event_id": "401913341",
@@ -12372,7 +12372,7 @@
   "state": "pre",
   "for": null,
   "against": null,
-  "opp_rank": 5
+  "opp_rank": 9
  },
  {
   "event_id": "401902444",
@@ -12394,7 +12394,7 @@
   "state": "pre",
   "for": null,
   "against": null,
-  "opp_rank": 25
+  "opp_rank": 7
  },
  {
   "event_id": "401902445",
