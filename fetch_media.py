@@ -24,6 +24,7 @@ def nrm(s):
     return re.sub(r"\s+", " ", re.sub(r"[^a-z0-9]+", " ", s)).strip()
 
 # ---------- komandų pavadinimai ----------
+ALIASES = {"cal": "california", "american": "american university", "ulm": "ul monroe"}
 def build_index(teams):
     """-> (variantas -> {kanoniniai}, rūšiuotas variantų sąrašas). Kanoninis = pilnas pavadinimas (pvz. 'texas longhorns')."""
     vmap = {}
@@ -36,7 +37,17 @@ def build_index(teams):
             add(loc, can)
             add(re.sub(r"\bstate\b", "st", loc), can)
         add(re.sub(r"\bstate\b", "st", can), can)
+    for short, full in ALIASES.items():                     # trumpiniai konferencijų kanalų pavadinimuose
+        for can in list(vmap.get(full, ())): add(short, can)
     return vmap, sorted(vmap, key=lambda v: -len(v))
+
+def with_opponents(teams, sched):
+    """Prideda varžovus, kurių nėra conferences.json (pvz. ne D1): pavadinimas be paskutinio žodžio."""
+    vmap, _ = build_index(teams); out = dict(teams)
+    for g in sched:
+        n = g.get("opponent") or ""; w = n.split()
+        if len(w) > 1 and canon(n, vmap) == nrm(n) and nrm(n) not in vmap: out[n] = {"location": " ".join(w[:-1])}
+    return out
 
 def canon(name, vmap):
     n = nrm(name)
@@ -82,11 +93,60 @@ def title_ok(kind, title):
     hl = bool(re.search(r"highlight|recap|condensed", title, re.I))
     return hl if kind == "highlights" else not hl
 
+OTHER = re.compile(r"women|football|baseball|softball|volleyball|soccer|gymnastics|lacrosse|hockey|wrestling", re.I)
+
+def full_ok(ev, title):
+    """Pilnos VYRŲ KREPŠINIO rungtynės šį sezoną: data pavadinime (Big 12: „(11.13.26)“) arba sezonas ir „basketball“ (ACC)."""
+    if not re.search(r"full (game|replay)", title, re.I) or OTHER.search(title): return False
+    day = (ev["dt"] - dt.timedelta(hours=8)).date()        # JAV data, ne UTC
+    m = re.search(r"\((\d{1,2})\.(\d{1,2})\.(\d{2})\)", title)
+    if m:
+        try: d = dt.date(2000 + int(m[3]), int(m[1]), int(m[2]))
+        except ValueError: return False
+        return abs((d - day).days) <= 1
+    y = day.year if day.month >= 7 else day.year - 1
+    t = title.lower()
+    if re.search(rf"\b{day.year} .*\bmen.s basketball regular season", t): return True    # NCAA March Madness kanalas
+    return f"{y}-{(y + 1) % 100:02d}" in title and "basketball" in t
+
+def hl_ok(ev, title):
+    """Vyrų krepšinio highlights: data pavadinime turi sutapti; be datos reikia žodžio „basketball“ / „MBB“."""
+    if not title_ok("highlights", title) or OTHER.search(title) or re.search(r"\bWBB\b", title, re.I): return False
+    m = re.search(r"\b(\d{1,2})[./](\d{1,2})[./](\d{2}|\d{4})\b", title)
+    if m:
+        try: d = dt.date(int(m[3]) % 100 + 2000, int(m[1]), int(m[2]))
+        except ValueError: return False
+        return abs((d - (ev["dt"] - dt.timedelta(hours=8)).date()).days) <= 1
+    return bool(re.search(r"basketball|\bMBB\b", title, re.I))
+
+def search_channel(cid, query):
+    """Senesnės rungtynės, kurių RSS neberodo: paieška kanalo puslapyje (tik pavadinimai ir ID)."""
+    r = requests.get(f"https://www.youtube.com/channel/{cid}/search", params={"query": query},
+                     headers={**H, "Accept-Language": "en"}, cookies={"CONSENT": "YES+1"}, timeout=30)
+    r.raise_for_status()
+    return parse_search(r.text)
+
+def parse_search(html):
+    m = re.search(r"ytInitialData\s*=\s*", html)
+    if not m: raise ValueError("YouTube negrąžino rezultatų (galbūt botų apsauga)")
+    data, _ = json.JSONDecoder().raw_decode(html, m.end())
+    out, stack = [], [data]
+    while stack:
+        x = stack.pop()
+        if isinstance(x, dict):
+            v = x.get("videoRenderer")
+            if v:
+                t = "".join(r.get("text", "") for r in v.get("title", {}).get("runs", []))
+                if v.get("videoId") and t: out.append({"id": v["videoId"], "title": t})
+            stack.extend(x.values())
+        elif isinstance(x, list): stack.extend(x)
+    return out
+
 def match(ev, vids, kind, vmap, order):
     """Geriausias vaizdo įrašas rungtynėms: abi komandos pavadinime, paskelbtas po rungtynių pradžios per YT_WINDOW_DAYS."""
     best = None
     for v in vids:
-        if not title_ok(kind, v["title"]): continue
+        if not (full_ok(ev, v["title"]) if kind == "full" else hl_ok(ev, v["title"])): continue
         if not ev["teams"] <= teams_in(v["title"], vmap, order): continue
         d = (tparse(v["pub"]) - ev["dt"]).total_seconds() / 86400
         if d < -0.2 or d > YT_WINDOW_DAYS: continue
@@ -95,8 +155,8 @@ def match(ev, vids, kind, vmap, order):
 
 if __name__ == "__main__":
     teams = (load("data/conferences.json", {}) or {}).get("teams", {})
-    vmap, order = build_index(teams)
     sched = load("data/schedule.json", [])
+    vmap, order = build_index(with_opponents(teams, sched))
     players = load("data/players.json", {"players": []})["players"]
     lt_events = set()
     for p in players:
@@ -104,7 +164,7 @@ if __name__ == "__main__":
     evs = {}
     for g in sched:
         if g.get("state") != "post" or g["event_id"] not in lt_events or g["event_id"] in evs: continue
-        evs[g["event_id"]] = {"dt": tparse(g["date"]), "teams": {canon(g["team"], vmap), canon(g["opponent"], vmap)}, "name": f"{g['team']} – {g['opponent']}"}
+        evs[g["event_id"]] = {"query": g["team"], "dt": tparse(g["date"]), "teams": {canon(g["team"], vmap), canon(g["opponent"], vmap)}, "name": f"{g['team']} – {g['opponent']}"}
     out = load(OUT, {"events": {}, "updated": ""}); out.setdefault("events", {})
     now = dt.datetime.now(dt.timezone.utc)
     print("Rungtynių su lietuviais:", len(evs))
@@ -137,6 +197,20 @@ if __name__ == "__main__":
             if m:
                 cur[key] = {"kind": "yt", "id": m["id"], "title": m["title"][:160], "ch": ch.get("name") or "", "pub": m["pub"]}; hit += 1; n_yt += 1
                 print(f"YouTube ({kind}):", ev["name"], "←", m["title"][:70])
+        # --- senesnės rungtynės: paieška kanale ---
+        if kind == "full" and ch.get("search"):
+            teams_cfg = set(ch.get("teams", []))
+            found = {}
+            for eid, ev in evs.items():
+                q = ev["query"]
+                if q not in teams_cfg or out["events"].get(eid, {}).get("full"): continue
+                if q not in found:
+                    try: found[q] = search_channel(cid, ("Cal" if q == "California" else q) + " full game replay")
+                    except Exception as ex: print("Paieškos klaida", q, str(ex)[:70]); found[q] = []
+                for v in found[q]:
+                    if ev["teams"] <= teams_in(v["title"], vmap, order) and full_ok(ev, v["title"]):
+                        out["events"].setdefault(eid, {})["full"] = {"kind": "yt", "id": v["id"], "title": v["title"][:160], "ch": ch.get("name") or ""}
+                        hit += 1; n_yt += 1; print("YouTube (paieška):", ev["name"], "←", v["title"][:70]); break
         print(f"Kanalas {ch.get('name') or cid} [{kind}]: vaizdo įrašų RSS: {len(vids)}, priskirta rungtynių: {hit}")
         if hit == 0 and vids: print("  pavyzdžiai:", [v["title"][:50] for v in vids[:3]])
     out["events"] = {k: v for k, v in out["events"].items() if v}
