@@ -3806,17 +3806,6 @@
   "opp_rank": null
  },
  {
-  "event_id": "401920985",
-  "date": "2026-12-05T22:30Z",
-  "team": "Stephen F. Austin",
-  "opponent": "East Texas A&M Lions",
-  "home": true,
-  "state": "pre",
-  "for": null,
-  "against": null,
-  "opp_rank": null
- },
- {
   "event_id": "401919035",
   "date": "2026-12-06T00:00Z",
   "team": "Boise State",
@@ -3854,6 +3843,17 @@
   "date": "2026-12-06T01:00Z",
   "team": "Iowa State",
   "opponent": "Purdue Boilermakers",
+  "home": true,
+  "state": "pre",
+  "for": null,
+  "against": null,
+  "opp_rank": null
+ },
+ {
+  "event_id": "401920985",
+  "date": "2026-12-06T01:00Z",
+  "team": "Stephen F. Austin",
+  "opponent": "East Texas A&M Lions",
   "home": true,
   "state": "pre",
   "for": null,
