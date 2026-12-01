@@ -1,0 +1,85 @@
+"""Rankiniu būdu pridėtos nuorodos: data/rungtynes.txt → data/rankinis.json ir data/media.json.
+Priimami tik oficialūs kanalai (konferencijos ir koledžai). Paleidžiama iš fetch_media.py."""
+import json, re, requests
+
+TXT, OUT, MEDIA = "data/rungtynes.txt", "data/rankinis.json", "data/media.json"
+# visų Division I konferencijų ir oficialių transliuotojų kanalų pavadinimai
+CONFS = """acc digital network|atlantic coast conference|big 12 conference|big 12|sec|southeastern conference|big ten|big ten conference|big east|big east conference
+|american conference|american athletic conference|atlantic 10|atlantic 10 conference|mountain west|mountain west conference|west coast conference|wcc|pac 12|pac 12 conference
+|missouri valley conference|sun belt|sun belt conference|conference usa|mid american conference|mac|coastal athletic association|caa|caa sports|big west|big west conference
+|western athletic conference|wac|united athletic conference|the summit league|summit league|horizon league|ivy league|maac|metro atlantic athletic conference|southern conference|socon
+|southland conference|ohio valley conference|ovc|big south|big south conference|big sky|big sky conference|america east|america east conference|asun|asun conference|atlantic sun conference
+|patriot league|northeast conference|nec|meac|swac|ncaa march madness|march madness|ncaa|flocollege"""
+ALLOWED = {c.strip() for c in CONFS.split("|")}
+
+def key(s): return re.sub(r"[^a-z0-9]+", " ", (s or "").lower().replace("'", "")).strip()
+
+def school_channels():
+    """Koledžų kanalai: „UT Martin Skyhawks“, „UT Martin Athletics“, „Skyhawks Athletics“ ir pan."""
+    out = set()
+    for full, t in load("data/conferences.json", {}).get("teams", {}).items():
+        f, loc = key(full), key(t.get("location"))
+        mascot = f[len(loc):].strip() if loc and f.startswith(loc + " ") else ""
+        for base in (f, loc, mascot):
+            if base: out |= {base + " athletics", base + " sports"}
+        if mascot: out.add(f)
+        if loc: out |= {loc + " mens basketball", loc + " basketball"}
+    return out
+
+from functools import lru_cache
+school_channels = lru_cache(maxsize=1)(school_channels)
+
+@lru_cache(maxsize=1)
+def extra():
+    """Jūsų patvirtinti kanalai: data/official_channels.txt (po vieną pavadinimą eilutėje)."""
+    try: return {key(l) for l in open("data/official_channels.txt", encoding="utf-8") if l.strip() and not l.lstrip().startswith("#")}
+    except FileNotFoundError: return set()
+
+def official(name): return key(name) in ALLOWED or key(name) in school_channels() or key(name) in extra()
+
+def load(p, d):
+    try: return json.load(open(p, encoding="utf-8"))
+    except Exception: return d
+
+def video_ids(text):
+    ids = []
+    for line in text.splitlines():
+        if line.strip().startswith("#"): continue
+        m = re.search(r"(?:v=|youtu\.be/|/live/|/embed/)([\w-]{11})", line)
+        if m and m[1] not in ids: ids.append(m[1])
+    return ids
+
+def oembed(vid):
+    r = requests.get("https://www.youtube.com/oembed", params={"url": f"https://www.youtube.com/watch?v={vid}", "format": "json"}, timeout=30)
+    r.raise_for_status(); return r.json()
+
+def find_event(title, evs, vmap, order):
+    import fetch_media as f
+    pair = [(e, v) for e, v in evs.items() if v["teams"] <= f.teams_in(title, vmap, order)]
+    exact = [e for e, v in pair if f.full_ok(v, title)]
+    if exact: return exact[0]
+    return pair[0][0] if len(pair) == 1 and not f.OTHER.search(title) and not re.search(r"\(\d+\.\d+\.\d+\)", title) else None
+
+def run(evs, vmap, order):
+    try: ids = video_ids(open(TXT, encoding="utf-8").read())
+    except FileNotFoundError: return
+    old = load(OUT, {}).get("videos", {}); videos = {}
+    for vid in ids:
+        info = old.get(vid)
+        if not info:
+            try: j = oembed(vid)
+            except Exception as ex: print("Rankinis: nepavyko patikrinti", vid, str(ex)[:60]); continue
+            if not official(j.get("author_name")):
+                print("Rankinis: praleista, ne oficialus kanalas:", vid, j.get("author_name")); continue
+            info = {"kind": "yt", "id": vid, "title": j.get("title", "")[:160], "ch": j["author_name"], "manual": True}
+        info["eid"] = find_event(info["title"], evs, vmap, order) or info.get("eid")
+        videos[vid] = info
+        print("Rankinis:", info["title"][:60], "→", info["eid"] or "rungtynės neatpažintos")
+    media = load(MEDIA, {"events": {}})
+    for v in media["events"].values():                      # ištrinta eilutė – ištrinamas ir įrašas
+        if v.get("full", {}).get("manual") and v["full"]["id"] not in videos: del v["full"]
+    for info in videos.values():
+        if info["eid"]: media["events"].setdefault(info["eid"], {})["full"] = info
+    media["events"] = {k: v for k, v in media["events"].items() if v}
+    json.dump(media, open(MEDIA, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    json.dump({"videos": videos}, open(OUT, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
