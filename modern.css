@@ -454,3 +454,12 @@ img.tl.xs{width:18px;height:18px;object-fit:contain;vertical-align:-4px;margin-r
 .gate input,.gate button{min-height:48px;border-radius:12px;border:1px solid var(--line);font-size:16px;padding:0 14px;background:var(--card);color:var(--tx)}
 .gate button{background:var(--ac);color:#1a0c00;font-weight:700;cursor:pointer}
 .rg .gc-t .gc-n{color:var(--tx)}
+/* telefonas: statistika po vardu, kad nesidengtų */
+.pch .pcn b{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+@media (max-width:560px){
+ .pch{flex-wrap:wrap;row-gap:8px}
+ .pch .pcn{flex:1 1 0;min-width:0}
+ .pst3{flex:1 0 100%;justify-content:space-between;border-top:1px solid var(--edge);padding-top:8px}
+ .pst3>span{flex:1;min-width:0}
+ .pst3>span:first-child{border-left:0}
+}

@@ -26,7 +26,7 @@ function resCard(r){
   return `<article class="gc ${win?'W':'L'}" data-e="${esc(r.eid)}">
    <div class="gc-meta">${win?'PERGALĖ':'PRALAIMĖJIMAS'} · ${r.home?'NAMUOSE':'IŠVYKOJE'}</div>
    <div class="gc-b"><div class="gc-t"><span class="gc-n">${teamLogo(r.team,'tl')}<b>${esc(r.team)}</b>${confChip(r.team)}</span><span class="gc-s${win?' w':''}">${has?esc(fo):sc(r)}</span></div>
-   <div class="gc-t op"><span class="gc-n">${teamLogo(r.opp,'tl')}${teamLogo(r.opp,'tl')}<span>${esc(r.opp||'?')}</span>${oppChip(r.opp)||rk(r.rank)}</span>${has?`<span class="gc-s${win?'':' w'}">${esc(ag)}</span>`:''}</div></div>
+   <div class="gc-t op"><span class="gc-n">${teamLogo(r.opp,'tl')}<span>${esc(r.opp||'?')}</span>${oppChip(r.opp)||rk(r.rank)}</span>${has?`<span class="gc-s${win?'':' w'}">${esc(ag)}</span>`:''}</div></div>
    <div class="gc-who">${chips}</div>
    <div class="gc-act"><button type="button" class="gt bx" data-e="${esc(r.eid)}">📋<span class="long">Boxscore</span><span class="short">Boxscore</span></button>${m.full?tab('full','<i class="yt">▶</i>','Pilnos rungtynės','Pilnos'):''}${m.hl?tab('hl','⚡','Highlights','Highlights'):''}</div>
    <div class="gc-pl" hidden></div></article>`}
