@@ -1,0 +1,64 @@
+{
+ "channels": [
+  {
+   "name": "Big 12 Conference",
+   "handle": "@Big12Conference",
+   "kind": "full",
+   "search": true,
+   "teams": [
+    "Arizona State Sun Devils",
+    "Arizona Wildcats",
+    "BYU",
+    "Iowa State"
+   ]
+  },
+  {
+   "name": "ACC Digital Network",
+   "channel_id": "UC0hy7TcR1gGD8nQBqrF2FaA",
+   "kind": "full",
+   "search": true,
+   "teams": [
+    "California",
+    "Clemson Tigers"
+   ]
+  },
+  {
+   "name": "NCAA March Madness",
+   "handle": "@marchmadness",
+   "kind": "full",
+   "search": true,
+   "teams": [
+    "Arizona Wildcats"
+   ]
+  },
+  {
+   "name": "Big 12 Conference",
+   "handle": "@Big12Conference",
+   "kind": "highlights"
+  },
+  {
+   "name": "ACC Digital Network",
+   "channel_id": "UC0hy7TcR1gGD8nQBqrF2FaA",
+   "kind": "highlights"
+  },
+  {
+   "name": "SEC",
+   "handle": "@SEC",
+   "kind": "highlights"
+  },
+  {
+   "name": "Atlantic 10",
+   "handle": "@A10Conference",
+   "kind": "highlights"
+  },
+  {
+   "name": "Pac-12",
+   "channel_id": "UCtxdtF8iCxZw593FSUIPrxg",
+   "kind": "full",
+   "search": true,
+   "teams": [
+    "Boise State"
+   ]
+  }
+ ]
+}
