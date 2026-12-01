@@ -152,5 +152,27 @@
   "tpa": 4,
   "ftm": 11,
   "fta": 12
+ },
+ {
+  "event_id": "401921735",
+  "date": "2026-11-30",
+  "opponent": "Montana Grizzlies",
+  "home": true,
+  "result": "W",
+  "score": "72-57",
+  "min": 37,
+  "pts": 27,
+  "reb": 13,
+  "ast": 1,
+  "stl": 0,
+  "blk": 1,
+  "to": 1,
+  "pf": 2,
+  "fgm": 7,
+  "fga": 15,
+  "tpm": 3,
+  "tpa": 8,
+  "ftm": 10,
+  "fta": 11
  }
 ]

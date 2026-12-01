@@ -2,41 +2,40 @@
  "updated": "2026-12-01",
  "min_games": 10,
  "window": 5,
- "max_gp": 10,
+ "max_gp": 11,
  "eligible": 3,
  "players": {
   "vince-buzelis": {
-   "gp": 10,
+   "gp": 11,
    "season": {
-    "ppg": 14.7,
-    "mpg": 26.4,
-    "rpg": 5.8,
-    "apg": 2.1,
-    "imp": 13.5,
-    "fga": 8.4
+    "ppg": 15.0,
+    "mpg": 27.1,
+    "rpg": 5.9,
+    "apg": 2.0,
+    "imp": 13.3,
+    "fga": 9.0
    },
    "last5": {
-    "ppg": 14.2,
-    "mpg": 26.2,
-    "rpg": 5.4,
-    "apg": 2.2,
-    "imp": 14.1,
-    "fga": 9.4
-   },
-   "prev": {
-    "ppg": 15.2,
-    "mpg": 26.6,
+    "ppg": 14.4,
+    "mpg": 27.4,
     "rpg": 6.2,
     "apg": 2.0,
-    "imp": 12.9,
-    "fga": 7.4
+    "imp": 13.9,
+    "fga": 10.4
+   },
+   "prev": {
+    "ppg": 15.5,
+    "mpg": 26.8,
+    "rpg": 5.7,
+    "apg": 2.0,
+    "imp": 12.8,
+    "fga": 7.8
    },
    "d_imp": 0.6,
-   "d_ppg": -0.5,
-   "d_mpg": -0.2,
+   "d_ppg": -0.6,
+   "d_mpg": 0.3,
    "tags": [],
    "spark": [
-    14,
     20,
     26,
     11,
@@ -45,7 +44,8 @@
     9,
     17,
     14,
-    14
+    14,
+    18
    ]
   },
   "kajus-kublickas": {

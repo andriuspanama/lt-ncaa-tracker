@@ -218,5 +218,27 @@
   "tpa": 0,
   "ftm": 0,
   "fta": 0
+ },
+ {
+  "event_id": "401925881",
+  "date": "2026-11-30",
+  "opponent": "Montana State Bobcats",
+  "home": true,
+  "result": "L",
+  "score": "72-84",
+  "min": 34,
+  "pts": 18,
+  "reb": 7,
+  "ast": 1,
+  "stl": 0,
+  "blk": 0,
+  "to": 1,
+  "pf": 3,
+  "fgm": 7,
+  "fga": 15,
+  "tpm": 0,
+  "tpa": 3,
+  "ftm": 4,
+  "fta": 5
  }
 ]

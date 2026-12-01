@@ -3215,11 +3215,11 @@
   "event_id": "401921010",
   "date": "2026-12-01T01:00Z",
   "team": "Kansas City",
-  "opponent": "Peru State PERU STATE",
+  "opponent": "Peru State Bobcats",
   "home": true,
-  "state": "pre",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "102",
+  "against": "57",
   "opp_rank": null
  },
  {
@@ -3228,9 +3228,9 @@
   "team": "South Dakota",
   "opponent": "Montana State Bobcats",
   "home": true,
-  "state": "pre",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "72",
+  "against": "84",
   "opp_rank": null
  },
  {
@@ -3239,9 +3239,9 @@
   "team": "Arizona State Sun Devils",
   "opponent": "Montana Grizzlies",
   "home": true,
-  "state": "pre",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "72",
+  "against": "57",
   "opp_rank": null
  },
  {

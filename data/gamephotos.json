@@ -175,6 +175,17 @@
     "link": "http://www.espn.com/ncb/recap?gameId=401921715",
     "player": "motiejus-krivas"
    }
+  ],
+  "401921735": [
+   {
+    "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1201/5422119d-26c7-432f-95ff-9acb61a26d4f/5422119d-26c7-432f-95ff-9acb61a26d4f.jpg",
+    "caption": "Montana Grizzlies vs. Arizona State Sun Devils: Game Highlights Montana Grizzlies vs. Arizona State Sun Devils: Game Highlights",
+    "credit": null,
+    "w": 576,
+    "h": 324,
+    "link": "http://www.espn.com/ncb/recap?gameId=401921735",
+    "player": "paulius-murauskas"
+   }
   ]
  },
  "checked": {
@@ -396,7 +407,10 @@
   "401929389": "2026-12-01",
   "401924898": "2026-12-01",
   "401920238": "2026-12-01",
-  "401916320": "2026-12-01"
+  "401916320": "2026-12-01",
+  "401921735": "2026-12-01",
+  "401925881": "2026-12-01",
+  "401921010": "2026-12-01"
  },
  "videos": {
   "401920692": [
@@ -674,6 +688,24 @@
     "src": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1129/0d861b36-64a7-475f-be6e-cd5c3f206c76/0d861b36-64a7-475f-be6e-cd5c3f206c76.mp4",
     "link": "https://www.espn.com/video/clip/_/id/50636262/ernas-valauskas-drills-3-point-shot-vs-appalachian-st-mountaineers"
    }
+  ],
+  "401921735": [
+   {
+    "player": "paulius-murauskas",
+    "headline": "Paulius Murauskas elevates for slam vs. Montana Grizzlies",
+    "duration": 15,
+    "thumb": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1201/db3b3b2f-5831-4ba2-9d35-9328fe99278d/db3b3b2f-5831-4ba2-9d35-9328fe99278d.jpg",
+    "src": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1201/db3b3b2f-5831-4ba2-9d35-9328fe99278d/db3b3b2f-5831-4ba2-9d35-9328fe99278d.mp4",
+    "link": "https://www.espn.com/video/clip/_/id/50649935/paulius-murauskas-elevates-slam-vs-montana-grizzlies"
+   },
+   {
+    "player": "paulius-murauskas",
+    "headline": "Paulius Murauskas gets the hoop and the harm",
+    "duration": 22,
+    "thumb": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1201/f76a55ed-bf2a-4750-8aaa-067df133d500/f76a55ed-bf2a-4750-8aaa-067df133d500.jpg",
+    "src": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1201/f76a55ed-bf2a-4750-8aaa-067df133d500/f76a55ed-bf2a-4750-8aaa-067df133d500.mp4",
+    "link": "https://www.espn.com/video/clip/_/id/50650194/paulius-murauskas-gets-hoop-harm"
+   }
   ]
  },
  "news": {
@@ -829,6 +861,13 @@
     "player": "dovydas-butka",
     "headline": "Butka scores 21, Boise State beats North Dakota State 93-77 at Snake River Invitational",
     "link": "http://www.espn.com/ncb/recap?gameId=401925831"
+   }
+  ],
+  "401921735": [
+   {
+    "player": "paulius-murauskas",
+    "headline": "Paulius Murauskas posts double-double to propel Arizona State to 72-57 victory over Montana",
+    "link": "http://www.espn.com/ncb/recap?gameId=401921735"
    }
   ]
  }
