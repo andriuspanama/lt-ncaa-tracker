@@ -1,2 +1,3 @@
-# Čia įrašykite patvirtintų oficialių YouTube kanalų pavadinimus, po vieną eilutėje.
-# Pvz.: Boise State Athletics
+# Papildomi patvirtinti oficialūs kanalai, po vieną pavadinimą eilutėje.
+Sun Devil Athletics
+Big Ten Men's Basketball
