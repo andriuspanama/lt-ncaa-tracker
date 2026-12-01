@@ -118,6 +118,10 @@ def hl_ok(ev, title):
     """Vyrų krepšinio highlights: data pavadinime turi sutapti; be datos reikia žodžio „basketball“ / „MBB“."""
     if not title_ok("highlights", title) or OTHER.search(title) or re.search(r"\bWBB\b", title, re.I): return False
     m = re.search(r"\b(\d{1,2})[./](\d{1,2})[./](\d{2}|\d{4})\b", title)
+    mm = re.search(r"\b(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)\w* (\d{1,2}),? (\d{4})\b", title, re.I)
+    if mm and not m:
+        d = dt.datetime.strptime(f"{mm[1][:3]} {mm[2]} {mm[3]}", "%b %d %Y").date()
+        return abs((d - (ev["dt"] - dt.timedelta(hours=8)).date()).days) <= 1
     if m:
         try: d = dt.date(int(m[3]) % 100 + 2000, int(m[1]), int(m[2]))
         except ValueError: return False

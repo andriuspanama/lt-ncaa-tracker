@@ -5,7 +5,7 @@ import json, re, time, datetime as dt, requests
 
 CACHE, MEDIA, REJ = "data/discover_cache.json", "data/media.json", "data/discover_rejected.json"
 FULL_MIN = 40          # min.; trumpesni laikomi santraukomis
-RECENT_DAYS, MAX_PER_RUN, RECHECK_H, OLD_RECHECK_D = 21, 60, 3, 7
+RECENT_DAYS, MAX_PER_RUN, RECHECK_H, OLD_RECHECK_D = 21, 50, 3, 7
 H = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/124 Safari/537.36", "Accept-Language": "en-US,en;q=0.9"}
 
 def load(p, d):
@@ -71,8 +71,8 @@ def classify(ev, v, now, f, vmap, order, official):
     n = seconds(v["len"])
     if re.search(r"press conference|interview|preview|postgame|post-game|pregame|pre-game|film room|podcast|\bshow\b|reaction", v["title"], re.I): return None
     if n >= FULL_MIN * 60: return "full"                   # ir iškirptos (be pertraukų ~60 min), ir ilgesnės transliacijos
-    if re.search(r"full (game|replay)", v["title"], re.I) and n >= 25 * 60: return "full"
-    if 60 <= n <= 25 * 60 and re.search(r"highlight|recap|condensed", v["title"], re.I): return "hl"
+    if re.search(r"full (game|replay)", v["title"], re.I) and n >= 25 * 60 and not re.search(r"highlight", v["title"], re.I): return "full"
+    if 60 <= n < FULL_MIN * 60 and re.search(r"highlight|recap|condensed|extended", v["title"], re.I): return "hl"
     return None
 
 def search(q):
@@ -86,7 +86,7 @@ def run(evs, vmap, order, now=None, fetch=search, pause=1.5):
     media = load(MEDIA, {"events": {}}); cache = load(CACHE, {})
     todo = []
     for eid, ev in evs.items():
-        if media["events"].get(eid, {}).get("full"): continue
+        if media["events"].get(eid, {}).get("full") and media["events"][eid].get("hl"): continue
         last = cache.get(eid)
         age = (now - ev["dt"]).days
         if last:
@@ -98,7 +98,11 @@ def run(evs, vmap, order, now=None, fetch=search, pause=1.5):
     for _, eid in todo[:MAX_PER_RUN]:
         ev = evs[eid]; names = [t for t in ev["name"].split(" – ")]
         q = f"{names[0]} {names[-1]} men's basketball"
-        try: res = fetch(q)
+        have = media["events"].get(eid, {})
+        try:
+            res = fetch(q) if not have.get("full") else []
+            if not have.get("hl"):                       # antra paieška santraukoms (oficialūs „highlights“)
+                time.sleep(pause); res = res + fetch(f"{names[0]} {names[-1]} highlights")
         except Exception as ex:
             print("Automatinė paieška sustabdyta:", str(ex)[:60], "(gal YouTube blokuoja serverį)"); break
         n_q += 1; cache[eid] = now.isoformat(timespec="seconds")

@@ -9,7 +9,7 @@ CONFS = """acc digital network|atlantic coast conference|big 12 conference|big 1
 |missouri valley conference|sun belt|sun belt conference|conference usa|mid american conference|mac|coastal athletic association|caa|caa sports|big west|big west conference
 |western athletic conference|wac|united athletic conference|the summit league|summit league|horizon league|ivy league|maac|metro atlantic athletic conference|southern conference|socon
 |southland conference|ohio valley conference|ovc|big south|big south conference|big sky|big sky conference|america east|america east conference|asun|asun conference|atlantic sun conference
-|patriot league|northeast conference|nec|meac|swac|ncaa march madness|march madness|ncaa|flocollege"""
+|patriot league|northeast conference|nec|meac|swac|big ten mens basketball|big ten network|btn|pac 12 network|ncaa march madness|march madness|ncaa|flocollege"""
 ALLOWED = {c.strip() for c in CONFS.split("|")}
 
 def key(s): return re.sub(r"[^a-z0-9]+", " ", (s or "").lower().replace("'", "")).strip()
@@ -22,7 +22,9 @@ def school_channels():
         mascot = f[len(loc):].strip() if loc and f.startswith(loc + " ") else ""
         for base in (f, loc, mascot):
             if base: out |= {base + " athletics", base + " sports"}
-        if mascot: out.add(f)
+        if mascot:
+            out.add(f)
+            if mascot.endswith("s"): out |= {mascot[:-1] + " athletics", mascot[:-1] + " nation"}   # „Sun Devil Athletics“
         if loc: out |= {loc + " mens basketball", loc + " basketball"}
     return out
 
