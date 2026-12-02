@@ -62,6 +62,12 @@
     "id": "0a16-DNj214",
     "title": "USC vs. Cal Full Game Replay | 2026-27 ACC Men's Basketball",
     "ch": "ACC Digital Network"
+   },
+   "hl": {
+    "kind": "yt",
+    "id": "adwZyFQCvFU",
+    "title": "Cal vs. USC Game Highlights | 2024-25 ACC Men's Basketball",
+    "ch": "ACC Digital Network"
    }
   },
   "401918056": {
@@ -70,6 +76,12 @@
     "id": "KCMk2ws_vHM",
     "title": "East Texas A&M vs. Cal Full Game Replay | 2026-27 ACC Men's Basketball",
     "ch": "ACC Digital Network"
+   },
+   "hl": {
+    "kind": "yt",
+    "id": "z9x8mkFBmQg",
+    "title": "East Texas A&M vs. Cal Game Highlights | 2026-27 ACC Men's Basketball",
+    "ch": "ACC Digital Network"
    }
   },
   "401918057": {
@@ -77,6 +89,12 @@
     "kind": "yt",
     "id": "_tkMXXn-hu8",
     "title": "Alabama State vs. Cal Full Game Replay | 2026-27 ACC Men's Basketball",
+    "ch": "ACC Digital Network"
+   },
+   "hl": {
+    "kind": "yt",
+    "id": "0jNWI_XnBx0",
+    "title": "Alabama State vs. Cal Condensed Game | 2026-27 ACC Men's Basketball",
     "ch": "ACC Digital Network"
    }
   },
@@ -118,6 +136,12 @@
     "id": "whbePMLDcZU",
     "title": "The Citadel vs. Clemson Full Game Replay | 2026-27 ACC Men’s Basketball",
     "ch": "ACC Digital Network"
+   },
+   "hl": {
+    "kind": "yt",
+    "id": "_ZD2dq-P8do",
+    "title": "The Citadel vs. Clemson Condensed Game | 2022-23 ACC Men’s Basketball",
+    "ch": "ACC Digital Network"
    }
   },
   "401909515": {
@@ -125,6 +149,12 @@
     "kind": "yt",
     "id": "Bn2w3lEHzHY",
     "title": "Georgetown vs. Clemson Full Game Replay | 2026-27 ACC Men's Basketball",
+    "ch": "ACC Digital Network"
+   },
+   "hl": {
+    "kind": "yt",
+    "id": "TRt2bMdhzsg",
+    "title": "Clemson vs. Georgetown Game Highlights | 2025-26 ACC Men's Basketball",
     "ch": "ACC Digital Network"
    }
   },
@@ -472,7 +502,39 @@
     "link": "https://www.espn.com/video/clip/_/id/50660491/game-highlights",
     "dur": 86
    }
+  },
+  "401909742": {
+   "hl": {
+    "kind": "yt",
+    "id": "xMdv1wkEWyI",
+    "title": "Highlights: Arizona men's basketball sneaks past UConn in late back-and-forth battle",
+    "ch": "Big 12 Conference"
+   }
+  },
+  "401918076": {
+   "hl": {
+    "kind": "yt",
+    "id": "hIx89Y4cKn8",
+    "title": "Ole Miss vs. Clemson Game Highlights | 2026-27 ACC Men's Basketballs",
+    "ch": "ACC Digital Network"
+   }
+  },
+  "401921711": {
+   "hl": {
+    "kind": "yt",
+    "id": "wX0iqcwEb9M",
+    "title": "Clemson vs. Washington Game Highlights | 2026-27 ACC Men's Basketball",
+    "ch": "ACC Digital Network"
+   }
+  },
+  "401927366": {
+   "hl": {
+    "kind": "yt",
+    "id": "qGZXf-gpdAw",
+    "title": "Broncos Trio Leads Charge for Back-to-Back Wins | MBB Highlights | Boise State vs. Drake",
+    "ch": "Pac-12"
+   }
   }
  },
- "updated": "2026-12-02T05:56:05+00:00"
+ "updated": "2026-12-02T12:07:08+00:00"
 }

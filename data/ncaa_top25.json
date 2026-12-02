@@ -6,15 +6,23 @@
     "cat": "ppg",
     "label": "Taškai per rungtynes",
     "value": 26.625,
-    "rank": 7
+    "rank": 6
+   }
+  ],
+  "gediminas-alisas": [
+   {
+    "cat": "fgp",
+    "label": "Metimų iš žaidimo taiklumas (FG%)",
+    "value": 74.00000095367432,
+    "rank": 23
    }
   ],
   "motiejus-krivas": [
    {
     "cat": "fgp",
     "label": "Metimų iš žaidimo taiklumas (FG%)",
-    "value": 72.36841917037964,
-    "rank": 23
+    "value": 73.49397540092468,
+    "rank": 25
    }
   ]
  },
@@ -25,12 +33,12 @@
     35.0
    ],
    [
-    "Jaylon Seymour",
+    "Troy Santos",
     30.0
    ],
    [
-    "Troy Santos",
-    30.0
+    "Jake Hall",
+    28.714285
    ]
   ],
   "rpg": [
@@ -44,17 +52,17 @@
    ],
    [
     "Ivan Juric",
-    13.375
+    13.333333
    ]
   ],
   "apg": [
    [
-    "Donovan Dent",
-    9.5
-   ],
-   [
     "Jeremy Fears Jr.",
     9.428572
+   ],
+   [
+    "Donovan Dent",
+    9.333333
    ],
    [
     "Brock Harding",
@@ -91,15 +99,15 @@
   ],
   "fgp": [
    [
+    "Quentin Wright",
+    100.0
+   ],
+   [
     "Joseph Annan Jr",
     100.0
    ],
    [
     "Amir Rosa",
-    100.0
-   ],
-   [
-    "Ira Wilson",
     100.0
    ]
   ],
@@ -109,11 +117,11 @@
     100.0
    ],
    [
-    "Owen Walther",
+    "Quentin Wright",
     100.0
    ],
    [
-    "Maxwell Lanham",
+    "Owen Walther",
     100.0
    ]
   ],
