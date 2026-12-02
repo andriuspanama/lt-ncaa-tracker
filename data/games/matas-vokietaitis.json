@@ -174,5 +174,27 @@
   "tpa": 0,
   "ftm": 17,
   "fta": 21
+ },
+ {
+  "event_id": "401906870",
+  "date": "2026-12-01",
+  "opponent": "Louisville Cardinals",
+  "home": false,
+  "result": "W",
+  "score": "77-64",
+  "min": 29,
+  "pts": 15,
+  "reb": 16,
+  "ast": 0,
+  "stl": 1,
+  "blk": 0,
+  "to": 1,
+  "pf": 3,
+  "fgm": 5,
+  "fga": 10,
+  "tpm": 0,
+  "tpa": 1,
+  "ftm": 5,
+  "fta": 9
  }
 ]

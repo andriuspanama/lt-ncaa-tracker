@@ -3,7 +3,7 @@
  "newest": "2026-12-01",
  "players": {
   "motiejus-krivas": {
-   "gp": 8,
+   "gp": 9,
    "records": {
     "pts": {
      "v": 31,
@@ -49,36 +49,21 @@
     }
    },
    "counts": {
-    "dd": 3,
-    "p20": 3,
+    "dd": 4,
+    "p20": 4,
     "p30": 2,
-    "b3": 4
+    "b3": 5
    },
-   "new": [
-    {
-     "stat": "pts",
-     "v": 31,
-     "prev": 30,
-     "date": "2026-11-25",
-     "opp": "Ole Miss Rebels"
-    },
-    {
-     "stat": "reb",
-     "v": 17,
-     "prev": 12,
-     "date": "2026-11-25",
-     "opp": "Ole Miss Rebels"
-    }
-   ]
+   "new": []
   },
   "ugnius-jarusevicius": {
-   "gp": 5,
+   "gp": 6,
    "records": {
     "pts": {
-     "v": 2,
-     "date": "2026-11-24",
-     "eid": "401921710",
-     "opp": "Providence Friars",
+     "v": 4,
+     "date": "2026-12-01",
+     "eid": "401909744",
+     "opp": "LSU New Orleans Privateers",
      "home": true
     },
     "reb": {
@@ -1048,7 +1033,7 @@
    "new": []
   },
   "mantas-juzenas": {
-   "gp": 9,
+   "gp": 10,
    "records": {
     "pts": {
      "v": 32,
@@ -1095,10 +1080,10 @@
    },
    "counts": {
     "dd": 3,
-    "p20": 5,
+    "p20": 6,
     "p30": 1,
-    "t3": 6,
-    "ft": 1
+    "t3": 7,
+    "ft": 2
    },
    "new": []
   },
@@ -1355,14 +1340,14 @@
    "new": []
   },
   "kajus-mikalauskas": {
-   "gp": 3,
+   "gp": 4,
    "records": {
     "ast": {
      "v": 1,
-     "date": "2026-11-24",
-     "eid": "401929359",
-     "opp": "Oral Roberts Golden Eagles",
-     "home": true
+     "date": "2026-12-01",
+     "eid": "401929177",
+     "opp": "Colorado State Rams",
+     "home": false
     }
    },
    "counts": {},
@@ -1715,7 +1700,7 @@
    "new": []
   },
   "matas-vokietaitis": {
-   "gp": 8,
+   "gp": 9,
    "records": {
     "pts": {
      "v": 29,
@@ -1725,10 +1710,10 @@
      "home": false
     },
     "reb": {
-     "v": 11,
-     "date": "2026-11-27",
-     "eid": "401921718",
-     "opp": "Saint Mary's Gaels",
+     "v": 16,
+     "date": "2026-12-01",
+     "eid": "401906870",
+     "opp": "Louisville Cardinals",
      "home": false
     },
     "ast": {
@@ -1740,10 +1725,10 @@
     },
     "stl": {
      "v": 1,
-     "date": "2026-11-22",
-     "eid": "401906868",
-     "opp": "Southern Indiana Screaming Eagles",
-     "home": true
+     "date": "2026-12-01",
+     "eid": "401906870",
+     "opp": "Louisville Cardinals",
+     "home": false
     },
     "blk": {
      "v": 1,
@@ -1754,16 +1739,16 @@
     }
    },
    "counts": {
-    "dd": 4,
+    "dd": 5,
     "p20": 5
    },
    "new": [
     {
-     "stat": "pts",
-     "v": 29,
-     "prev": 26,
-     "date": "2026-11-27",
-     "opp": "Saint Mary's Gaels"
+     "stat": "reb",
+     "v": 16,
+     "prev": 11,
+     "date": "2026-12-01",
+     "opp": "Louisville Cardinals"
     }
    ]
   },

@@ -18,6 +18,38 @@
    "gs": 25.0
   },
   {
+   "id": "motiejus-krivas",
+   "name": "Motiejus Krivas",
+   "team": "Arizona Wildcats",
+   "date": "2026-12-01",
+   "opp": "LSU New Orleans Privateers",
+   "home": true,
+   "res": "W",
+   "score": "97-63",
+   "pts": 20,
+   "reb": 10,
+   "ast": 1,
+   "stl": 0,
+   "blk": 3,
+   "gs": 24.5
+  },
+  {
+   "id": "mantas-juzenas",
+   "name": "Mantas Juzėnas",
+   "team": "Saint Mary's",
+   "date": "2026-12-01",
+   "opp": "Hofstra Pride",
+   "home": true,
+   "res": "W",
+   "score": "81-71",
+   "pts": 26,
+   "reb": 2,
+   "ast": 2,
+   "stl": 1,
+   "blk": 0,
+   "gs": 22.0
+  },
+  {
    "id": "matas-deniusas",
    "name": "Matas Deniušas",
    "team": "Rhode Island",
@@ -32,6 +64,22 @@
    "stl": 2,
    "blk": 0,
    "gs": 17.7
+  },
+  {
+   "id": "matas-vokietaitis",
+   "name": "Matas Vokietaitis",
+   "team": "Texas",
+   "date": "2026-12-01",
+   "opp": "Louisville Cardinals",
+   "home": false,
+   "res": "W",
+   "score": "77-64",
+   "pts": 15,
+   "reb": 16,
+   "ast": 0,
+   "stl": 1,
+   "blk": 0,
+   "gs": 15.2
   },
   {
    "id": "alex-bieliauskas",
@@ -112,38 +160,6 @@
    "stl": 0,
    "blk": 0,
    "gs": 6.6
-  },
-  {
-   "id": "liutauras-lelevicius",
-   "name": "Liutauras Lelevičius",
-   "team": "Clemson Tigers",
-   "date": "2026-12-01",
-   "opp": "Auburn Tigers",
-   "home": true,
-   "res": "L",
-   "score": "51-76",
-   "pts": 7,
-   "reb": 4,
-   "ast": 0,
-   "stl": 1,
-   "blk": 0,
-   "gs": 2.8
-  },
-  {
-   "id": "paulius-narvilas",
-   "name": "Paulius Narvilas",
-   "team": "VMI Keydets",
-   "date": "2026-12-01",
-   "opp": "UNC Greensboro Spartans",
-   "home": true,
-   "res": "W",
-   "score": "83-80",
-   "pts": 5,
-   "reb": 6,
-   "ast": 0,
-   "stl": 0,
-   "blk": 0,
-   "gs": 0.6
   }
  ]
 }

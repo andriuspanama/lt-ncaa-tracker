@@ -3338,9 +3338,9 @@
   "team": "Arizona Wildcats",
   "opponent": "LSU New Orleans Privateers",
   "home": true,
-  "state": "in",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "97",
+  "against": "63",
   "opp_rank": null
  },
  {
@@ -3349,9 +3349,9 @@
   "team": "Texas",
   "opponent": "Louisville Cardinals",
   "home": false,
-  "state": "in",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "77",
+  "against": "64",
   "opp_rank": 7
  },
  {
@@ -3360,9 +3360,9 @@
   "team": "UT Arlington",
   "opponent": "Colorado State Rams",
   "home": false,
-  "state": "in",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "74",
+  "against": "95",
   "opp_rank": null
  },
  {
@@ -3371,9 +3371,9 @@
   "team": "Florida Gators",
   "opponent": "Duke Blue Devils",
   "home": true,
-  "state": "in",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "63",
+  "against": "74",
   "opp_rank": 13
  },
  {
@@ -3382,9 +3382,9 @@
   "team": "Saint Mary's",
   "opponent": "Hofstra Pride",
   "home": true,
-  "state": "in",
-  "for": "43",
-  "against": "39",
+  "state": "post",
+  "for": "81",
+  "against": "71",
   "opp_rank": null
  },
  {

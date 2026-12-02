@@ -186,6 +186,17 @@
     "link": "http://www.espn.com/ncb/recap?gameId=401921735",
     "player": "paulius-murauskas"
    }
+  ],
+  "401911313": [
+   {
+    "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1202/80f32cc2-8bc8-447f-8c46-8683e3d36316/80f32cc2-8bc8-447f-8c46-8683e3d36316.jpg",
+    "caption": "Brown Bears vs. Rhode Island Rams: Game Highlights Brown Bears vs. Rhode Island Rams: Game Highlights",
+    "credit": null,
+    "w": 576,
+    "h": 324,
+    "link": "http://www.espn.com/ncb/recap?gameId=401911313",
+    "player": "matas-deniusas"
+   }
   ]
  },
  "checked": {
@@ -417,7 +428,11 @@
   "401911313": "2026-12-02",
   "401929390": "2026-12-02",
   "401918973": "2026-12-02",
-  "401925689": "2026-12-02"
+  "401925689": "2026-12-02",
+  "401909744": "2026-12-02",
+  "401917554": "2026-12-02",
+  "401929177": "2026-12-02",
+  "401906870": "2026-12-02"
  },
  "videos": {
   "401920692": [
@@ -885,6 +900,13 @@
     "player": "paulius-murauskas",
     "headline": "Paulius Murauskas posts double-double to propel Arizona State to 72-57 victory over Montana",
     "link": "http://www.espn.com/ncb/recap?gameId=401921735"
+   }
+  ],
+  "401911313": [
+   {
+    "player": "matas-deniusas",
+    "headline": "Matas Deniusas scores 21 off bench to lead Rhode Island to 78-63 victory over Brown",
+    "link": "http://www.espn.com/ncb/recap?gameId=401911313"
    }
   ]
  }

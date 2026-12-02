@@ -196,5 +196,27 @@
   "tpa": 7,
   "ftm": 2,
   "fta": 3
+ },
+ {
+  "event_id": "401917554",
+  "date": "2026-12-01",
+  "opponent": "Hofstra Pride",
+  "home": true,
+  "result": "W",
+  "score": "81-71",
+  "min": 38,
+  "pts": 26,
+  "reb": 2,
+  "ast": 2,
+  "stl": 1,
+  "blk": 0,
+  "to": 1,
+  "pf": 2,
+  "fgm": 7,
+  "fga": 12,
+  "tpm": 3,
+  "tpa": 7,
+  "ftm": 9,
+  "fta": 9
  }
 ]

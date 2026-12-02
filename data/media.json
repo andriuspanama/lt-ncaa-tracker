@@ -421,7 +421,58 @@
     "ch": "Pac-12",
     "auto": true
    }
+  },
+  "401918973": {
+   "full": {
+    "kind": "yt",
+    "id": "G4QenERRrbA",
+    "title": "Stephen F. Austin vs. SMU Full Game Replay | 2026-27 ACC Men’s Basketball",
+    "ch": "ACC Digital Network",
+    "pub": "2026-12-02T04:32:17+00:00"
+   },
+   "hl": {
+    "kind": "yt",
+    "id": "ZXr1azVdHIs",
+    "title": "Stephen F. Austin vs. SMU Condensed Game | 2026-27 ACC Men’s Basketball",
+    "ch": "ACC Digital Network",
+    "pub": "2026-12-02T03:41:34+00:00"
+   }
+  },
+  "401906870": {
+   "hl": {
+    "kind": "yt",
+    "id": "zLvEZBMZAT0",
+    "title": "Texas vs. Louisville Game Highlights | 2026-27 ACC Men’s Basketball",
+    "ch": "ACC Digital Network",
+    "pub": "2026-12-02T04:38:27+00:00"
+   }
+  },
+  "401929177": {
+   "full": {
+    "kind": "yt",
+    "id": "k_krdoTX91Y",
+    "title": "MEN'S BASKETBALL: Colorado State vs. UT Arlington | December 1, 2026",
+    "ch": "Pac-12",
+    "pub": "2026-12-02T04:19:21+00:00"
+   },
+   "hl": {
+    "kind": "yt",
+    "id": "cY1XJAO6Lwk",
+    "title": "Colorado State Basketball (M): Highlights - UT Arlington (12/1/2026)",
+    "ch": "Colorado State Rams",
+    "auto": true
+   }
+  },
+  "401917554": {
+   "hl": {
+    "kind": "espn",
+    "title": "Hofstra Pride vs. Saint Mary's Gaels: Game Highlights",
+    "thumb": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1202/8620421a-6efe-4a0c-9a44-deeadd4a6e5e/8620421a-6efe-4a0c-9a44-deeadd4a6e5e.jpg",
+    "src": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1202/8620421a-6efe-4a0c-9a44-deeadd4a6e5e/8620421a-6efe-4a0c-9a44-deeadd4a6e5e.mp4",
+    "link": "https://www.espn.com/video/clip/_/id/50660491/game-highlights",
+    "dur": 86
+   }
   }
  },
- "updated": "2026-12-02T03:28:57+00:00"
+ "updated": "2026-12-02T05:56:05+00:00"
 }
