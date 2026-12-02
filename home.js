@@ -21,14 +21,14 @@ const short=n=>{const w=String(n).split(' ');return w.length>1?w[0][0]+'. '+w.sl
 function resCard(r){
   const m=media(r.eid),win=r.result==='W',fo=r.for,ag=r.against,has=fo!=null&&ag!=null;
   const chips=r.pl.map(p=>{const pp=S.byId[p.id]||{id:p.id,name:p.name,team:r.team};
-    return `<a class="pch" style="--tc:${teamColor(r.team)}" href="players/${esc(p.id)}.html">${avatar(pp,'sm')}<span class="pcn"><b>${esc(short(p.name))}</b>${[p.pts,p.reb,p.ast].filter(v=>v>=10).length>1?'<em>Double-double</em>':''}</span><span class="pst3">${[[p.pts,'tšk.'],[p.reb,'atk.'],[p.ast,'perd.']].map(([v,u])=>`<span><b>${v}</b><i>${u}</i></span>`).join('')}</span></a>`}).join('');
-  const tab=(k,ic,l,s)=>`<button type="button" class="gt mv" data-k="${k}">${ic}<span class="long">${l}</span><span class="short">${s}</span></button>`;
+    return `<a class="pch" style="--tc:${teamColor(r.team)}" href="players/${esc(p.id)}.html">${avatar(pp,'sm')}<b>${esc(short(p.name))}</b>${[p.pts,p.reb,p.ast].filter(v=>v>=10).length>1?'<em>DD</em>':''}<span class="pln"><b>${p.pts}</b> tšk · <b>${p.reb}</b> atk · <b>${p.ast}</b> perd</span></a>`}).join('');
+  const tab=(k,ic,l)=>`<button type="button" class="gt mv" data-k="${k}">${ic}<span class="short">${l}</span></button>`;
   return `<article class="gc ${win?'W':'L'}" data-e="${esc(r.eid)}">
-   <div class="gc-meta">${win?'PERGALĖ':'PRALAIMĖJIMAS'} · ${r.home?'NAMUOSE':'IŠVYKOJE'}</div>
    <div class="gc-b"><div class="gc-t"><span class="gc-n">${teamLogo(r.team,'tl')}<b>${esc(r.team)}</b>${confChip(r.team)}</span><span class="gc-s${win?' w':''}">${has?esc(fo):sc(r)}</span></div>
    <div class="gc-t op"><span class="gc-n">${teamLogo(r.opp,'tl')}<span>${esc(r.opp||'?')}</span>${oppChip(r.opp)||rk(r.rank)}</span>${has?`<span class="gc-s${win?'':' w'}">${esc(ag)}</span>`:''}</div></div>
+   <div class="gc-side"><div class="gc-meta">${win?'PERGALĖ':'PRALAIMĖJIMAS'} · ${r.home?'NAMUOSE':'IŠVYKOJE'}</div>
+   <div class="gc-act"><button type="button" class="gt bx" data-e="${esc(r.eid)}">📋<span class="short">Box</span></button>${m.full?tab('full','<i class="yt">▶</i>','Pilnos'):''}${m.hl?tab('hl','⚡','HL'):''}</div></div>
    <div class="gc-who">${chips}</div>
-   <div class="gc-act"><button type="button" class="gt bx" data-e="${esc(r.eid)}">📋<span class="long">Boxscore</span><span class="short">Boxscore</span></button>${m.full?tab('full','<i class="yt">▶</i>','Pilnos rungtynės','Pilnos'):''}${m.hl?tab('hl','⚡','Highlights','Highlights'):''}</div>
    <div class="gc-pl" hidden></div></article>`}
 /* grotuvas kortelės viduje: YouTube (nocookie) arba ESPN video; nieko nesiunčiama ir nesaugoma */
 function openPlayer(card,k){
