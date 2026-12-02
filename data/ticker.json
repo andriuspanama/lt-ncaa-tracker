@@ -18,6 +18,38 @@
    "gs": 25.0
   },
   {
+   "id": "matas-deniusas",
+   "name": "Matas Deniušas",
+   "team": "Rhode Island",
+   "date": "2026-12-01",
+   "opp": "Brown Bears",
+   "home": true,
+   "res": "W",
+   "score": "78-63",
+   "pts": 21,
+   "reb": 6,
+   "ast": 1,
+   "stl": 2,
+   "blk": 0,
+   "gs": 17.7
+  },
+  {
+   "id": "alex-bieliauskas",
+   "name": "Alex Bieliauskas",
+   "team": "South Carolina",
+   "date": "2026-12-01",
+   "opp": "NC State Wolfpack",
+   "home": false,
+   "res": "W",
+   "score": "72-68",
+   "pts": 13,
+   "reb": 10,
+   "ast": 3,
+   "stl": 0,
+   "blk": 2,
+   "gs": 13.5
+  },
+  {
    "id": "vince-buzelis",
    "name": "Vince Buzelis",
    "team": "South Dakota",
@@ -32,6 +64,22 @@
    "stl": 0,
    "blk": 0,
    "gs": 11.9
+  },
+  {
+   "id": "nedas-raupelis",
+   "name": "Nedas Raupelis",
+   "team": "Rhode Island",
+   "date": "2026-12-01",
+   "opp": "Brown Bears",
+   "home": true,
+   "res": "W",
+   "score": "78-63",
+   "pts": 6,
+   "reb": 5,
+   "ast": 0,
+   "stl": 2,
+   "blk": 2,
+   "gs": 9.5
   },
   {
    "id": "liutauras-lelevicius",

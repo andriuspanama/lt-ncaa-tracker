@@ -422,7 +422,7 @@
    "new": []
   },
   "alex-bieliauskas": {
-   "gp": 7,
+   "gp": 8,
    "records": {
     "pts": {
      "v": 25,
@@ -440,10 +440,10 @@
     },
     "ast": {
      "v": 3,
-     "date": "2026-11-18",
-     "eid": "401921141",
-     "opp": "Elon Phoenix",
-     "home": true
+     "date": "2026-12-01",
+     "eid": "401918962",
+     "opp": "NC State Wolfpack",
+     "home": false
     },
     "stl": {
      "v": 1,
@@ -454,10 +454,10 @@
     },
     "blk": {
      "v": 2,
-     "date": "2026-11-11",
-     "eid": "401921821",
-     "opp": "Saint Peter's Peacocks",
-     "home": true
+     "date": "2026-12-01",
+     "eid": "401918962",
+     "opp": "NC State Wolfpack",
+     "home": false
     },
     "tpm": {
      "v": 3,
@@ -468,26 +468,11 @@
     }
    },
    "counts": {
-    "dd": 2,
+    "dd": 3,
     "p20": 2,
     "t3": 3
    },
-   "new": [
-    {
-     "stat": "pts",
-     "v": 25,
-     "prev": 23,
-     "date": "2026-11-26",
-     "opp": "Arizona State Sun Devils"
-    },
-    {
-     "stat": "reb",
-     "v": 13,
-     "prev": 12,
-     "date": "2026-11-26",
-     "opp": "Arizona State Sun Devils"
-    }
-   ]
+   "new": []
   },
   "gabrielius-bubnys": {
    "gp": 6,
@@ -750,7 +735,7 @@
    "new": []
   },
   "nedas-raupelis": {
-   "gp": 8,
+   "gp": 9,
    "records": {
     "pts": {
      "v": 11,
@@ -773,12 +758,19 @@
      "opp": "UAB Blazers",
      "home": false
     },
+    "stl": {
+     "v": 2,
+     "date": "2026-12-01",
+     "eid": "401911313",
+     "opp": "Brown Bears",
+     "home": true
+    },
     "blk": {
-     "v": 1,
-     "date": "2026-11-22",
-     "eid": "401919020",
-     "opp": "UAB Blazers",
-     "home": false
+     "v": 2,
+     "date": "2026-12-01",
+     "eid": "401911313",
+     "opp": "Brown Bears",
+     "home": true
     }
    },
    "counts": {},
@@ -872,13 +864,13 @@
    "new": []
   },
   "matas-deniusas": {
-   "gp": 7,
+   "gp": 8,
    "records": {
     "pts": {
-     "v": 16,
-     "date": "2026-11-12",
-     "eid": "401920064",
-     "opp": "Maryland Eastern Shore Hawks",
+     "v": 21,
+     "date": "2026-12-01",
+     "eid": "401911313",
+     "opp": "Brown Bears",
      "home": true
     },
     "reb": {
@@ -890,16 +882,16 @@
     },
     "ast": {
      "v": 1,
-     "date": "2026-11-22",
-     "eid": "401919020",
-     "opp": "UAB Blazers",
-     "home": false
+     "date": "2026-12-01",
+     "eid": "401911313",
+     "opp": "Brown Bears",
+     "home": true
     },
     "stl": {
      "v": 2,
-     "date": "2026-11-10",
-     "eid": "401920063",
-     "opp": "Maine Black Bears",
+     "date": "2026-12-01",
+     "eid": "401911313",
+     "opp": "Brown Bears",
      "home": true
     },
     "tpm": {
@@ -912,9 +904,18 @@
    },
    "counts": {
     "dd": 1,
+    "p20": 1,
     "ft": 1
    },
-   "new": []
+   "new": [
+    {
+     "stat": "pts",
+     "v": 21,
+     "prev": 16,
+     "date": "2026-12-01",
+     "opp": "Brown Bears"
+    }
+   ]
   },
   "nojus-indrusaitis": {
    "gp": 8,
@@ -1368,7 +1369,7 @@
    "new": []
   },
   "petras-padegimas": {
-   "gp": 8,
+   "gp": 9,
    "records": {
     "pts": {
      "v": 4,

@@ -152,5 +152,27 @@
   "tpa": 1,
   "ftm": 1,
   "fta": 2
+ },
+ {
+  "event_id": "401911313",
+  "date": "2026-12-01",
+  "opponent": "Brown Bears",
+  "home": true,
+  "result": "W",
+  "score": "78-63",
+  "min": 30,
+  "pts": 21,
+  "reb": 6,
+  "ast": 1,
+  "stl": 2,
+  "blk": 0,
+  "to": 2,
+  "pf": 3,
+  "fgm": 4,
+  "fga": 10,
+  "tpm": 1,
+  "tpa": 2,
+  "ftm": 12,
+  "fta": 13
  }
 ]

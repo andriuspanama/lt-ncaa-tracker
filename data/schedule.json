@@ -3272,9 +3272,9 @@
   "team": "Georgia State",
   "opponent": "Mercer Bears",
   "home": true,
-  "state": "in",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "86",
+  "against": "87",
   "opp_rank": null
  },
  {
@@ -3283,9 +3283,9 @@
   "team": "Mercer",
   "opponent": "Georgia State Panthers",
   "home": false,
-  "state": "in",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "87",
+  "against": "86",
   "opp_rank": null
  },
  {
@@ -3294,9 +3294,9 @@
   "team": "Rhode Island",
   "opponent": "Brown Bears",
   "home": true,
-  "state": "in",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "78",
+  "against": "63",
   "opp_rank": null
  },
  {
@@ -3305,9 +3305,9 @@
   "team": "South Carolina",
   "opponent": "NC State Wolfpack",
   "home": false,
-  "state": "in",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "72",
+  "against": "68",
   "opp_rank": null
  },
  {
@@ -3317,8 +3317,8 @@
   "opponent": "Alcorn State Braves",
   "home": true,
   "state": "in",
-  "for": "45",
-  "against": "18",
+  "for": null,
+  "against": null,
   "opp_rank": null
  },
  {
@@ -3338,9 +3338,9 @@
   "team": "Arizona Wildcats",
   "opponent": "LSU New Orleans Privateers",
   "home": true,
-  "state": "pre",
-  "for": null,
-  "against": null,
+  "state": "in",
+  "for": "60",
+  "against": "28",
   "opp_rank": null
  },
  {
@@ -3349,7 +3349,7 @@
   "team": "Texas",
   "opponent": "Louisville Cardinals",
   "home": false,
-  "state": "pre",
+  "state": "in",
   "for": null,
   "against": null,
   "opp_rank": 7
@@ -3360,7 +3360,7 @@
   "team": "UT Arlington",
   "opponent": "Colorado State Rams",
   "home": false,
-  "state": "pre",
+  "state": "in",
   "for": null,
   "against": null,
   "opp_rank": null
@@ -3371,7 +3371,7 @@
   "team": "Florida Gators",
   "opponent": "Duke Blue Devils",
   "home": true,
-  "state": "pre",
+  "state": "in",
   "for": null,
   "against": null,
   "opp_rank": 13
@@ -3382,7 +3382,7 @@
   "team": "Saint Mary's",
   "opponent": "Hofstra Pride",
   "home": true,
-  "state": "pre",
+  "state": "in",
   "for": null,
   "against": null,
   "opp_rank": null

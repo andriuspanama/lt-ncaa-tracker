@@ -152,5 +152,27 @@
   "tpa": 4,
   "ftm": 8,
   "fta": 10
+ },
+ {
+  "event_id": "401918962",
+  "date": "2026-12-01",
+  "opponent": "NC State Wolfpack",
+  "home": false,
+  "result": "W",
+  "score": "72-68",
+  "min": 31,
+  "pts": 13,
+  "reb": 10,
+  "ast": 3,
+  "stl": 0,
+  "blk": 2,
+  "to": 2,
+  "pf": 4,
+  "fgm": 4,
+  "fga": 8,
+  "tpm": 1,
+  "tpa": 3,
+  "ftm": 4,
+  "fta": 5
  }
 ]

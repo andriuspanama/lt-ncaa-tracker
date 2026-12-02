@@ -286,7 +286,90 @@
     "link": "https://www.espn.com/video/clip/_/id/50658683/game-highlights",
     "dur": 84
    }
+  },
+  "401918077": {
+   "hl": {
+    "kind": "yt",
+    "id": "cEV2juzvf70",
+    "title": "Auburn vs. Clemson Game Highlights | 2026-27 ACC Men’s Basketball",
+    "ch": "ACC Digital Network",
+    "pub": "2026-12-02T02:07:19+00:00"
+   }
+  },
+  "401929390": {
+   "hl": {
+    "kind": "espn",
+    "title": "Mercer Bears vs. Georgia St Panthers: Game Highlights",
+    "thumb": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1202/cb7ba0a7-1c3e-4f53-b740-153babfc384f/cb7ba0a7-1c3e-4f53-b740-153babfc384f.jpg",
+    "src": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1202/cb7ba0a7-1c3e-4f53-b740-153babfc384f/cb7ba0a7-1c3e-4f53-b740-153babfc384f.mp4",
+    "link": "https://www.espn.com/video/clip/_/id/50659024/game-highlights",
+    "dur": 79
+   }
+  },
+  "401911313": {
+   "hl": {
+    "kind": "espn",
+    "title": "Brown Bears vs. Rhode Island Rams: Game Highlights",
+    "thumb": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1202/80f32cc2-8bc8-447f-8c46-8683e3d36316/80f32cc2-8bc8-447f-8c46-8683e3d36316.jpg",
+    "src": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1202/80f32cc2-8bc8-447f-8c46-8683e3d36316/80f32cc2-8bc8-447f-8c46-8683e3d36316.mp4",
+    "link": "https://www.espn.com/video/clip/_/id/50659156/game-highlights",
+    "dur": 83
+   }
+  },
+  "401918962": {
+   "hl": {
+    "kind": "yt",
+    "id": "fjtj8N6SruU",
+    "title": "South Carolina vs. NC State Game Highlights | 2026-27 ACC Men’s Basketball",
+    "ch": "ACC Digital Network",
+    "pub": "2026-12-02T02:20:31+00:00"
+   }
+  },
+  "401919020": {
+   "hl": {
+    "kind": "yt",
+    "id": "Hm2v73eflno",
+    "title": "MBB Game Highlights: UAB vs. Rhode Island (November 22, 2026)",
+    "ch": "American Conference",
+    "auto": true
+   }
+  },
+  "401916318": {
+   "hl": {
+    "kind": "yt",
+    "id": "C8aNc6pgPow",
+    "title": "UMBC at Ohio State | Highlights | Big Ten Basketball | 11/19/2026",
+    "ch": "Big Ten Men's Basketball",
+    "auto": true
+   }
+  },
+  "401921734": {
+   "hl": {
+    "kind": "yt",
+    "id": "8LfSRlZ6iSo",
+    "title": "Arizona State Men's Basketball vs. Oakland Golden Grizzlies Game Highlights | 11.18.26",
+    "ch": "Sun Devil Athletics",
+    "auto": true
+   }
+  },
+  "401926064": {
+   "hl": {
+    "kind": "yt",
+    "id": "uw6w_9Qzu9k",
+    "title": "South Dakota at Nebraska | Highlights | Big Ten Basketball | 11/18/2026",
+    "ch": "Big Ten Men's Basketball",
+    "auto": true
+   }
+  },
+  "401920706": {
+   "hl": {
+    "kind": "yt",
+    "id": "6GRY0Mz0tHg",
+    "title": "Lipscomb at Purdue | Highlights | Big Ten Basketball | 11/17/2026",
+    "ch": "Big Ten Men's Basketball",
+    "auto": true
+   }
   }
  },
- "updated": "2026-12-02T01:56:17+00:00"
+ "updated": "2026-12-02T02:54:35+00:00"
 }
