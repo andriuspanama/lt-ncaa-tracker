@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "teams": {
   "Abilene Christian Wildcats": {
    "conf": "UAC",
@@ -7,13 +7,6 @@
    "location": "Abilene Christian",
    "color": "592d82",
    "alt": "b1b3b3"
-  },
-  "Air Force Falcons": {
-   "conf": "Mountain West",
-   "tier": "B",
-   "location": "Air Force",
-   "color": "003594",
-   "alt": "ffffff"
   },
   "Akron Zips": {
    "conf": "MAC",
@@ -2471,13 +2464,6 @@
    "location": "Abilene Christian",
    "color": "592d82",
    "alt": "b1b3b3"
-  },
-  "Air Force": {
-   "conf": "Mountain West",
-   "tier": "B",
-   "location": "Air Force",
-   "color": "003594",
-   "alt": "ffffff"
   },
   "Akron": {
    "conf": "MAC",

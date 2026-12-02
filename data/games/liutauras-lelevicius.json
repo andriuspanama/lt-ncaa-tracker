@@ -152,5 +152,27 @@
   "tpa": 2,
   "ftm": 2,
   "fta": 2
+ },
+ {
+  "event_id": "401918077",
+  "date": "2026-12-01",
+  "opponent": "Auburn Tigers",
+  "home": true,
+  "result": "L",
+  "score": "51-76",
+  "min": 27,
+  "pts": 7,
+  "reb": 4,
+  "ast": 0,
+  "stl": 1,
+  "blk": 0,
+  "to": 1,
+  "pf": 0,
+  "fgm": 3,
+  "fga": 10,
+  "tpm": 1,
+  "tpa": 3,
+  "ftm": 0,
+  "fta": 1
  }
 ]

@@ -1,10 +1,56 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "min_games": 10,
  "window": 5,
  "max_gp": 11,
- "eligible": 3,
+ "eligible": 4,
  "players": {
+  "paulius-narvilas": {
+   "gp": 10,
+   "season": {
+    "ppg": 7.0,
+    "mpg": 24.8,
+    "rpg": 4.2,
+    "apg": 0.6,
+    "imp": 5.2,
+    "fga": 5.4
+   },
+   "last5": {
+    "ppg": 10.0,
+    "mpg": 29.2,
+    "rpg": 4.4,
+    "apg": 1.0,
+    "imp": 7.6,
+    "fga": 7.2
+   },
+   "prev": {
+    "ppg": 4.0,
+    "mpg": 20.4,
+    "rpg": 4.0,
+    "apg": 0.2,
+    "imp": 2.8,
+    "fga": 3.6
+   },
+   "d_imp": 2.4,
+   "d_ppg": 3.0,
+   "d_mpg": 4.4,
+   "tags": [
+    "progress",
+    "minutes_up"
+   ],
+   "spark": [
+    2,
+    2,
+    4,
+    10,
+    2,
+    8,
+    10,
+    10,
+    17,
+    5
+   ]
+  },
   "vince-buzelis": {
    "gp": 11,
    "season": {
@@ -137,16 +183,22 @@
    ]
   }
  },
- "hot": [],
+ "hot": [
+  "paulius-narvilas"
+ ],
  "cold": [
   "kajus-kublickas"
  ],
  "tags": {
-  "progress": [],
+  "progress": [
+   "paulius-narvilas"
+  ],
   "best": [],
   "role_down": [
    "titas-sargiunas"
   ],
-  "minutes_up": []
+  "minutes_up": [
+   "paulius-narvilas"
+  ]
  }
 }

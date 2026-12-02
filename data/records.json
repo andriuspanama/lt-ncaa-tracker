@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-01",
- "newest": "2026-11-30",
+ "updated": "2026-12-02",
+ "newest": "2026-12-01",
  "players": {
   "motiejus-krivas": {
    "gp": 8,
@@ -226,7 +226,7 @@
    "new": []
   },
   "paulius-narvilas": {
-   "gp": 9,
+   "gp": 10,
    "records": {
     "pts": {
      "v": 17,
@@ -265,25 +265,17 @@
     },
     "tpm": {
      "v": 1,
-     "date": "2026-11-28",
-     "eid": "401911242",
-     "opp": "Richmond Spiders",
-     "home": false
+     "date": "2026-12-01",
+     "eid": "401911819",
+     "opp": "UNC Greensboro Spartans",
+     "home": true
     }
    },
    "counts": {},
-   "new": [
-    {
-     "stat": "pts",
-     "v": 17,
-     "prev": 10,
-     "date": "2026-11-28",
-     "opp": "Richmond Spiders"
-    }
-   ]
+   "new": []
   },
   "liutauras-lelevicius": {
-   "gp": 7,
+   "gp": 8,
    "records": {
     "pts": {
      "v": 21,
@@ -308,10 +300,10 @@
     },
     "stl": {
      "v": 1,
-     "date": "2026-11-24",
-     "eid": "401921711",
-     "opp": "Washington Huskies",
-     "home": false
+     "date": "2026-12-01",
+     "eid": "401918077",
+     "opp": "Auburn Tigers",
+     "home": true
     },
     "blk": {
      "v": 1,

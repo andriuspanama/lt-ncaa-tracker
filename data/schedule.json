@@ -3250,9 +3250,9 @@
   "team": "VMI Keydets",
   "opponent": "UNC Greensboro Spartans",
   "home": true,
-  "state": "pre",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "83",
+  "against": "80",
   "opp_rank": null
  },
  {
@@ -3261,9 +3261,9 @@
   "team": "Clemson Tigers",
   "opponent": "Auburn Tigers",
   "home": true,
-  "state": "pre",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "51",
+  "against": "76",
   "opp_rank": null
  },
  {
@@ -3272,7 +3272,7 @@
   "team": "Georgia State",
   "opponent": "Mercer Bears",
   "home": true,
-  "state": "pre",
+  "state": "in",
   "for": null,
   "against": null,
   "opp_rank": null
@@ -3283,7 +3283,7 @@
   "team": "Mercer",
   "opponent": "Georgia State Panthers",
   "home": false,
-  "state": "pre",
+  "state": "in",
   "for": null,
   "against": null,
   "opp_rank": null
@@ -3294,7 +3294,7 @@
   "team": "Rhode Island",
   "opponent": "Brown Bears",
   "home": true,
-  "state": "pre",
+  "state": "in",
   "for": null,
   "against": null,
   "opp_rank": null
@@ -3305,7 +3305,7 @@
   "team": "South Carolina",
   "opponent": "NC State Wolfpack",
   "home": false,
-  "state": "pre",
+  "state": "in",
   "for": null,
   "against": null,
   "opp_rank": null
@@ -3316,9 +3316,9 @@
   "team": "Iowa State",
   "opponent": "Alcorn State Braves",
   "home": true,
-  "state": "pre",
-  "for": null,
-  "against": null,
+  "state": "in",
+  "for": "45",
+  "against": "18",
   "opp_rank": null
  },
  {
@@ -3327,7 +3327,7 @@
   "team": "Stephen F. Austin",
   "opponent": "SMU Mustangs",
   "home": false,
-  "state": "pre",
+  "state": "in",
   "for": null,
   "against": null,
   "opp_rank": null

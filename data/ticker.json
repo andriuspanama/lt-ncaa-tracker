@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "items": [
   {
    "id": "paulius-murauskas",
@@ -18,38 +18,6 @@
    "gs": 25.0
   },
   {
-   "id": "dovydas-butka",
-   "name": "Dovydas Butka",
-   "team": "Boise State",
-   "date": "2026-11-29",
-   "opp": "North Dakota State Bison",
-   "home": true,
-   "res": "W",
-   "score": "97-73",
-   "pts": 21,
-   "reb": 10,
-   "ast": 4,
-   "stl": 1,
-   "blk": 2,
-   "gs": 23.6
-  },
-  {
-   "id": "ernas-valauskas",
-   "name": "Ernas Valauskas",
-   "team": "Dartmouth Big Green",
-   "date": "2026-11-29",
-   "opp": "App State Mountaineers",
-   "home": false,
-   "res": "L",
-   "score": "84-85",
-   "pts": 19,
-   "reb": 4,
-   "ast": 0,
-   "stl": 0,
-   "blk": 0,
-   "gs": 13.5
-  },
-  {
    "id": "vince-buzelis",
    "name": "Vince Buzelis",
    "team": "South Dakota",
@@ -66,52 +34,36 @@
    "gs": 11.9
   },
   {
-   "id": "titas-sargiunas",
-   "name": "Titas Sargiūnas",
-   "team": "Lipscomb",
-   "date": "2026-11-29",
-   "opp": "Ohio State Buckeyes",
-   "home": false,
-   "res": "L",
-   "score": "71-93",
-   "pts": 9,
-   "reb": 6,
-   "ast": 4,
-   "stl": 1,
-   "blk": 1,
-   "gs": 6.2
-  },
-  {
-   "id": "petras-padegimas",
-   "name": "Petras Padegimas",
-   "team": "Mercer",
-   "date": "2026-11-29",
-   "opp": "Georgia Southern-East Georgia Golden Eagles",
+   "id": "liutauras-lelevicius",
+   "name": "Liutauras Lelevičius",
+   "team": "Clemson Tigers",
+   "date": "2026-12-01",
+   "opp": "Auburn Tigers",
    "home": true,
-   "res": "W",
-   "score": "95-56",
-   "pts": 4,
+   "res": "L",
+   "score": "51-76",
+   "pts": 7,
    "reb": 4,
    "ast": 0,
    "stl": 1,
    "blk": 0,
-   "gs": 5.0
+   "gs": 2.8
   },
   {
-   "id": "rytis-petraitis",
-   "name": "Rytis Petraitis",
-   "team": "New Mexico",
-   "date": "2026-11-29",
-   "opp": "Utah State Aggies",
+   "id": "paulius-narvilas",
+   "name": "Paulius Narvilas",
+   "team": "VMI Keydets",
+   "date": "2026-12-01",
+   "opp": "UNC Greensboro Spartans",
    "home": true,
    "res": "W",
-   "score": "77-71",
-   "pts": 2,
-   "reb": 2,
-   "ast": 1,
-   "stl": 2,
-   "blk": 1,
-   "gs": 2.4
+   "score": "83-80",
+   "pts": 5,
+   "reb": 6,
+   "ast": 0,
+   "stl": 0,
+   "blk": 0,
+   "gs": 0.6
   }
  ]
 }

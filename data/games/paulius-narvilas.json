@@ -196,5 +196,27 @@
   "tpa": 2,
   "ftm": 2,
   "fta": 3
+ },
+ {
+  "event_id": "401911819",
+  "date": "2026-12-01",
+  "opponent": "UNC Greensboro Spartans",
+  "home": true,
+  "result": "W",
+  "score": "83-80",
+  "min": 28,
+  "pts": 5,
+  "reb": 6,
+  "ast": 0,
+  "stl": 0,
+  "blk": 0,
+  "to": 1,
+  "pf": 2,
+  "fgm": 2,
+  "fga": 8,
+  "tpm": 1,
+  "tpa": 3,
+  "ftm": 0,
+  "fta": 2
  }
 ]

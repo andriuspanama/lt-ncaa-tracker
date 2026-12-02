@@ -276,7 +276,17 @@
     "ch": "Pac-12",
     "auto": true
    }
+  },
+  "401911819": {
+   "hl": {
+    "kind": "espn",
+    "title": "UNC Greensboro Spartans vs. VMI Keydets: Game Highlights",
+    "thumb": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1202/2cc528ce-6b71-4a87-adff-118bba5a0739/2cc528ce-6b71-4a87-adff-118bba5a0739.jpg",
+    "src": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1202/2cc528ce-6b71-4a87-adff-118bba5a0739/2cc528ce-6b71-4a87-adff-118bba5a0739.mp4",
+    "link": "https://www.espn.com/video/clip/_/id/50658683/game-highlights",
+    "dur": 84
+   }
   }
  },
- "updated": "2026-12-01T16:59:05+00:00"
+ "updated": "2026-12-02T01:56:17+00:00"
 }
