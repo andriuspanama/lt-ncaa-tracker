@@ -415,7 +415,9 @@
   "401918077": "2026-12-02",
   "401918962": "2026-12-02",
   "401911313": "2026-12-02",
-  "401929390": "2026-12-02"
+  "401929390": "2026-12-02",
+  "401918973": "2026-12-02",
+  "401925689": "2026-12-02"
  },
  "videos": {
   "401920692": [
@@ -710,6 +712,16 @@
     "thumb": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1201/f76a55ed-bf2a-4750-8aaa-067df133d500/f76a55ed-bf2a-4750-8aaa-067df133d500.jpg",
     "src": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1201/f76a55ed-bf2a-4750-8aaa-067df133d500/f76a55ed-bf2a-4750-8aaa-067df133d500.mp4",
     "link": "https://www.espn.com/video/clip/_/id/50650194/paulius-murauskas-gets-hoop-harm"
+   }
+  ],
+  "401925689": [
+   {
+    "player": "dominykas-pleta",
+    "headline": "Dominykas Pleta throws down powerful slam dunk vs. Alcorn State Braves",
+    "duration": 14,
+    "thumb": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1202/b7e065fd-a180-4a00-89fc-9164a2eecd0c/b7e065fd-a180-4a00-89fc-9164a2eecd0c.jpg",
+    "src": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1202/b7e065fd-a180-4a00-89fc-9164a2eecd0c/b7e065fd-a180-4a00-89fc-9164a2eecd0c.mp4",
+    "link": "https://www.espn.com/video/clip/_/id/50658744/dominykas-pleta-throws-powerful-slam-dunk-vs-alcorn-state-braves"
    }
   ]
  },

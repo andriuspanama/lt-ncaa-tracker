@@ -3316,9 +3316,9 @@
   "team": "Iowa State",
   "opponent": "Alcorn State Braves",
   "home": true,
-  "state": "in",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "96",
+  "against": "50",
   "opp_rank": null
  },
  {
@@ -3327,9 +3327,9 @@
   "team": "Stephen F. Austin",
   "opponent": "SMU Mustangs",
   "home": false,
-  "state": "in",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "92",
+  "against": "98",
   "opp_rank": null
  },
  {
@@ -3339,8 +3339,8 @@
   "opponent": "LSU New Orleans Privateers",
   "home": true,
   "state": "in",
-  "for": "60",
-  "against": "28",
+  "for": null,
+  "against": null,
   "opp_rank": null
  },
  {
@@ -3383,8 +3383,8 @@
   "opponent": "Hofstra Pride",
   "home": true,
   "state": "in",
-  "for": null,
-  "against": null,
+  "for": "43",
+  "against": "39",
   "opp_rank": null
  },
  {

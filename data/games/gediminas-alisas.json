@@ -152,5 +152,27 @@
   "tpa": 0,
   "ftm": 5,
   "fta": 7
+ },
+ {
+  "event_id": "401918973",
+  "date": "2026-12-01",
+  "opponent": "SMU Mustangs",
+  "home": false,
+  "result": "L",
+  "score": "92-98",
+  "min": 24,
+  "pts": 10,
+  "reb": 5,
+  "ast": 3,
+  "stl": 0,
+  "blk": 0,
+  "to": 3,
+  "pf": 1,
+  "fgm": 4,
+  "fga": 5,
+  "tpm": 0,
+  "tpa": 0,
+  "ftm": 2,
+  "fta": 3
  }
 ]

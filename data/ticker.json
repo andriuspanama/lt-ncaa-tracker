@@ -82,6 +82,38 @@
    "gs": 9.5
   },
   {
+   "id": "gediminas-alisas",
+   "name": "Gediminas Alisas",
+   "team": "Stephen F. Austin",
+   "date": "2026-12-01",
+   "opp": "SMU Mustangs",
+   "home": false,
+   "res": "L",
+   "score": "92-98",
+   "pts": 10,
+   "reb": 5,
+   "ast": 3,
+   "stl": 0,
+   "blk": 0,
+   "gs": 8.9
+  },
+  {
+   "id": "dominykas-pleta",
+   "name": "Dominykas Pleta",
+   "team": "Iowa State",
+   "date": "2026-12-01",
+   "opp": "Alcorn State Braves",
+   "home": true,
+   "res": "W",
+   "score": "96-50",
+   "pts": 7,
+   "reb": 4,
+   "ast": 1,
+   "stl": 0,
+   "blk": 0,
+   "gs": 6.6
+  },
+  {
    "id": "liutauras-lelevicius",
    "name": "Liutauras Lelevičius",
    "team": "Clemson Tigers",

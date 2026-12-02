@@ -329,7 +329,7 @@
    "new": []
   },
   "gediminas-alisas": {
-   "gp": 7,
+   "gp": 8,
    "records": {
     "pts": {
      "v": 18,
@@ -1446,7 +1446,7 @@
    "new": []
   },
   "dominykas-pleta": {
-   "gp": 7,
+   "gp": 8,
    "records": {
     "pts": {
      "v": 15,
@@ -1487,15 +1487,7 @@
    "counts": {
     "s3": 1
    },
-   "new": [
-    {
-     "stat": "stl",
-     "v": 3,
-     "prev": 2,
-     "date": "2026-11-27",
-     "opp": "St. John's Red Storm"
-    }
-   ]
+   "new": []
   },
   "titas-sargiunas": {
    "gp": 10,

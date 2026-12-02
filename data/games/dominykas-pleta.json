@@ -152,5 +152,27 @@
   "tpa": 0,
   "ftm": 5,
   "fta": 8
+ },
+ {
+  "event_id": "401925689",
+  "date": "2026-12-01",
+  "opponent": "Alcorn State Braves",
+  "home": true,
+  "result": "W",
+  "score": "96-50",
+  "min": 15,
+  "pts": 7,
+  "reb": 4,
+  "ast": 1,
+  "stl": 0,
+  "blk": 0,
+  "to": 1,
+  "pf": 2,
+  "fgm": 3,
+  "fga": 3,
+  "tpm": 0,
+  "tpa": 0,
+  "ftm": 1,
+  "fta": 2
  }
 ]
