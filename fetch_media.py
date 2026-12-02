@@ -151,6 +151,12 @@ def parse_search(html):
         elif isinstance(x, list): stack.extend(x)
     return out
 
+LOCS = {}
+def loc(name):
+    """„Arizona Wildcats“ → „Arizona“, „LSU New Orleans Privateers“ → „LSU New Orleans“ (kaip komandas vadina kanalai)."""
+    w = name.split()
+    return LOCS.get(name) or (" ".join(w[:-1]) if len(w) > 1 else name)
+
 def match(ev, vids, kind, vmap, order):
     """Geriausias vaizdo įrašas rungtynėms: abi komandos pavadinime, paskelbtas po rungtynių pradžios per YT_WINDOW_DAYS."""
     best = None
@@ -166,6 +172,7 @@ if __name__ == "__main__":
     teams = (load("data/conferences.json", {}) or {}).get("teams", {})
     sched = load("data/schedule.json", [])
     vmap, order = build_index(with_opponents(teams, sched))
+    LOCS.update({k: v.get("location") for k, v in teams.items() if v.get("location")})
     players = load("data/players.json", {"players": []})["players"]
     lt_events = set()
     for p in players:
@@ -220,7 +227,25 @@ if __name__ == "__main__":
                     if ev["teams"] <= teams_in(v["title"], vmap, order) and full_ok(ev, v["title"]):
                         out["events"].setdefault(eid, {})["full"] = {"kind": "yt", "id": v["id"], "title": v["title"][:160], "ch": ch.get("name") or ""}
                         hit += 1; n_yt += 1; print("YouTube (paieška):", ev["name"], "←", v["title"][:70]); break
+        # --- santraukos: RSS rodo tik ~15 naujausių, o konferencijos vakare įkelia dešimtis → ieškome kanale ---
+        if kind == "highlights" and ch.get("search"):
+            teams_cfg = set(ch.get("teams", [])); pairs = {}
+            for ev in evs.values(): pairs[frozenset(ev["teams"])] = pairs.get(frozenset(ev["teams"]), 0) + 1
+            found = {}
+            for eid, ev in evs.items():
+                names = ev["name"].split(" – ")
+                if (now - ev["dt"]).days > 21 or not (set(names) & teams_cfg) or out["events"].get(eid, {}).get("hl", {}).get("kind") == "yt": continue
+                q = f"{loc(names[0])} {loc(names[-1])} highlights"
+                if q not in found:
+                    try: found[q] = search_channel(cid, q)
+                    except Exception as ex: print("Paieškos klaida", q, str(ex)[:70]); found[q] = []
+                for v in found[q]:
+                    if not (hl_ok(ev, v["title"]) and ev["teams"] <= teams_in(v["title"], vmap, order)): continue
+                    if not re.search(r"\b(\d{1,2}[./]\d{1,2}[./]\d{2,4}|20\d\d)\b", v["title"]) and pairs[frozenset(ev["teams"])] > 1: continue   # be datos neaišku, kuri iš kelių rungtynių
+                    out["events"].setdefault(eid, {})["hl"] = {"kind": "yt", "id": v["id"], "title": v["title"][:160], "ch": ch.get("name") or ""}
+                    hit += 1; n_yt += 1; print("YouTube (paieška, hl):", ev["name"], "←", v["title"][:70]); break
         print(f"Kanalas {ch.get('name') or cid} [{kind}]: vaizdo įrašų RSS: {len(vids)}, priskirta rungtynių: {hit}")
+        if vids: print("  RSS apima nuo:", min(v["pub"] for v in vids)[:16], "(jei seniau nei žaistos rungtynės – įrašai iškrito iš 15 naujausių)")
         if hit == 0 and vids: print("  pavyzdžiai:", [v["title"][:50] for v in vids[:3]])
     out["events"] = {k: v for k, v in out["events"].items() if v}
     out["updated"] = now.isoformat(timespec="seconds")

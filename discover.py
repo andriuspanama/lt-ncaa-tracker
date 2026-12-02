@@ -96,13 +96,13 @@ def run(evs, vmap, order, now=None, fetch=search, pause=1.5):
     todo.sort(reverse=True)
     n_full = n_hl = n_q = 0; rejected = load(REJ, {})
     for _, eid in todo[:MAX_PER_RUN]:
-        ev = evs[eid]; names = [t for t in ev["name"].split(" – ")]
+        ev = evs[eid]; names = [f.loc(t) for t in ev["name"].split(" – ")]
         q = f"{names[0]} {names[-1]} men's basketball"
         have = media["events"].get(eid, {})
         try:
             res = fetch(q) if not have.get("full") else []
             if not have.get("hl"):                       # antra paieška santraukoms (oficialūs „highlights“)
-                time.sleep(pause); res = res + fetch(f"{names[0]} {names[-1]} highlights")
+                time.sleep(pause); res = res + fetch(f"{names[0]} vs {names[-1]} highlights")
         except Exception as ex:
             print("Automatinė paieška sustabdyta:", str(ex)[:60], "(gal YouTube blokuoja serverį)"); break
         n_q += 1; cache[eid] = now.isoformat(timespec="seconds")
