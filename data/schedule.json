@@ -3503,9 +3503,9 @@
   "team": "California",
   "opponent": "Utah Utes",
   "home": false,
-  "state": "in",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "78",
+  "against": "74",
   "opp_rank": null
  },
  {
