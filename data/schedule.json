@@ -3393,9 +3393,9 @@
   "team": "UMBC",
   "opponent": "Army Black Knights",
   "home": false,
-  "state": "pre",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "72",
+  "against": "58",
   "opp_rank": null
  },
  {
@@ -3404,9 +3404,9 @@
   "team": "Buffalo",
   "opponent": "Western Michigan Broncos",
   "home": false,
-  "state": "pre",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "64",
+  "against": "75",
   "opp_rank": null
  },
  {
@@ -3415,9 +3415,9 @@
   "team": "Campbell",
   "opponent": "Longwood Lancers",
   "home": false,
-  "state": "pre",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "76",
+  "against": "79",
   "opp_rank": null
  },
  {
@@ -3426,9 +3426,9 @@
   "team": "Dartmouth Big Green",
   "opponent": "Davidson Wildcats",
   "home": false,
-  "state": "pre",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "59",
+  "against": "74",
   "opp_rank": null
  },
  {
@@ -3437,9 +3437,9 @@
   "team": "FIU",
   "opponent": "Florida Atlantic Owls",
   "home": true,
-  "state": "pre",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "83",
+  "against": "97",
   "opp_rank": null
  },
  {
@@ -3448,9 +3448,9 @@
   "team": "Longwood",
   "opponent": "Campbell Fighting Camels",
   "home": true,
-  "state": "pre",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "79",
+  "against": "76",
   "opp_rank": null
  },
  {
@@ -3459,9 +3459,9 @@
   "team": "Northern Kentucky",
   "opponent": "Oakland Golden Grizzlies",
   "home": false,
-  "state": "pre",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "84",
+  "against": "75",
   "opp_rank": null
  },
  {
@@ -3470,9 +3470,9 @@
   "team": "UT Martin",
   "opponent": "Eastern Kentucky Colonels",
   "home": false,
-  "state": "pre",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "72",
+  "against": "67",
   "opp_rank": null
  },
  {
@@ -3481,9 +3481,9 @@
   "team": "Western Michigan",
   "opponent": "Buffalo Bulls",
   "home": true,
-  "state": "pre",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "75",
+  "against": "64",
   "opp_rank": null
  },
  {
@@ -3492,9 +3492,9 @@
   "team": "Lipscomb",
   "opponent": "UNC Asheville Bulldogs",
   "home": true,
-  "state": "pre",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "60",
+  "against": "75",
   "opp_rank": null
  },
  {
@@ -3503,7 +3503,7 @@
   "team": "California",
   "opponent": "Utah Utes",
   "home": false,
-  "state": "pre",
+  "state": "in",
   "for": null,
   "against": null,
   "opp_rank": null

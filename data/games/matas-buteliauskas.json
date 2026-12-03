@@ -152,5 +152,27 @@
   "tpa": 0,
   "ftm": 0,
   "fta": 0
+ },
+ {
+  "event_id": "401911036",
+  "date": "2026-12-02",
+  "opponent": "Western Michigan Broncos",
+  "home": false,
+  "result": "L",
+  "score": "64-75",
+  "min": 14,
+  "pts": 0,
+  "reb": 4,
+  "ast": 1,
+  "stl": 0,
+  "blk": 0,
+  "to": 0,
+  "pf": 2,
+  "fgm": 0,
+  "fga": 1,
+  "tpm": 0,
+  "tpa": 1,
+  "ftm": 0,
+  "fta": 0
  }
 ]

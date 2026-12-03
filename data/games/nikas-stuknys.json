@@ -196,5 +196,27 @@
   "tpa": 1,
   "ftm": 0,
   "fta": 0
+ },
+ {
+  "event_id": "401926735",
+  "date": "2026-12-02",
+  "opponent": "Eastern Kentucky Colonels",
+  "home": false,
+  "result": "W",
+  "score": "72-67",
+  "min": 18,
+  "pts": 0,
+  "reb": 2,
+  "ast": 2,
+  "stl": 0,
+  "blk": 0,
+  "to": 2,
+  "pf": 0,
+  "fgm": 0,
+  "fga": 0,
+  "tpm": 0,
+  "tpa": 0,
+  "ftm": 0,
+  "fta": 0
  }
 ]

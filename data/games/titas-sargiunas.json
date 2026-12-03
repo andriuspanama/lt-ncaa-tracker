@@ -218,5 +218,27 @@
   "tpa": 5,
   "ftm": 0,
   "fta": 0
+ },
+ {
+  "event_id": "401920710",
+  "date": "2026-12-02",
+  "opponent": "UNC Asheville Bulldogs",
+  "home": true,
+  "result": "L",
+  "score": "60-75",
+  "min": 33,
+  "pts": 15,
+  "reb": 5,
+  "ast": 4,
+  "stl": 0,
+  "blk": 0,
+  "to": 3,
+  "pf": 1,
+  "fgm": 5,
+  "fga": 10,
+  "tpm": 3,
+  "tpa": 6,
+  "ftm": 2,
+  "fta": 2
  }
 ]

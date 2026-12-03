@@ -152,5 +152,27 @@
   "tpa": 2,
   "ftm": 0,
   "fta": 0
+ },
+ {
+  "event_id": "401919202",
+  "date": "2026-12-02",
+  "opponent": "Oakland Golden Grizzlies",
+  "home": false,
+  "result": "W",
+  "score": "84-75",
+  "min": 13,
+  "pts": 9,
+  "reb": 2,
+  "ast": 0,
+  "stl": 0,
+  "blk": 0,
+  "to": 0,
+  "pf": 4,
+  "fgm": 3,
+  "fga": 5,
+  "tpm": 3,
+  "tpa": 4,
+  "ftm": 0,
+  "fta": 0
  }
 ]
