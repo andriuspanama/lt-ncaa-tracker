@@ -2,6 +2,22 @@
  "updated": "2026-12-04",
  "items": [
   {
+   "id": "justas-stonkus",
+   "name": "Justas Stonkus",
+   "team": "California Baptist",
+   "date": "2026-12-03",
+   "opp": "UC San Diego Tritons",
+   "home": false,
+   "res": "W",
+   "score": "83-77",
+   "pts": 16,
+   "reb": 6,
+   "ast": 3,
+   "stl": 0,
+   "blk": 0,
+   "gs": 13.9
+  },
+  {
    "id": "arminas-vilkas",
    "name": "Arminas Vilkas",
    "team": "UT Martin",
@@ -144,22 +160,6 @@
    "stl": 0,
    "blk": 0,
    "gs": 1.2
-  },
-  {
-   "id": "nikas-stuknys",
-   "name": "Nikas Stuknys",
-   "team": "UT Martin",
-   "date": "2026-12-02",
-   "opp": "Eastern Kentucky Colonels",
-   "home": false,
-   "res": "W",
-   "score": "72-67",
-   "pts": 0,
-   "reb": 2,
-   "ast": 2,
-   "stl": 0,
-   "blk": 0,
-   "gs": 0.4
   }
  ]
 }

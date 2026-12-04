@@ -3569,9 +3569,9 @@
   "team": "California Baptist",
   "opponent": "UC San Diego Tritons",
   "home": false,
-  "state": "in",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "83",
+  "against": "77",
   "opp_rank": null
  },
  {

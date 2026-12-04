@@ -1578,7 +1578,7 @@
    "new": []
   },
   "justas-stonkus": {
-   "gp": 7,
+   "gp": 8,
    "records": {
     "pts": {
      "v": 18,
@@ -1595,11 +1595,11 @@
      "home": true
     },
     "ast": {
-     "v": 2,
-     "date": "2026-11-11",
-     "eid": "401919734",
-     "opp": "Chicago State Cougars",
-     "home": true
+     "v": 3,
+     "date": "2026-12-03",
+     "eid": "401917377",
+     "opp": "UC San Diego Tritons",
+     "home": false
     },
     "stl": {
      "v": 3,
@@ -1609,18 +1609,26 @@
      "home": false
     },
     "tpm": {
-     "v": 3,
-     "date": "2026-11-11",
-     "eid": "401919734",
-     "opp": "Chicago State Cougars",
-     "home": true
+     "v": 4,
+     "date": "2026-12-03",
+     "eid": "401917377",
+     "opp": "UC San Diego Tritons",
+     "home": false
     }
    },
    "counts": {
-    "t3": 1,
+    "t3": 2,
     "s3": 1
    },
-   "new": []
+   "new": [
+    {
+     "stat": "tpm",
+     "v": 4,
+     "prev": 3,
+     "date": "2026-12-03",
+     "opp": "UC San Diego Tritons"
+    }
+   ]
   },
   "nikas-stuknys": {
    "gp": 10,

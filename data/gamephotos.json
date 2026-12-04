@@ -440,7 +440,8 @@
   "401920710": "2026-12-04",
   "401918058": "2026-12-04",
   "401922225": "2026-12-04",
-  "401919206": "2026-12-04"
+  "401919206": "2026-12-04",
+  "401917377": "2026-12-04"
  },
  "videos": {
   "401920692": [
@@ -755,6 +756,16 @@
     "thumb": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1204/8c643d7e-411f-4dbc-af4b-1759afadf939/8c643d7e-411f-4dbc-af4b-1759afadf939.jpg",
     "src": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1204/8c643d7e-411f-4dbc-af4b-1759afadf939/8c643d7e-411f-4dbc-af4b-1759afadf939.mp4",
     "link": "https://www.espn.com/video/clip/_/id/50679971/mykolas-ivanauskas-fights-defender-1"
+   }
+  ],
+  "401917377": [
+   {
+    "player": "justas-stonkus",
+    "headline": "Justas Stonkus drains trey vs. UC San Diego Tritons",
+    "duration": 12,
+    "thumb": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1204/93a5963e-8ac9-4b02-9198-2e31b0390e85/93a5963e-8ac9-4b02-9198-2e31b0390e85.jpg",
+    "src": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1204/93a5963e-8ac9-4b02-9198-2e31b0390e85/93a5963e-8ac9-4b02-9198-2e31b0390e85.mp4",
+    "link": "https://www.espn.com/video/clip/_/id/50682021/justas-stonkus-drains-trey-vs-uc-san-diego-tritons"
    }
   ]
  },
