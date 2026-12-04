@@ -136,22 +136,10 @@ def search_channel(cid, query):
     return parse_search(r.text)
 
 def parse_search(html):
-    m = re.search(r"ytInitialData\s*=\s*", html)
-    if not m: raise ValueError("YouTube negrąžino rezultatų (galbūt botų apsauga)")
-    data, _ = json.JSONDecoder().raw_decode(html, m.end())
-    out, stack = [], [data]
-    while stack:
-        x = stack.pop()
-        if isinstance(x, dict):
-            v = x.get("videoRenderer")
-            if v:
-                t = "".join(r.get("text", "") for r in v.get("title", {}).get("runs", []))
-                if v.get("videoId") and t: out.append({"id": v["videoId"], "title": t})
-            stack.extend(x.values())
-        elif isinstance(x, list): stack.extend(x)
-    return out
+    """Kanalo paieškos rezultatai (senas ir naujas YouTube išdėstymas) → [{id, title}]."""
+    import discover
+    return [{"id": v["id"], "title": v["title"]} for v in discover.parse_results(html) if v["title"]]
 
-LOCS = {}
 def loc(name):
     """„Arizona Wildcats“ → „Arizona“, „LSU New Orleans Privateers“ → „LSU New Orleans“ (kaip komandas vadina kanalai)."""
     w = name.split()

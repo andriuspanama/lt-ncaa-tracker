@@ -29,9 +29,29 @@ def parse_results(html):
                 out.append({"id": v["videoId"], "title": text(v.get("title")),
                             "ch": text(v.get("ownerText") or v.get("longBylineText")),
                             "len": text(v.get("lengthText")), "when": text(v.get("publishedTimeText"))})
+            lk = x.get("lockupViewModel")
+            if lk and lk.get("contentId") and "VIDEO" in str(lk.get("contentType", "VIDEO")):
+                out.append(parse_lockup(lk))
             stack.extend(x.values())
         elif isinstance(x, list): stack.extend(x)
     return out
+
+def parse_lockup(lk):
+    """Naujesnis YouTube išdėstymas: pavadinimas, kanalas, trukmė ir „prieš kiek laiko“ guli viewModel'iuose."""
+    md = (lk.get("metadata") or {}).get("lockupMetadataViewModel") or {}
+    rows = ((md.get("metadata") or {}).get("contentMetadataViewModel") or {}).get("metadataRows") or []
+    parts = [p.get("text", {}).get("content", "") for r in rows for p in r.get("metadataParts", [])]
+    badges, st = [], [lk.get("contentImage")]
+    while st:
+        y = st.pop()
+        if isinstance(y, dict):
+            t = y.get("thumbnailBadgeViewModel")
+            if t: badges.append(t.get("text", ""))
+            st.extend(y.values())
+        elif isinstance(y, list): st.extend(y)
+    when = next((p for p in parts if re.search(r"\bago\b", p)), "")
+    return {"id": lk["contentId"], "title": (md.get("title") or {}).get("content", ""), "ch": parts[0] if parts else "",
+            "len": next((b for b in badges if re.fullmatch(r"[\d:]+", b or "")), ""), "when": when}
 
 def seconds(s):
     try: p = [int(i) for i in s.split(":")]
@@ -75,8 +95,20 @@ def classify(ev, v, now, f, vmap, order, official):
     if 60 <= n < FULL_MIN * 60 and re.search(r"highlight|recap|condensed|extended", v["title"], re.I): return "hl"
     return None
 
-def search(q):
-    r = requests.get("https://www.youtube.com/results", params={"search_query": q, "sp": "EgIQAQ=="}, headers=H,
+def diagnose(ev, v, now, f, vmap, order, official):
+    """Kodėl YouTube rezultatas netiko (diagnostikai)."""
+    if f.OTHER.search(v["title"]) or re.search(r"\bWBB\b|\bfootball\b", v["title"], re.I): return "kita sporto šaka / moterys"
+    if not ev["teams"] <= f.teams_in(v["title"], vmap, order): return "pavadinime nėra abiejų komandų"
+    d = title_date(v["title"]); game = (ev["dt"] - dt.timedelta(hours=8)).date()
+    if d and abs((d - game).days) > 1: return f"data {d} ≠ {game}"
+    if not d and not when_ok(ev, v, now): return f"paskelbta „{v['when']}“ – netinka"
+    k = classify(ev, v, now, f, vmap, order, lambda n: True)
+    if not k: return f"trukmė „{v['len']}“ / pavadinime nėra highlights|full"
+    return "OK" if official(v["ch"]) else "kanalas neoficialus"
+
+def search(q, recent=False):
+    """recent=True: naujausi pirmi (tinka vakar žaistoms rungtynėms, nes „aktualumo“ rūšiavimas jų gali nerodyti)."""
+    r = requests.get("https://www.youtube.com/results", params={"search_query": q, "sp": "CAISAhAB" if recent else "EgIQAQ=="}, headers=H,
                      cookies={"CONSENT": "YES+1"}, timeout=30)
     r.raise_for_status(); return parse_results(r.text)
 
@@ -94,18 +126,22 @@ def run(evs, vmap, order, now=None, fetch=search, pause=1.5):
             if h < (RECHECK_H if age <= RECENT_DAYS else OLD_RECHECK_D * 24): continue
         todo.append((ev["dt"], eid))
     todo.sort(reverse=True)
-    n_full = n_hl = n_q = 0; rejected = load(REJ, {})
+    n_full = n_hl = n_q = 0; rejected = load(REJ, {}); debug = {}
     for _, eid in todo[:MAX_PER_RUN]:
         ev = evs[eid]; names = [f.loc(t) for t in ev["name"].split(" – ")]
         q = f"{names[0]} {names[-1]} men's basketball"
         have = media["events"].get(eid, {})
+        fresh = (now - ev["dt"]).days <= 7
         try:
-            res = fetch(q) if not have.get("full") else []
+            res = fetch(q, fresh) if not have.get("full") else []
             if not have.get("hl"):                       # antra paieška santraukoms (oficialūs „highlights“)
-                time.sleep(pause); res = res + fetch(f"{names[0]} vs {names[-1]} highlights")
+                time.sleep(pause); res = res + fetch(f"{names[0]} vs {names[-1]} highlights", fresh)
         except Exception as ex:
             print("Automatinė paieška sustabdyta:", str(ex)[:60], "(gal YouTube blokuoja serverį)"); break
         n_q += 1; cache[eid] = now.isoformat(timespec="seconds")
+        if fresh: debug[eid] = {"rungtynės": ev["name"], "rezultatų": len(res), "viršus": [
+            {"kanalas": v["ch"], "pavadinimas": v["title"][:70], "trukmė": v["len"], "kada": v["when"],
+             "kodėl_ne": diagnose(ev, v, now, f, vmap, order, rankinis.official)} for v in res[:12]]}
         for v in res:
             k = classify(ev, v, now, f, vmap, order, lambda n: True)
             if not k: continue
@@ -119,6 +155,7 @@ def run(evs, vmap, order, now=None, fetch=search, pause=1.5):
     media["events"] = {k: v for k, v in media["events"].items() if v}
     json.dump(media, open(MEDIA, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     json.dump(cache, open(CACHE, "w"), indent=0)
+    if debug: json.dump(debug, open("data/discover_debug.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     json.dump(rejected, open(REJ, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     for ch, i in sorted(rejected.items(), key=lambda x: -x[1]["n"])[:15]:
         print(f"Neįtrauktas kanalas (tinkamas įrašas): {ch} ×{i['n']} | {i['pvz']}")
