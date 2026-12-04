@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-03",
- "newest": "2026-12-02",
+ "updated": "2026-12-04",
+ "newest": "2026-12-03",
  "players": {
   "motiejus-krivas": {
    "gp": 9,
@@ -625,7 +625,7 @@
    "new": []
   },
   "vince-buzelis": {
-   "gp": 11,
+   "gp": 12,
    "records": {
     "pts": {
      "v": 26,
@@ -657,16 +657,16 @@
     },
     "blk": {
      "v": 1,
-     "date": "2026-11-22",
-     "eid": "401925942",
-     "opp": "Utah Tech Trailblazers",
+     "date": "2026-12-03",
+     "eid": "401922225",
+     "opp": "North Florida Ospreys",
      "home": false
     },
     "tpm": {
      "v": 1,
-     "date": "2026-11-18",
-     "eid": "401926064",
-     "opp": "Nebraska Cornhuskers",
+     "date": "2026-12-03",
+     "eid": "401922225",
+     "opp": "North Florida Ospreys",
      "home": false
     }
    },
@@ -1277,7 +1277,7 @@
    "new": []
   },
   "kajus-kublickas": {
-   "gp": 10,
+   "gp": 11,
    "records": {
     "pts": {
      "v": 16,
@@ -1818,7 +1818,7 @@
    "new": []
   },
   "mykolas-ivanauskas": {
-   "gp": 6,
+   "gp": 7,
    "records": {
     "pts": {
      "v": 12,
@@ -1828,11 +1828,11 @@
      "home": false
     },
     "reb": {
-     "v": 6,
-     "date": "2026-11-11",
-     "eid": "401920914",
-     "opp": "Clarke Pride",
-     "home": true
+     "v": 7,
+     "date": "2026-12-03",
+     "eid": "401919206",
+     "opp": "Green Bay Phoenix",
+     "home": false
     },
     "ast": {
      "v": 1,
@@ -1843,10 +1843,10 @@
     },
     "stl": {
      "v": 1,
-     "date": "2026-11-11",
-     "eid": "401920914",
-     "opp": "Clarke Pride",
-     "home": true
+     "date": "2026-12-03",
+     "eid": "401919206",
+     "opp": "Green Bay Phoenix",
+     "home": false
     },
     "blk": {
      "v": 3,
@@ -1861,11 +1861,11 @@
    },
    "new": [
     {
-     "stat": "blk",
-     "v": 3,
-     "prev": 2,
-     "date": "2026-11-28",
-     "opp": "Eastern Illinois Panthers"
+     "stat": "reb",
+     "v": 7,
+     "prev": 6,
+     "date": "2026-12-03",
+     "opp": "Green Bay Phoenix"
     }
    ]
   },

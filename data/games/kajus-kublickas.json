@@ -218,5 +218,27 @@
   "tpa": 1,
   "ftm": 2,
   "fta": 2
+ },
+ {
+  "event_id": "401922225",
+  "date": "2026-12-03",
+  "opponent": "North Florida Ospreys",
+  "home": false,
+  "result": "W",
+  "score": "78-67",
+  "min": 13,
+  "pts": 4,
+  "reb": 2,
+  "ast": 0,
+  "stl": 0,
+  "blk": 0,
+  "to": 4,
+  "pf": 0,
+  "fgm": 2,
+  "fga": 3,
+  "tpm": 0,
+  "tpa": 0,
+  "ftm": 0,
+  "fta": 0
  }
 ]

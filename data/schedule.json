@@ -3514,9 +3514,9 @@
   "team": "South Dakota",
   "opponent": "North Florida Ospreys",
   "home": false,
-  "state": "pre",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "78",
+  "against": "67",
   "opp_rank": null
  },
  {
@@ -3525,9 +3525,9 @@
   "team": "Northern Illinois Huskies",
   "opponent": "Green Bay Phoenix",
   "home": false,
-  "state": "pre",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "74",
+  "against": "71",
   "opp_rank": null
  },
  {
@@ -3536,9 +3536,9 @@
   "team": "Wright State Raiders",
   "opponent": "Milwaukee Panthers",
   "home": false,
-  "state": "pre",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "86",
+  "against": "67",
   "opp_rank": null
  },
  {
@@ -3547,9 +3547,9 @@
   "team": "Portland State",
   "opponent": "Eastern Washington Eagles",
   "home": true,
-  "state": "pre",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "86",
+  "against": "71",
   "opp_rank": null
  },
  {
@@ -3558,9 +3558,9 @@
   "team": "Utah Valley",
   "opponent": "Long Beach State Beach",
   "home": false,
-  "state": "pre",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "68",
+  "against": "80",
   "opp_rank": null
  },
  {
@@ -3569,7 +3569,7 @@
   "team": "California Baptist",
   "opponent": "UC San Diego Tritons",
   "home": false,
-  "state": "pre",
+  "state": "in",
   "for": null,
   "against": null,
   "opp_rank": null
