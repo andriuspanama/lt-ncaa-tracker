@@ -582,7 +582,35 @@
     "ch": "ACC Digital Network",
     "pub": "2026-12-03T04:42:44+00:00"
    }
+  },
+  "401919210": {
+   "hl": {
+    "kind": "espn",
+    "title": "Northern Kentucky Norse vs. Detroit Mercy Titans: Game Highlights",
+    "thumb": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1205/a5e374bd-03d9-4fc8-9118-155e6727e14d/a5e374bd-03d9-4fc8-9118-155e6727e14d.jpg",
+    "src": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1205/a5e374bd-03d9-4fc8-9118-155e6727e14d/a5e374bd-03d9-4fc8-9118-155e6727e14d.mp4",
+    "link": "https://www.espn.com/video/clip/_/id/50694627/game-highlights",
+    "dur": 83
+   }
+  },
+  "401909745": {
+   "hl": {
+    "kind": "yt",
+    "id": "b_A-4RcMCqs",
+    "title": "St. John's Men's Basketball vs Arizona Highlights 12.5.2026",
+    "ch": "St. John's Red Storm",
+    "auto": true
+   }
+  },
+  "401906809": {
+   "hl": {
+    "kind": "yt",
+    "id": "ov6-gWZiH2c",
+    "title": "Arizona State Men's Basketball vs. Oklahoma Sooners Game Highlights | 12.05.26",
+    "ch": "Sun Devil Athletics",
+    "auto": true
+   }
   }
  },
- "updated": "2026-12-04T15:18:54+00:00"
+ "updated": "2026-12-05T20:29:20+00:00"
 }

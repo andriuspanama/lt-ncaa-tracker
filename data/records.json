@@ -1,9 +1,9 @@
 {
  "updated": "2026-12-05",
- "newest": "2026-12-04",
+ "newest": "2026-12-05",
  "players": {
   "motiejus-krivas": {
-   "gp": 9,
+   "gp": 10,
    "records": {
     "pts": {
      "v": 31,
@@ -28,10 +28,10 @@
     },
     "stl": {
      "v": 1,
-     "date": "2026-11-24",
-     "eid": "401921710",
-     "opp": "Providence Friars",
-     "home": true
+     "date": "2026-12-05",
+     "eid": "401909745",
+     "opp": "St. John's Red Storm",
+     "home": false
     },
     "blk": {
      "v": 6,
@@ -49,7 +49,7 @@
     }
    },
    "counts": {
-    "dd": 4,
+    "dd": 5,
     "p20": 4,
     "p30": 2,
     "b3": 5
@@ -99,7 +99,7 @@
    "new": []
   },
   "paulius-murauskas": {
-   "gp": 8,
+   "gp": 9,
    "records": {
     "pts": {
      "v": 33,
@@ -109,18 +109,18 @@
      "home": true
     },
     "reb": {
-     "v": 13,
-     "date": "2026-11-30",
-     "eid": "401921735",
-     "opp": "Montana Grizzlies",
-     "home": true
+     "v": 14,
+     "date": "2026-12-05",
+     "eid": "401906809",
+     "opp": "Oklahoma Sooners",
+     "home": false
     },
     "ast": {
      "v": 4,
-     "date": "2026-11-18",
-     "eid": "401921734",
-     "opp": "Oakland Golden Grizzlies",
-     "home": true
+     "date": "2026-12-05",
+     "eid": "401906809",
+     "opp": "Oklahoma Sooners",
+     "home": false
     },
     "stl": {
      "v": 2,
@@ -145,14 +145,22 @@
     }
    },
    "counts": {
-    "dd": 3,
-    "p20": 8,
+    "dd": 4,
+    "p20": 9,
     "p30": 2,
     "t3": 2,
     "b3": 1,
     "ft": 1
    },
-   "new": []
+   "new": [
+    {
+     "stat": "reb",
+     "v": 14,
+     "prev": 13,
+     "date": "2026-12-05",
+     "opp": "Oklahoma Sooners"
+    }
+   ]
   },
   "jokubas-rudaitis": {
    "gp": 3,
@@ -211,7 +219,7 @@
    "new": []
   },
   "paulius-narvilas": {
-   "gp": 10,
+   "gp": 11,
    "records": {
     "pts": {
      "v": 17,
@@ -229,10 +237,10 @@
     },
     "ast": {
      "v": 2,
-     "date": "2026-11-28",
-     "eid": "401911242",
-     "opp": "Richmond Spiders",
-     "home": false
+     "date": "2026-12-05",
+     "eid": "401911821",
+     "opp": "East Tennessee State Buccaneers",
+     "home": true
     },
     "stl": {
      "v": 2,
@@ -727,7 +735,7 @@
    "new": []
   },
   "nedas-raupelis": {
-   "gp": 9,
+   "gp": 10,
    "records": {
     "pts": {
      "v": 11,
@@ -758,15 +766,25 @@
      "home": true
     },
     "blk": {
-     "v": 2,
-     "date": "2026-12-01",
-     "eid": "401911313",
-     "opp": "Brown Bears",
+     "v": 3,
+     "date": "2026-12-05",
+     "eid": "401909538",
+     "opp": "Providence Friars",
      "home": true
     }
    },
-   "counts": {},
-   "new": []
+   "counts": {
+    "b3": 1
+   },
+   "new": [
+    {
+     "stat": "blk",
+     "v": 3,
+     "prev": 2,
+     "date": "2026-12-05",
+     "opp": "Providence Friars"
+    }
+   ]
   },
   "regimantas-ciunys": {
    "gp": 7,
@@ -863,7 +881,7 @@
    "new": []
   },
   "matas-deniusas": {
-   "gp": 8,
+   "gp": 9,
    "records": {
     "pts": {
      "v": 21,
@@ -880,10 +898,10 @@
      "home": true
     },
     "ast": {
-     "v": 1,
-     "date": "2026-12-01",
-     "eid": "401911313",
-     "opp": "Brown Bears",
+     "v": 2,
+     "date": "2026-12-05",
+     "eid": "401909538",
+     "opp": "Providence Friars",
      "home": true
     },
     "stl": {
@@ -891,6 +909,13 @@
      "date": "2026-12-01",
      "eid": "401911313",
      "opp": "Brown Bears",
+     "home": true
+    },
+    "blk": {
+     "v": 1,
+     "date": "2026-12-05",
+     "eid": "401909538",
+     "opp": "Providence Friars",
      "home": true
     },
     "tpm": {
@@ -904,17 +929,9 @@
    "counts": {
     "dd": 1,
     "p20": 1,
-    "ft": 1
+    "ft": 2
    },
-   "new": [
-    {
-     "stat": "pts",
-     "v": 21,
-     "prev": 16,
-     "date": "2026-12-01",
-     "opp": "Brown Bears"
-    }
-   ]
+   "new": []
   },
   "nojus-indrusaitis": {
    "gp": 8,
@@ -998,7 +1015,7 @@
    "new": []
   },
   "gabrielius-jokubauskas": {
-   "gp": 8,
+   "gp": 9,
    "records": {
     "pts": {
      "v": 9,
@@ -1016,9 +1033,9 @@
     },
     "ast": {
      "v": 1,
-     "date": "2026-11-10",
-     "eid": "401911250",
-     "opp": "Saint Louis Billikens",
+     "date": "2026-12-05",
+     "eid": "401919210",
+     "opp": "Detroit Mercy Titans",
      "home": false
     },
     "stl": {
@@ -1046,15 +1063,7 @@
    "counts": {
     "t3": 1
    },
-   "new": [
-    {
-     "stat": "tpm",
-     "v": 3,
-     "prev": 1,
-     "date": "2026-12-02",
-     "opp": "Oakland Golden Grizzlies"
-    }
-   ]
+   "new": []
   },
   "mantas-juzenas": {
    "gp": 10,

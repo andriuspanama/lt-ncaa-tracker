@@ -3,43 +3,88 @@
  "min_games": 10,
  "window": 5,
  "max_gp": 12,
- "eligible": 7,
+ "eligible": 9,
  "players": {
-  "paulius-narvilas": {
+  "motiejus-krivas": {
    "gp": 10,
    "season": {
-    "ppg": 7.0,
-    "mpg": 24.8,
-    "rpg": 4.2,
-    "apg": 0.6,
-    "imp": 5.2,
-    "fga": 5.4
+    "ppg": 18.8,
+    "mpg": 28.4,
+    "rpg": 9.9,
+    "apg": 2.3,
+    "imp": 19.6,
+    "fga": 9.5
    },
    "last5": {
-    "ppg": 10.0,
-    "mpg": 29.2,
-    "rpg": 4.4,
-    "apg": 1.0,
-    "imp": 7.6,
-    "fga": 7.2
+    "ppg": 20.0,
+    "mpg": 27.6,
+    "rpg": 10.2,
+    "apg": 2.8,
+    "imp": 21.5,
+    "fga": 10.0
    },
    "prev": {
-    "ppg": 4.0,
-    "mpg": 20.4,
-    "rpg": 4.0,
-    "apg": 0.2,
-    "imp": 2.8,
-    "fga": 3.6
+    "ppg": 17.6,
+    "mpg": 29.2,
+    "rpg": 9.6,
+    "apg": 1.8,
+    "imp": 17.6,
+    "fga": 9.0
    },
-   "d_imp": 2.4,
-   "d_ppg": 3.0,
-   "d_mpg": 4.4,
+   "d_imp": 2.0,
+   "d_ppg": 1.2,
+   "d_mpg": -0.8,
+   "tags": [
+    "progress"
+   ],
+   "spark": [
+    8,
+    30,
+    16,
+    16,
+    18,
+    17,
+    20,
+    31,
+    20,
+    12
+   ]
+  },
+  "paulius-narvilas": {
+   "gp": 11,
+   "season": {
+    "ppg": 7.3,
+    "mpg": 25.3,
+    "rpg": 4.5,
+    "apg": 0.7,
+    "imp": 5.6,
+    "fga": 5.8
+   },
+   "last5": {
+    "ppg": 10.4,
+    "mpg": 30.0,
+    "rpg": 4.6,
+    "apg": 1.4,
+    "imp": 8.2,
+    "fga": 7.6
+   },
+   "prev": {
+    "ppg": 4.7,
+    "mpg": 21.3,
+    "rpg": 4.3,
+    "apg": 0.2,
+    "imp": 3.4,
+    "fga": 4.3
+   },
+   "d_imp": 2.7,
+   "d_ppg": 3.1,
+   "d_mpg": 4.7,
    "tags": [
     "progress",
+    "best",
     "minutes_up"
    ],
    "spark": [
-    2,
     2,
     4,
     10,
@@ -48,7 +93,8 @@
     10,
     10,
     17,
-    5
+    5,
+    10
    ]
   },
   "vince-buzelis": {
@@ -92,6 +138,49 @@
     14,
     18,
     17
+   ]
+  },
+  "nedas-raupelis": {
+   "gp": 10,
+   "season": {
+    "ppg": 4.9,
+    "mpg": 18.6,
+    "rpg": 4.8,
+    "apg": 0.7,
+    "imp": 5.2,
+    "fga": 3.3
+   },
+   "last5": {
+    "ppg": 4.6,
+    "mpg": 20.4,
+    "rpg": 6.4,
+    "apg": 0.8,
+    "imp": 5.9,
+    "fga": 3.6
+   },
+   "prev": {
+    "ppg": 5.2,
+    "mpg": 16.8,
+    "rpg": 3.2,
+    "apg": 0.6,
+    "imp": 4.5,
+    "fga": 3.0
+   },
+   "d_imp": 0.7,
+   "d_ppg": -0.3,
+   "d_mpg": 1.8,
+   "tags": [],
+   "spark": [
+    9,
+    11,
+    0,
+    0,
+    6,
+    9,
+    2,
+    6,
+    6,
+    0
    ]
   },
   "mantas-juzenas": {
@@ -313,16 +402,20 @@
   }
  },
  "hot": [
-  "paulius-narvilas"
+  "paulius-narvilas",
+  "motiejus-krivas"
  ],
  "cold": [
   "kajus-kublickas"
  ],
  "tags": {
   "progress": [
+   "paulius-narvilas",
+   "motiejus-krivas"
+  ],
+  "best": [
    "paulius-narvilas"
   ],
-  "best": [],
   "role_down": [
    "titas-sargiunas"
   ],

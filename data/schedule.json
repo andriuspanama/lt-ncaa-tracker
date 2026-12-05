@@ -3591,9 +3591,9 @@
   "team": "Arizona State Sun Devils",
   "opponent": "Oklahoma Sooners",
   "home": false,
-  "state": "in",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "59",
+  "against": "54",
   "opp_rank": null
  },
  {
@@ -3602,9 +3602,9 @@
   "team": "Arizona Wildcats",
   "opponent": "St. John's Red Storm",
   "home": false,
-  "state": "in",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "62",
+  "against": "64",
   "opp_rank": 15
  },
  {
@@ -3613,9 +3613,9 @@
   "team": "Rhode Island",
   "opponent": "Providence Friars",
   "home": true,
-  "state": "in",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "75",
+  "against": "71",
   "opp_rank": null
  },
  {
@@ -3624,9 +3624,9 @@
   "team": "Northern Kentucky",
   "opponent": "Detroit Mercy Titans",
   "home": false,
-  "state": "pre",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "69",
+  "against": "63",
   "opp_rank": null
  },
  {
@@ -3635,9 +3635,9 @@
   "team": "VMI Keydets",
   "opponent": "East Tennessee State Buccaneers",
   "home": true,
-  "state": "pre",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "68",
+  "against": "70",
   "opp_rank": null
  },
  {
@@ -3646,7 +3646,7 @@
   "team": "Campbell",
   "opponent": "Norfolk State Spartans",
   "home": true,
-  "state": "pre",
+  "state": "in",
   "for": null,
   "against": null,
   "opp_rank": null
@@ -3657,7 +3657,7 @@
   "team": "Georgia State",
   "opponent": "UL Monroe Warhawks",
   "home": false,
-  "state": "pre",
+  "state": "in",
   "for": null,
   "against": null,
   "opp_rank": null
@@ -3668,7 +3668,7 @@
   "team": "UMBC",
   "opponent": "Delaware State Hornets",
   "home": false,
-  "state": "pre",
+  "state": "in",
   "for": null,
   "against": null,
   "opp_rank": null
@@ -3679,7 +3679,7 @@
   "team": "Western Michigan",
   "opponent": "Bowling Green Falcons",
   "home": false,
-  "state": "pre",
+  "state": "in",
   "for": null,
   "against": null,
   "opp_rank": null
@@ -3690,7 +3690,7 @@
   "team": "Wright State Raiders",
   "opponent": "Green Bay Phoenix",
   "home": false,
-  "state": "pre",
+  "state": "in",
   "for": null,
   "against": null,
   "opp_rank": null
@@ -3701,9 +3701,9 @@
   "team": "New Mexico",
   "opponent": "New Mexico State Aggies",
   "home": true,
-  "state": "pre",
-  "for": null,
-  "against": null,
+  "state": "in",
+  "for": "29",
+  "against": "15",
   "opp_rank": null
  },
  {
@@ -3712,7 +3712,7 @@
   "team": "FIU",
   "opponent": "Jacksonville Dolphins",
   "home": false,
-  "state": "pre",
+  "state": "in",
   "for": null,
   "against": null,
   "opp_rank": null
@@ -3723,7 +3723,7 @@
   "team": "Northern Illinois Huskies",
   "opponent": "Milwaukee Panthers",
   "home": true,
-  "state": "pre",
+  "state": "in",
   "for": null,
   "against": null,
   "opp_rank": null
@@ -3734,7 +3734,7 @@
   "team": "Saint Mary's",
   "opponent": "Oklahoma State Cowboys",
   "home": false,
-  "state": "pre",
+  "state": "in",
   "for": null,
   "against": null,
   "opp_rank": null

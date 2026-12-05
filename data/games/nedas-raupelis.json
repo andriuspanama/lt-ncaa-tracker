@@ -196,5 +196,27 @@
   "tpa": 0,
   "ftm": 0,
   "fta": 0
+ },
+ {
+  "event_id": "401909538",
+  "date": "2026-12-05",
+  "opponent": "Providence Friars",
+  "home": true,
+  "result": "W",
+  "score": "75-71",
+  "min": 22,
+  "pts": 0,
+  "reb": 2,
+  "ast": 0,
+  "stl": 1,
+  "blk": 3,
+  "to": 2,
+  "pf": 3,
+  "fgm": 0,
+  "fga": 2,
+  "tpm": 0,
+  "tpa": 0,
+  "ftm": 0,
+  "fta": 0
  }
 ]

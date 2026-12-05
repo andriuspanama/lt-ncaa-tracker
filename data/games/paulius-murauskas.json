@@ -174,5 +174,27 @@
   "tpa": 8,
   "ftm": 10,
   "fta": 11
+ },
+ {
+  "event_id": "401906809",
+  "date": "2026-12-05",
+  "opponent": "Oklahoma Sooners",
+  "home": false,
+  "result": "W",
+  "score": "59-54",
+  "min": 40,
+  "pts": 24,
+  "reb": 14,
+  "ast": 4,
+  "stl": 0,
+  "blk": 1,
+  "to": 1,
+  "pf": 1,
+  "fgm": 9,
+  "fga": 20,
+  "tpm": 0,
+  "tpa": 3,
+  "ftm": 6,
+  "fta": 9
  }
 ]

@@ -197,6 +197,17 @@
     "link": "http://www.espn.com/ncb/recap?gameId=401911313",
     "player": "matas-deniusas"
    }
+  ],
+  "401906809": [
+   {
+    "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1205/704082fa-c576-4fc0-88ca-fa60969ab606/704082fa-c576-4fc0-88ca-fa60969ab606.jpg",
+    "caption": "Arizona State Sun Devils vs. Oklahoma Sooners: Game Highlights Arizona State Sun Devils vs. Oklahoma Sooners: Game Highlights",
+    "credit": null,
+    "w": 576,
+    "h": 324,
+    "link": "http://www.espn.com/ncb/recap?gameId=401906809",
+    "player": "paulius-murauskas"
+   }
   ]
  },
  "checked": {
@@ -442,7 +453,12 @@
   "401922225": "2026-12-05",
   "401919206": "2026-12-05",
   "401917377": "2026-12-05",
-  "401921193": "2026-12-05"
+  "401921193": "2026-12-05",
+  "401909745": "2026-12-05",
+  "401906809": "2026-12-05",
+  "401911821": "2026-12-05",
+  "401909538": "2026-12-05",
+  "401919210": "2026-12-05"
  },
  "videos": {
   "401920692": [
@@ -944,6 +960,13 @@
     "player": "mantas-juzenas",
     "headline": "Saint Mary's (CA) defeats Hofstra 81-71",
     "link": "http://www.espn.com/ncb/recap?gameId=401917554"
+   }
+  ],
+  "401906809": [
+   {
+    "player": "paulius-murauskas",
+    "headline": "Paulius Murauskas has 24 points, 14 rebounds in Arizona State's 59-54 victory over Oklahoma",
+    "link": "http://www.espn.com/ncb/recap?gameId=401906809"
    }
   ]
  }
