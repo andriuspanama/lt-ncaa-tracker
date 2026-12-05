@@ -84,8 +84,29 @@ def parse_feed(xml_text):
         if vid and title and pub: out.append({"id": vid, "title": title, "pub": pub})
     return out
 
+AUTHORS = {}
 def fetch_feed(cid):
-    r = requests.get(FEED.format(cid), headers=H, timeout=30); r.raise_for_status(); return parse_feed(r.text)
+    r = requests.get(FEED.format(cid), headers=H, timeout=30); r.raise_for_status()
+    m = re.search(r"<author>\s*<name>([^<]+)</name>", r.text); AUTHORS[cid] = m.group(1) if m else ""
+    return parse_feed(r.text)
+
+def resolve_channel(ch, ids, now):
+    """channel_id arba viena iš „handles“ – tinka tik tada, jei kanalo autorius atrodo kaip oficialus (apsauga nuo klaidingos rankenos)."""
+    import rankinis
+    if ch.get("channel_id"): return ch["channel_id"]
+    nm = ch.get("name") or ""
+    if ids.get("ok:" + nm): return ids["ok:" + nm]
+    if ids.get("no:" + nm) and (now - dt.datetime.fromisoformat(ids["no:" + nm])).days < 14: return None
+    for h in ch.get("handles") or ([ch["handle"]] if ch.get("handle") else []):
+        cid = resolve_handle(h, ids)
+        if not cid: continue
+        try: fetch_feed(cid)
+        except Exception: continue
+        if rankinis.official(AUTHORS.get(cid, "")) or rankinis.conf_like(AUTHORS.get(cid, "")):
+            ids["ok:" + nm] = cid; print(f"  kanalas rastas: {nm} = {h} ({AUTHORS.get(cid)})"); return cid
+        print(f"  {h} atmesta: autorius „{AUTHORS.get(cid)}“ neatrodo kaip {nm}")
+    ids["no:" + nm] = now.isoformat(timespec="seconds"); print("  kanalas nerastas:", nm)
+    return None
 
 def tparse(s): return dt.datetime.fromisoformat(s.replace("Z", "+00:00"))
 
@@ -195,7 +216,7 @@ if __name__ == "__main__":
     # --- YouTube kanalai ---
     cfg = load(CFG, {"channels": []}); ids = load(IDS, {}); n_yt = 0
     for ch in cfg.get("channels", []):
-        cid = ch.get("channel_id") or (resolve_handle(ch["handle"], ids) if ch.get("handle") else None)
+        cid = resolve_channel(ch, ids, now)
         if not cid: print("Praleistas kanalas (nėra ID):", ch); continue
         try: vids = fetch_feed(cid)
         except Exception as ex: print("RSS klaida", ch.get("name") or cid, str(ex)[:70]); continue

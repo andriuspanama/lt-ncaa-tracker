@@ -37,6 +37,21 @@ def extra():
     try: return {key(l) for l in open("data/official_channels.txt", encoding="utf-8") if l.strip() and not l.lstrip().startswith("#")}
     except FileNotFoundError: return set()
 
+CONF_TOKENS = ["acc", "big 12", "big ten", "sec", "pac 12", "big east", "mountain west", "wcc", "west coast", "missouri valley", "mvc", "sun belt",
+               "conference usa", "cusa", "c usa", "mac", "mid american", "caa", "coastal athletic", "big west", "wac", "uac", "united athletic", "summit",
+               "horizon", "ivy", "maac", "metro atlantic", "socon", "southern", "southland", "ovc", "ohio valley", "big south", "big sky", "america east",
+               "asun", "atlantic sun", "patriot", "nec", "northeast", "meac", "swac", "american athletic", "atlantic 10", "a 10"]
+FILL = {"the", "conference", "league", "sports", "network", "athletics", "athletic", "official", "digital", "tv", "basketball", "mens", "mbb", "hoops",
+        "front", "row", "media", "live", "coast", "athletic", "association", "valley", "ohio", "west", "east", "south", "sky", "belt", "usa", "mid"}
+
+def conf_like(name):
+    """Ar autoriaus vardas atrodo kaip konferencijos kanalas („MAC Sports“, „The Summit League“)? Fanų kanalai („… Fans“) netinka."""
+    k = key(name)
+    padded = " " + k + " "
+    for t in sorted(CONF_TOKENS, key=len, reverse=True):
+        if " " + t + " " in padded and all(w in FILL for w in padded.replace(" " + t + " ", " ", 1).split()): return True
+    return False
+
 SUFFIX = {"athletics", "athletic", "sports", "basketball", "mens basketball", "hoops", "mbb", "tv", "network", "official", "live", "media", "sports network", "athletics tv", "sports information"}
 
 def official(name, idents=()):
