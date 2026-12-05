@@ -4,6 +4,7 @@ Pilnos rungtynės atpažįstamos pagal trukmę (≥40 min, kad tilptų ir be per
 import json, re, time, datetime as dt, requests
 
 CACHE, MEDIA, REJ = "data/discover_cache.json", "data/media.json", "data/discover_rejected.json"
+VER = 3
 FULL_MIN = 40          # min.; trumpesni laikomi santraukomis
 RECENT_DAYS, MAX_PER_RUN, RECHECK_H, OLD_RECHECK_D = 21, 50, 3, 7
 H = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/124 Safari/537.36", "Accept-Language": "en-US,en;q=0.9"}
@@ -81,6 +82,20 @@ def title_date(title):
         try: return dt.date(int(m[3]) % 100 + 2000, int(m[1]), int(m[2]))
         except ValueError: return None
 
+def idents(ev, f):
+    out = set()
+    for n in ev["name"].split(" – "):
+        l = f.loc(n); k = rk(l); full = rk(n)
+        out.add(k); m = full[len(k):].strip() if full.startswith(k + " ") else ""
+        if m: out |= {m, m[:-1] if m.endswith("s") else m}
+        for name, l in f.LOCS.items():                      # talismanas iš conferences.json („UT Martin Skyhawks“ → skyhawks)
+            nk = rk(name)
+            if rk(l) == k and nk.startswith(k + " "):
+                mm = nk[len(k):].strip(); out |= {mm, mm[:-1] if mm.endswith("s") else mm}
+    return {i for i in out if len(i) > 2}
+
+def rk(s): return re.sub(r"[^a-z0-9]+", " ", (s or "").lower().replace("'", "")).strip()
+
 def classify(ev, v, now, f, vmap, order, official):
     if not official(v["ch"]) or f.OTHER.search(v["title"]) or re.search(r"\bWBB\b|\bfootball\b", v["title"], re.I): return None
     if not ev["teams"] <= f.teams_in(v["title"], vmap, order): return None
@@ -114,8 +129,11 @@ def search(q, recent=False):
 
 def run(evs, vmap, order, now=None, fetch=search, pause=1.5):
     import fetch_media as f, rankinis
+    if not f.LOCS:                                          # discover importuoja atskirą fetch_media kopiją – užpildome pavadinimus
+        f.LOCS.update({k: v.get("location") for k, v in load("data/conferences.json", {}).get("teams", {}).items() if v.get("location")})
     now = now or dt.datetime.now(dt.timezone.utc)
     media = load(MEDIA, {"events": {}}); cache = load(CACHE, {})
+    if cache.get("_v") != VER: cache = {"_v": VER}          # taisyklės pasikeitė – tikriname iš naujo
     todo = []
     for eid, ev in evs.items():
         if media["events"].get(eid, {}).get("full") and media["events"][eid].get("hl"): continue
@@ -141,11 +159,11 @@ def run(evs, vmap, order, now=None, fetch=search, pause=1.5):
         n_q += 1; cache[eid] = now.isoformat(timespec="seconds")
         if fresh: debug[eid] = {"rungtynės": ev["name"], "rezultatų": len(res), "viršus": [
             {"kanalas": v["ch"], "pavadinimas": v["title"][:70], "trukmė": v["len"], "kada": v["when"],
-             "kodėl_ne": diagnose(ev, v, now, f, vmap, order, rankinis.official)} for v in res[:12]]}
+             "kodėl_ne": diagnose(ev, v, now, f, vmap, order, lambda n: rankinis.official(n, idents(ev, f)))} for v in res[:12]]}
         for v in res:
             k = classify(ev, v, now, f, vmap, order, lambda n: True)
             if not k: continue
-            if not rankinis.official(v["ch"]):               # tinka pagal viską, bet kanalas nežinomas
+            if not rankinis.official(v["ch"], idents(ev, f)):               # tinka pagal viską, bet kanalas nežinomas
                 rej = rejected.setdefault(v["ch"], {"n": 0, "pvz": v["title"][:80], "id": v["id"]}); rej["n"] += 1; continue
             slot = media["events"].setdefault(eid, {})
             if k in slot: continue

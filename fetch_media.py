@@ -140,10 +140,12 @@ def parse_search(html):
     import discover
     return [{"id": v["id"], "title": v["title"]} for v in discover.parse_results(html) if v["title"]]
 
+LOCS = {}
 def loc(name):
     """„Arizona Wildcats“ → „Arizona“, „LSU New Orleans Privateers“ → „LSU New Orleans“ (kaip komandas vadina kanalai)."""
-    w = name.split()
-    return LOCS.get(name) or (" ".join(w[:-1]) if len(w) > 1 else name)
+    if name in LOCS: return LOCS[name]
+    w = name.split(); cut = " ".join(w[:-1])
+    return cut if cut and cut in set(LOCS.values()) else name        # be talismano („UT Martin“) paliekame kaip yra
 
 def match(ev, vids, kind, vmap, order):
     """Geriausias vaizdo įrašas rungtynėms: abi komandos pavadinime, paskelbtas po rungtynių pradžios per YT_WINDOW_DAYS."""

@@ -9,7 +9,7 @@ CONFS = """acc digital network|atlantic coast conference|big 12 conference|big 1
 |missouri valley conference|sun belt|sun belt conference|conference usa|mid american conference|mac|coastal athletic association|caa|caa sports|big west|big west conference
 |western athletic conference|wac|united athletic conference|the summit league|summit league|horizon league|ivy league|maac|metro atlantic athletic conference|southern conference|socon
 |southland conference|ohio valley conference|ovc|big south|big south conference|big sky|big sky conference|america east|america east conference|asun|asun conference|atlantic sun conference
-|patriot league|northeast conference|nec|meac|swac|big ten mens basketball|big ten network|btn|pac 12 network|ncaa march madness|march madness|ncaa|flocollege"""
+|patriot league|northeast conference|nec|meac|swac|big ten mens basketball|big ten network|btn|pac 12 network|mac sports|mac network|mid american conference|ovc sports|maac sports|socon sports|asun sports|wac sports|uac sports|wcc sports|mvc|mvc sports|missouri valley|cusa|c usa|sun belt sports|mw network|big sky sports|big east network|pac 12 networks|horizon league network|summit league network|ncaa march madness|march madness|ncaa|flocollege"""
 ALLOWED = {c.strip() for c in CONFS.split("|")}
 
 def key(s): return re.sub(r"[^a-z0-9]+", " ", (s or "").lower().replace("'", "")).strip()
@@ -37,7 +37,16 @@ def extra():
     try: return {key(l) for l in open("data/official_channels.txt", encoding="utf-8") if l.strip() and not l.lstrip().startswith("#")}
     except FileNotFoundError: return set()
 
-def official(name): return key(name) in ALLOWED or key(name) in school_channels() or key(name) in extra()
+SUFFIX = {"athletics", "athletic", "sports", "basketball", "mens basketball", "hoops", "mbb", "tv", "network", "official", "live", "media", "sports network", "athletics tv", "sports information"}
+
+def official(name, idents=()):
+    """idents: abiejų rungtynių komandų pavadinimai (miestas / mokykla / talismanas). Komandos kanalas dažnai vadinasi
+    „<Mokykla> Athletics“, „<Talismanas> Sports“ ar tiesiog „<Mokykla>“ – tokie priimami tik tai komandai, kuri žaidė."""
+    k = key(name)
+    if k in ALLOWED or k in school_channels() or k in extra(): return True
+    for i in idents:
+        if i and (k == i or (k.startswith(i + " ") and k[len(i) + 1:] in SUFFIX)): return True
+    return False
 
 def load(p, d):
     try: return json.load(open(p, encoding="utf-8"))
