@@ -3591,7 +3591,7 @@
   "team": "Arizona State Sun Devils",
   "opponent": "Oklahoma Sooners",
   "home": false,
-  "state": "pre",
+  "state": "in",
   "for": null,
   "against": null,
   "opp_rank": null
@@ -3602,7 +3602,7 @@
   "team": "Arizona Wildcats",
   "opponent": "St. John's Red Storm",
   "home": false,
-  "state": "pre",
+  "state": "in",
   "for": null,
   "against": null,
   "opp_rank": 15
@@ -3613,7 +3613,7 @@
   "team": "Rhode Island",
   "opponent": "Providence Friars",
   "home": true,
-  "state": "pre",
+  "state": "in",
   "for": null,
   "against": null,
   "opp_rank": null
