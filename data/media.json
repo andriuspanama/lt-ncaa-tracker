@@ -305,6 +305,12 @@
     "title": "MEN'S BASKETBALL: San Diego State vs. Iowa State | Highlights | November 24, 2026",
     "ch": "Pac-12",
     "auto": true
+   },
+   "full": {
+    "kind": "yt",
+    "id": "j1iPBHIJuKs",
+    "title": "MEN'S BASKETBALL: San Diego State vs. Iowa State | Highlights | November 24, 2026",
+    "ch": "Pac-12"
    }
   },
   "401911819": {
@@ -359,6 +365,12 @@
     "title": "South Carolina vs. NC State Game Highlights | 2026-27 ACC Men’s Basketball",
     "ch": "ACC Digital Network",
     "pub": "2026-12-02T02:20:31+00:00"
+   },
+   "full": {
+    "kind": "yt",
+    "id": "uHjJQBpErnA",
+    "title": "South Carolina vs. NC State Full Game Replay | 2026-27 ACC Men’s Basketball",
+    "ch": "ACC Digital Network"
    }
   },
   "401919020": {
@@ -488,6 +500,12 @@
     "title": "Texas vs. Louisville Game Highlights | 2026-27 ACC Men’s Basketball",
     "ch": "ACC Digital Network",
     "pub": "2026-12-02T04:38:27+00:00"
+   },
+   "full": {
+    "kind": "yt",
+    "id": "xJ2BrS1tJ4g",
+    "title": "Texas vs. Louisville Full Game Replay | 2026-27 ACC Men’s Basketball",
+    "ch": "ACC Digital Network"
    }
   },
   "401929177": {
@@ -610,7 +628,23 @@
     "ch": "Sun Devil Athletics",
     "auto": true
    }
+  },
+  "401920377": {
+   "full": {
+    "kind": "yt",
+    "id": "E79y5R2QK-4",
+    "title": "Mercer vs. Virginia Tech Full Game Replay | 2026-27 ACC Men's Basketball",
+    "ch": "ACC Digital Network"
+   }
+  },
+  "401920344": {
+   "full": {
+    "kind": "yt",
+    "id": "2hNRsXT2-qM",
+    "title": "MEN'S BASKETBALL: Oregon State vs. California Baptist | November 6, 2026",
+    "ch": "Pac-12"
+   }
   }
  },
- "updated": "2026-12-05T20:29:20+00:00"
+ "updated": "2026-12-05T21:12:37+00:00"
 }

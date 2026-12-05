@@ -152,5 +152,27 @@
   "tpa": 0,
   "ftm": 2,
   "fta": 4
+ },
+ {
+  "event_id": "401921089",
+  "date": "2026-12-05",
+  "opponent": "Delaware State Hornets",
+  "home": false,
+  "result": "W",
+  "score": "64-60",
+  "min": 22,
+  "pts": 4,
+  "reb": 4,
+  "ast": 0,
+  "stl": 1,
+  "blk": 0,
+  "to": 0,
+  "pf": 0,
+  "fgm": 1,
+  "fga": 2,
+  "tpm": 0,
+  "tpa": 0,
+  "ftm": 2,
+  "fta": 2
  }
 ]

@@ -114,6 +114,22 @@
    "gs": 9.1
   },
   {
+   "id": "regimantas-ciunys",
+   "name": "Regimantas Ciunys",
+   "team": "UMBC",
+   "date": "2026-12-05",
+   "opp": "Delaware State Hornets",
+   "home": false,
+   "res": "W",
+   "score": "64-60",
+   "pts": 4,
+   "reb": 4,
+   "ast": 0,
+   "stl": 1,
+   "blk": 0,
+   "gs": 6.0
+  },
+  {
    "id": "gabrielius-jokubauskas",
    "name": "Gabrielius Jokubauskas",
    "team": "Northern Kentucky",
@@ -144,22 +160,6 @@
    "stl": 0,
    "blk": 0,
    "gs": -0.3
-  },
-  {
-   "id": "nedas-raupelis",
-   "name": "Nedas Raupelis",
-   "team": "Rhode Island",
-   "date": "2026-12-05",
-   "opp": "Providence Friars",
-   "home": true,
-   "res": "W",
-   "score": "75-71",
-   "pts": 0,
-   "reb": 2,
-   "ast": 0,
-   "stl": 1,
-   "blk": 3,
-   "gs": -0.5
   }
  ]
 }

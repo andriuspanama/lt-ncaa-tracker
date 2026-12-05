@@ -3646,9 +3646,9 @@
   "team": "Campbell",
   "opponent": "Norfolk State Spartans",
   "home": true,
-  "state": "in",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "84",
+  "against": "72",
   "opp_rank": null
  },
  {
@@ -3657,9 +3657,9 @@
   "team": "Georgia State",
   "opponent": "UL Monroe Warhawks",
   "home": false,
-  "state": "in",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "80",
+  "against": "75",
   "opp_rank": null
  },
  {
@@ -3668,9 +3668,9 @@
   "team": "UMBC",
   "opponent": "Delaware State Hornets",
   "home": false,
-  "state": "in",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "64",
+  "against": "60",
   "opp_rank": null
  },
  {
@@ -3680,8 +3680,8 @@
   "opponent": "Bowling Green Falcons",
   "home": false,
   "state": "in",
-  "for": null,
-  "against": null,
+  "for": "64",
+  "against": "84",
   "opp_rank": null
  },
  {
@@ -3690,9 +3690,9 @@
   "team": "Wright State Raiders",
   "opponent": "Green Bay Phoenix",
   "home": false,
-  "state": "in",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "75",
+  "against": "83",
   "opp_rank": null
  },
  {
@@ -3702,8 +3702,8 @@
   "opponent": "New Mexico State Aggies",
   "home": true,
   "state": "in",
-  "for": "29",
-  "against": "15",
+  "for": null,
+  "against": null,
   "opp_rank": null
  },
  {
@@ -3735,8 +3735,8 @@
   "opponent": "Oklahoma State Cowboys",
   "home": false,
   "state": "in",
-  "for": null,
-  "against": null,
+  "for": "28",
+  "against": "43",
   "opp_rank": null
  },
  {
@@ -3745,7 +3745,7 @@
   "team": "BYU",
   "opponent": "Northwestern Wildcats",
   "home": true,
-  "state": "pre",
+  "state": "in",
   "for": null,
   "against": null,
   "opp_rank": null
@@ -3756,7 +3756,7 @@
   "team": "Mercer",
   "opponent": "Wofford Terriers",
   "home": true,
-  "state": "pre",
+  "state": "in",
   "for": null,
   "against": null,
   "opp_rank": null
@@ -3767,7 +3767,7 @@
   "team": "Utah Valley",
   "opponent": "Sacramento State Hornets",
   "home": true,
-  "state": "pre",
+  "state": "in",
   "for": null,
   "against": null,
   "opp_rank": null
