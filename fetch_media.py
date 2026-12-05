@@ -147,6 +147,11 @@ def loc(name):
     w = name.split(); cut = " ".join(w[:-1])
     return cut if cut and cut in set(LOCS.values()) else name        # be talismano („UT Martin“) paliekame kaip yra
 
+def qname(name):
+    """Paieškos pavadinimas, kaip jį rašo kanalai („California“ → „Cal“, „UL Monroe“ → „ULM“)."""
+    l = loc(name)
+    return {"california": "Cal", "ul monroe": "ULM"}.get(l.lower(), l)
+
 def match(ev, vids, kind, vmap, order):
     """Geriausias vaizdo įrašas rungtynėms: abi komandos pavadinime, paskelbtas po rungtynių pradžios per YT_WINDOW_DAYS."""
     best = None
@@ -208,10 +213,12 @@ if __name__ == "__main__":
             teams_cfg = set(ch.get("teams", []))
             found = {}
             for eid, ev in evs.items():
-                q = ev["query"]
-                if q not in teams_cfg or out["events"].get(eid, {}).get("full"): continue
+                names = ev["name"].split(" – ")
+                # ACC/SEC iššūkis: lietuvis gali žaisti SEC komandoje prieš ACC – tinka, jei bent viena komanda iš šios konferencijos
+                if not (set(names) & teams_cfg) or out["events"].get(eid, {}).get("full") or (now - ev["dt"]).days > 60: continue
+                q = f"{qname(names[0])} {qname(names[-1])} full game replay"
                 if q not in found:
-                    try: found[q] = search_channel(cid, ("Cal" if q == "California" else q) + " full game replay")
+                    try: found[q] = search_channel(cid, q)
                     except Exception as ex: print("Paieškos klaida", q, str(ex)[:70]); found[q] = []
                 for v in found[q]:
                     if ev["teams"] <= teams_in(v["title"], vmap, order) and full_ok(ev, v["title"]):
@@ -225,7 +232,7 @@ if __name__ == "__main__":
             for eid, ev in evs.items():
                 names = ev["name"].split(" – ")
                 if (now - ev["dt"]).days > 21 or not (set(names) & teams_cfg) or out["events"].get(eid, {}).get("hl", {}).get("kind") == "yt": continue
-                q = f"{loc(names[0])} {loc(names[-1])} highlights"
+                q = f"{qname(names[0])} {qname(names[-1])} highlights"
                 if q not in found:
                     try: found[q] = search_channel(cid, q)
                     except Exception as ex: print("Paieškos klaida", q, str(ex)[:70]); found[q] = []
