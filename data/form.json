@@ -184,37 +184,36 @@
    ]
   },
   "mantas-juzenas": {
-   "gp": 10,
+   "gp": 11,
    "season": {
-    "ppg": 19.6,
-    "mpg": 35.3,
-    "rpg": 7.5,
-    "apg": 3.0,
-    "imp": 16.8,
-    "fga": 13.1
+    "ppg": 19.5,
+    "mpg": 35.5,
+    "rpg": 7.3,
+    "apg": 2.7,
+    "imp": 16.3,
+    "fga": 13.2
    },
    "last5": {
-    "ppg": 19.4,
-    "mpg": 36.0,
-    "rpg": 5.4,
-    "apg": 2.6,
-    "imp": 16.3,
-    "fga": 12.0
+    "ppg": 18.0,
+    "mpg": 35.4,
+    "rpg": 4.4,
+    "apg": 2.2,
+    "imp": 14.0,
+    "fga": 12.6
    },
    "prev": {
-    "ppg": 19.8,
-    "mpg": 34.6,
-    "rpg": 9.6,
-    "apg": 3.4,
-    "imp": 17.2,
-    "fga": 14.2
+    "ppg": 20.7,
+    "mpg": 35.5,
+    "rpg": 9.7,
+    "apg": 3.2,
+    "imp": 18.2,
+    "fga": 13.7
    },
-   "d_imp": -0.4,
-   "d_ppg": -0.2,
-   "d_mpg": 0.7,
+   "d_imp": -2.3,
+   "d_ppg": -1.5,
+   "d_mpg": -0.1,
    "tags": [],
    "spark": [
-    20,
     9,
     24,
     14,
@@ -223,7 +222,8 @@
     20,
     18,
     8,
-    26
+    26,
+    18
    ]
   },
   "kajus-kublickas": {
@@ -406,7 +406,8 @@
   "motiejus-krivas"
  ],
  "cold": [
-  "kajus-kublickas"
+  "kajus-kublickas",
+  "mantas-juzenas"
  ],
  "tags": {
   "progress": [

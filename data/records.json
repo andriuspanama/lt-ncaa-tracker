@@ -1066,7 +1066,7 @@
    "new": []
   },
   "mantas-juzenas": {
-   "gp": 10,
+   "gp": 11,
    "records": {
     "pts": {
      "v": 32,
@@ -1115,7 +1115,7 @@
     "dd": 3,
     "p20": 6,
     "p30": 1,
-    "t3": 7,
+    "t3": 8,
     "ft": 2
    },
    "new": []
@@ -1156,7 +1156,7 @@
    "new": []
   },
   "augustinas-kiudulas": {
-   "gp": 8,
+   "gp": 9,
    "records": {
     "pts": {
      "v": 16,
@@ -1422,7 +1422,7 @@
    "new": []
   },
   "rytis-petraitis": {
-   "gp": 5,
+   "gp": 6,
    "records": {
     "pts": {
      "v": 6,
@@ -1447,9 +1447,9 @@
     },
     "stl": {
      "v": 2,
-     "date": "2026-11-29",
-     "eid": "401924898",
-     "opp": "Utah State Aggies",
+     "date": "2026-12-05",
+     "eid": "401924899",
+     "opp": "New Mexico State Aggies",
      "home": true
     },
     "blk": {
@@ -1842,14 +1842,14 @@
    "new": []
   },
   "mykolas-ivanauskas": {
-   "gp": 7,
+   "gp": 8,
    "records": {
     "pts": {
      "v": 12,
-     "date": "2026-11-05",
-     "eid": "401920913",
-     "opp": "Tulsa Golden Hurricane",
-     "home": false
+     "date": "2026-12-05",
+     "eid": "401919208",
+     "opp": "Milwaukee Panthers",
+     "home": true
     },
     "reb": {
      "v": 7,
@@ -1859,11 +1859,11 @@
      "home": false
     },
     "ast": {
-     "v": 1,
-     "date": "2026-11-07",
-     "eid": "401911186",
-     "opp": "Dayton Flyers",
-     "home": false
+     "v": 2,
+     "date": "2026-12-05",
+     "eid": "401919208",
+     "opp": "Milwaukee Panthers",
+     "home": true
     },
     "stl": {
      "v": 1,
@@ -1883,15 +1883,7 @@
    "counts": {
     "b3": 1
    },
-   "new": [
-    {
-     "stat": "reb",
-     "v": 7,
-     "prev": 6,
-     "date": "2026-12-03",
-     "opp": "Green Bay Phoenix"
-    }
-   ]
+   "new": []
   },
   "ernas-valauskas": {
    "gp": 8,

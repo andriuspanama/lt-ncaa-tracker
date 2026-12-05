@@ -50,6 +50,22 @@
    "gs": 13.9
   },
   {
+   "id": "mykolas-ivanauskas",
+   "name": "Mykolas Ivanauskas",
+   "team": "Northern Illinois Huskies",
+   "date": "2026-12-05",
+   "opp": "Milwaukee Panthers",
+   "home": true,
+   "res": "W",
+   "score": "84-66",
+   "pts": 12,
+   "reb": 6,
+   "ast": 2,
+   "stl": 0,
+   "blk": 1,
+   "gs": 12.1
+  },
+  {
    "id": "vince-buzelis",
    "name": "Vince Buzelis",
    "team": "South Dakota",
@@ -63,6 +79,22 @@
    "ast": 3,
    "stl": 0,
    "blk": 1,
+   "gs": 11.9
+  },
+  {
+   "id": "mantas-juzenas",
+   "name": "Mantas Juzėnas",
+   "team": "Saint Mary's",
+   "date": "2026-12-05",
+   "opp": "Oklahoma State Cowboys",
+   "home": false,
+   "res": "L",
+   "score": "65-87",
+   "pts": 18,
+   "reb": 5,
+   "ast": 0,
+   "stl": 0,
+   "blk": 0,
    "gs": 11.9
   },
   {
@@ -128,38 +160,6 @@
    "stl": 1,
    "blk": 0,
    "gs": 6.0
-  },
-  {
-   "id": "gabrielius-jokubauskas",
-   "name": "Gabrielius Jokubauskas",
-   "team": "Northern Kentucky",
-   "date": "2026-12-05",
-   "opp": "Detroit Mercy Titans",
-   "home": false,
-   "res": "W",
-   "score": "69-63",
-   "pts": 0,
-   "reb": 1,
-   "ast": 1,
-   "stl": 0,
-   "blk": 1,
-   "gs": 1.2
-  },
-  {
-   "id": "kajus-kublickas",
-   "name": "Kajus Kublickas",
-   "team": "South Dakota",
-   "date": "2026-12-03",
-   "opp": "North Florida Ospreys",
-   "home": false,
-   "res": "W",
-   "score": "78-67",
-   "pts": 4,
-   "reb": 2,
-   "ast": 0,
-   "stl": 0,
-   "blk": 0,
-   "gs": -0.3
   }
  ]
 }

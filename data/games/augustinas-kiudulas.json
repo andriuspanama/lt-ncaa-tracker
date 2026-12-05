@@ -174,5 +174,27 @@
   "tpa": 4,
   "ftm": 2,
   "fta": 2
+ },
+ {
+  "event_id": "401911040",
+  "date": "2026-12-05",
+  "opponent": "Bowling Green Falcons",
+  "home": false,
+  "result": "L",
+  "score": "64-84",
+  "min": 17,
+  "pts": 6,
+  "reb": 1,
+  "ast": 2,
+  "stl": 0,
+  "blk": 0,
+  "to": 2,
+  "pf": 2,
+  "fgm": 1,
+  "fga": 7,
+  "tpm": 0,
+  "tpa": 3,
+  "ftm": 4,
+  "fta": 5
  }
 ]

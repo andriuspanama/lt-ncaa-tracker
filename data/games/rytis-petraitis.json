@@ -108,5 +108,27 @@
   "tpa": 0,
   "ftm": 0,
   "fta": 0
+ },
+ {
+  "event_id": "401924899",
+  "date": "2026-12-05",
+  "opponent": "New Mexico State Aggies",
+  "home": true,
+  "result": "W",
+  "score": "72-64",
+  "min": 13,
+  "pts": 1,
+  "reb": 4,
+  "ast": 0,
+  "stl": 2,
+  "blk": 0,
+  "to": 1,
+  "pf": 1,
+  "fgm": 0,
+  "fga": 2,
+  "tpm": 0,
+  "tpa": 0,
+  "ftm": 1,
+  "fta": 2
  }
 ]

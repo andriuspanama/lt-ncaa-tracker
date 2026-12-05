@@ -575,12 +575,10 @@
   },
   "401919202": {
    "hl": {
-    "kind": "espn",
-    "title": "Northern Kentucky Norse vs. Oakland Golden Grizzlies: Game Highlights",
-    "thumb": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1203/90ddae99-cef5-40ee-b9b3-db7d027b642f/90ddae99-cef5-40ee-b9b3-db7d027b642f.jpg",
-    "src": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1203/90ddae99-cef5-40ee-b9b3-db7d027b642f/90ddae99-cef5-40ee-b9b3-db7d027b642f.mp4",
-    "link": "https://www.espn.com/video/clip/_/id/50670392/game-highlights",
-    "dur": 83
+    "kind": "yt",
+    "id": "h11VmzlnQBE",
+    "title": "Men's Basketball Highlights: Northern Kentucky at Oakland (Jan. 19, 2016)",
+    "ch": "Horizon League"
    }
   },
   "401925689": {
@@ -644,7 +642,42 @@
     "title": "MEN'S BASKETBALL: Oregon State vs. California Baptist | November 6, 2026",
     "ch": "Pac-12"
    }
+  },
+  "401921710": {
+   "hl": {
+    "kind": "yt",
+    "id": "317CGjhw_2I",
+    "title": "Providence vs No. 8 Arizona Highlights Maui Invitational | BIG EAST Men's Basketball",
+    "ch": "BIG EAST Conference"
+   }
+  },
+  "401906869": {
+   "hl": {
+    "kind": "yt",
+    "id": "B1LgOh4NSFM",
+    "title": "Georgetown vs. No. 7 Texas Highlights | 2026-27 BIG EAST Men's Basketball",
+    "ch": "BIG EAST Conference"
+   }
+  },
+  "401909538": {
+   "hl": {
+    "kind": "yt",
+    "id": "MJTcLLIOCKY",
+    "title": "Providence vs. Rhode Island Highlights | 2026-27 BIG EAST Men's Basketball",
+    "ch": "BIG EAST Conference",
+    "pub": "2026-12-05T21:02:47+00:00"
+   }
+  },
+  "401911040": {
+   "hl": {
+    "kind": "espn",
+    "title": "Western Michigan Broncos vs. Bowling Green Falcons: Game Highlights",
+    "thumb": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1205/8a390999-5d71-4e82-b82c-d0aa71d01d7b/8a390999-5d71-4e82-b82c-d0aa71d01d7b.jpg",
+    "src": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1205/8a390999-5d71-4e82-b82c-d0aa71d01d7b/8a390999-5d71-4e82-b82c-d0aa71d01d7b.mp4",
+    "link": "https://www.espn.com/video/clip/_/id/50695548/game-highlights",
+    "dur": 84
+   }
   }
  },
- "updated": "2026-12-05T21:12:37+00:00"
+ "updated": "2026-12-05T22:48:50+00:00"
 }

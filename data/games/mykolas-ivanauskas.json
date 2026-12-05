@@ -152,5 +152,27 @@
   "tpa": 0,
   "ftm": 2,
   "fta": 3
+ },
+ {
+  "event_id": "401919208",
+  "date": "2026-12-05",
+  "opponent": "Milwaukee Panthers",
+  "home": true,
+  "result": "W",
+  "score": "84-66",
+  "min": 26,
+  "pts": 12,
+  "reb": 6,
+  "ast": 2,
+  "stl": 0,
+  "blk": 1,
+  "to": 1,
+  "pf": 2,
+  "fgm": 6,
+  "fga": 8,
+  "tpm": 0,
+  "tpa": 0,
+  "ftm": 0,
+  "fta": 0
  }
 ]
