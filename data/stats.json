@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "week_range": [
   "2026-11-30",
   "2026-12-06"
@@ -196,6 +196,25 @@
     "fg_pct": 44.8,
     "tp_pct": 25.0,
     "ft_pct": 72.7
+   },
+   "nedas-cholevinskas": {
+    "gp": 1,
+    "min": 6,
+    "pts": 3,
+    "reb": 1,
+    "ast": 0,
+    "stl": 0,
+    "blk": 1,
+    "to": 0,
+    "fgm": 1,
+    "fga": 2,
+    "tpm": 1,
+    "tpa": 1,
+    "ftm": 0,
+    "fta": 0,
+    "fg_pct": 50.0,
+    "tp_pct": 100.0,
+    "ft_pct": null
    },
    "nedas-raupelis": {
     "gp": 1,
@@ -730,6 +749,25 @@
     "fg_pct": 42.9,
     "tp_pct": 100.0,
     "ft_pct": 66.7
+   },
+   "nedas-cholevinskas": {
+    "gp": 1,
+    "min": 6,
+    "pts": 3,
+    "reb": 1,
+    "ast": 0,
+    "stl": 0,
+    "blk": 1,
+    "to": 0,
+    "fgm": 1,
+    "fga": 2,
+    "tpm": 1,
+    "tpa": 1,
+    "ftm": 0,
+    "fta": 0,
+    "fg_pct": 50.0,
+    "tp_pct": 100.0,
+    "ft_pct": null
    },
    "nedas-raupelis": {
     "gp": 1,
@@ -1380,22 +1418,22 @@
     "ft_pct": 75.4
    },
    "nedas-cholevinskas": {
-    "gp": 8,
-    "min": 89,
-    "pts": 34,
-    "reb": 13,
+    "gp": 9,
+    "min": 95,
+    "pts": 37,
+    "reb": 14,
     "ast": 2,
     "stl": 1,
-    "blk": 0,
+    "blk": 1,
     "to": 5,
-    "fgm": 10,
-    "fga": 32,
-    "tpm": 10,
-    "tpa": 27,
+    "fgm": 11,
+    "fga": 34,
+    "tpm": 11,
+    "tpa": 28,
     "ftm": 4,
     "fta": 5,
-    "fg_pct": 31.2,
-    "tp_pct": 37.0,
+    "fg_pct": 32.4,
+    "tp_pct": 39.3,
     "ft_pct": 80.0
    },
    "nedas-raupelis": {

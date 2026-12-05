@@ -3580,9 +3580,9 @@
   "team": "Quinnipiac",
   "opponent": "Iona Gaels",
   "home": false,
-  "state": "pre",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "82",
+  "against": "86",
   "opp_rank": null
  },
  {
@@ -6336,17 +6336,6 @@
   "opp_rank": null
  },
  {
-  "event_id": "401917601",
-  "date": "2027-01-06T05:00Z",
-  "team": "Saint Mary's",
-  "opponent": "Denver Pioneers",
-  "home": false,
-  "state": "pre",
-  "for": null,
-  "against": null,
-  "opp_rank": null
- },
- {
   "event_id": "401911971",
   "date": "2027-01-06T23:00Z",
   "team": "Georgia State",
@@ -6429,6 +6418,17 @@
   "team": "Florida Gators",
   "opponent": "Oklahoma Sooners",
   "home": true,
+  "state": "pre",
+  "for": null,
+  "against": null,
+  "opp_rank": null
+ },
+ {
+  "event_id": "401917601",
+  "date": "2027-01-07T02:00Z",
+  "team": "Saint Mary's",
+  "opponent": "Denver Pioneers",
+  "home": false,
   "state": "pre",
   "for": null,
   "against": null,
@@ -6931,7 +6931,7 @@
  },
  {
   "event_id": "401924901",
-  "date": "2027-01-10T00:45Z",
+  "date": "2027-01-09T23:45Z",
   "team": "New Mexico",
   "opponent": "UC Davis Aggies",
   "home": true,
@@ -7106,17 +7106,6 @@
   "opp_rank": null
  },
  {
-  "event_id": "401911856",
-  "date": "2027-01-13T23:00Z",
-  "team": "Mercer",
-  "opponent": "Samford Bulldogs",
-  "home": true,
-  "state": "pre",
-  "for": null,
-  "against": null,
-  "opp_rank": null
- },
- {
   "event_id": "401911858",
   "date": "2027-01-13T23:00Z",
   "team": "VMI Keydets",
@@ -7148,6 +7137,17 @@
   "for": null,
   "against": null,
   "opp_rank": 7
+ },
+ {
+  "event_id": "401911856",
+  "date": "2027-01-14T00:00Z",
+  "team": "Mercer",
+  "opponent": "Samford Bulldogs",
+  "home": true,
+  "state": "pre",
+  "for": null,
+  "against": null,
+  "opp_rank": null
  },
  {
   "event_id": "401927237",
@@ -7353,17 +7353,6 @@
   "team": "South Dakota",
   "opponent": "South Dakota State Jackrabbits",
   "home": true,
-  "state": "pre",
-  "for": null,
-  "against": null,
-  "opp_rank": null
- },
- {
-  "event_id": "401917616",
-  "date": "2027-01-16T05:00Z",
-  "team": "Saint Mary's",
-  "opponent": "Pepperdine Waves",
-  "home": false,
   "state": "pre",
   "for": null,
   "against": null,
@@ -7645,6 +7634,17 @@
   "opp_rank": null
  },
  {
+  "event_id": "401917616",
+  "date": "2027-01-16T23:00Z",
+  "team": "Saint Mary's",
+  "opponent": "Pepperdine Waves",
+  "home": false,
+  "state": "pre",
+  "for": null,
+  "against": null,
+  "opp_rank": null
+ },
+ {
   "event_id": "401905822",
   "date": "2027-01-17T00:00Z",
   "team": "UT Arlington",
@@ -7777,17 +7777,6 @@
   "opp_rank": null
  },
  {
-  "event_id": "401911867",
-  "date": "2027-01-18T23:30Z",
-  "team": "VMI Keydets",
-  "opponent": "Samford Bulldogs",
-  "home": false,
-  "state": "pre",
-  "for": null,
-  "against": null,
-  "opp_rank": null
- },
- {
   "event_id": "401905246",
   "date": "2027-01-19T00:00Z",
   "team": "Campbell",
@@ -7804,6 +7793,17 @@
   "team": "Stephen F. Austin",
   "opponent": "Nicholls Colonels",
   "home": true,
+  "state": "pre",
+  "for": null,
+  "against": null,
+  "opp_rank": null
+ },
+ {
+  "event_id": "401911867",
+  "date": "2027-01-19T00:30Z",
+  "team": "VMI Keydets",
+  "opponent": "Samford Bulldogs",
+  "home": false,
   "state": "pre",
   "for": null,
   "against": null,
@@ -8118,17 +8118,6 @@
   "opp_rank": 9
  },
  {
-  "event_id": "401911405",
-  "date": "2027-01-23T05:00Z",
-  "team": "New Mexico",
-  "opponent": "Grand Canyon Lopes",
-  "home": true,
-  "state": "pre",
-  "for": null,
-  "against": null,
-  "opp_rank": null
- },
- {
   "event_id": "401911107",
   "date": "2027-01-23T05:00Z",
   "team": "Western Michigan",
@@ -8305,6 +8294,17 @@
   "opp_rank": null
  },
  {
+  "event_id": "401911405",
+  "date": "2027-01-23T21:30Z",
+  "team": "New Mexico",
+  "opponent": "Grand Canyon Lopes",
+  "home": true,
+  "state": "pre",
+  "for": null,
+  "against": null,
+  "opp_rank": null
+ },
+ {
   "event_id": "401911553",
   "date": "2027-01-23T21:30Z",
   "team": "UT Martin",
@@ -8338,6 +8338,17 @@
   "opp_rank": null
  },
  {
+  "event_id": "401905635",
+  "date": "2027-01-23T23:00Z",
+  "team": "FIU",
+  "opponent": "Western Kentucky Hilltoppers",
+  "home": false,
+  "state": "pre",
+  "for": null,
+  "against": null,
+  "opp_rank": null
+ },
+ {
   "event_id": "401902356",
   "date": "2027-01-23T23:00Z",
   "team": "Texas",
@@ -8353,17 +8364,6 @@
   "date": "2027-01-23T23:00Z",
   "team": "UT Arlington",
   "opponent": "North Alabama Lions",
-  "home": false,
-  "state": "pre",
-  "for": null,
-  "against": null,
-  "opp_rank": null
- },
- {
-  "event_id": "401905635",
-  "date": "2027-01-24T00:00Z",
-  "team": "FIU",
-  "opponent": "Western Kentucky Hilltoppers",
   "home": false,
   "state": "pre",
   "for": null,
@@ -8932,6 +8932,17 @@
   "opp_rank": 1
  },
  {
+  "event_id": "401905644",
+  "date": "2027-01-30T19:00Z",
+  "team": "FIU",
+  "opponent": "Kennesaw State Owls",
+  "home": true,
+  "state": "pre",
+  "for": null,
+  "against": null,
+  "opp_rank": null
+ },
+ {
   "event_id": "401924067",
   "date": "2027-01-30T19:00Z",
   "team": "Longwood",
@@ -8981,17 +8992,6 @@
   "team": "Boise State",
   "opponent": "Texas State Bobcats",
   "home": false,
-  "state": "pre",
-  "for": null,
-  "against": null,
-  "opp_rank": null
- },
- {
-  "event_id": "401905644",
-  "date": "2027-01-30T20:00Z",
-  "team": "FIU",
-  "opponent": "Kennesaw State Owls",
-  "home": true,
   "state": "pre",
   "for": null,
   "against": null,

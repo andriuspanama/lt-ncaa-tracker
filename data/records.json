@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-04",
- "newest": "2026-12-03",
+ "updated": "2026-12-05",
+ "newest": "2026-12-04",
  "players": {
   "motiejus-krivas": {
    "gp": 9,
@@ -678,7 +678,7 @@
    "new": []
   },
   "nedas-cholevinskas": {
-   "gp": 8,
+   "gp": 9,
    "records": {
     "pts": {
      "v": 8,
@@ -707,6 +707,13 @@
      "eid": "401921680",
      "opp": "Bryant Bulldogs",
      "home": true
+    },
+    "blk": {
+     "v": 1,
+     "date": "2026-12-04",
+     "eid": "401921193",
+     "opp": "Iona Gaels",
+     "home": false
     },
     "tpm": {
      "v": 2,
