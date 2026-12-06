@@ -18,7 +18,12 @@ var espnLogos=new Promise(function(done){
       [t.location,t.shortDisplayName,t.displayName].forEach(function(n){if(n)m[window.lkey(n)]=u})});
     window.ESPNL=m;try{localStorage.setItem(K,JSON.stringify({t:Date.now(),m:m}))}catch(e){}done()}).catch(done);
 });
-window.mediaReady=Promise.all([jl('data/teams.json'),jl('data/photos.json'),jl('data/ncaa_top25.json'),jl('data/conferences.json'),jl('data/rankings.json'),jl('data/form.json'),jl('data/records.json'),espnLogos]).then(function(r){window.FORM=r[5]&&r[5].players?r[5]:window.FORM;window.REC=r[6]&&r[6].players?r[6]:window.REC;window.TEAMS=r[0];window.PHOTOS=r[1];window.NCAA=r[2]&&r[2].players?r[2]:{players:{}};var tm=(r[3]&&r[3].teams)||{},cs={};Object.keys(tm).forEach(function(k){cs[tm[k].conf]=1});window.CTX={teams:Object.keys(cs).length>=3?tm:{},ap:(r[4]&&r[4].ap)||{}}});
+/* amžius iš gimimo datos (skaičiuojamas pagal šiandienos datą) */
+window.BORN={};
+window.ageOf=function(id){var d=window.BORN[id];if(!d)return null;var b=new Date(d+'T00:00:00'),n=new Date(),a=n.getFullYear()-b.getFullYear();
+  if(n.getMonth()<b.getMonth()||(n.getMonth()===b.getMonth()&&n.getDate()<b.getDate()))a--;return a};
+window.ageTxt=function(id){var a=window.ageOf(id);return a==null?'':a+' m.'};
+window.mediaReady=Promise.all([jl('data/teams.json'),jl('data/photos.json'),jl('data/ncaa_top25.json'),jl('data/conferences.json'),jl('data/rankings.json'),jl('data/form.json'),jl('data/records.json'),espnLogos,jl('data/birthdates.json')]).then(function(r){window.BORN=(r[8]&&r[8].players)||{};window.FORM=r[5]&&r[5].players?r[5]:window.FORM;window.REC=r[6]&&r[6].players?r[6]:window.REC;window.TEAMS=r[0];window.PHOTOS=r[1];window.NCAA=r[2]&&r[2].players?r[2]:{players:{}};var tm=(r[3]&&r[3].teams)||{},cs={};Object.keys(tm).forEach(function(k){cs[tm[k].conf]=1});window.CTX={teams:Object.keys(cs).length>=3?tm:{},ap:(r[4]&&r[4].ap)||{}}});
 (function(){
   var e=function(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})};
 

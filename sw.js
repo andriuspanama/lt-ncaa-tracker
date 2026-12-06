@@ -1,5 +1,5 @@
 /* LT NCAA Tracker – service worker: darbas be tinklo, pasikartojantis fono tikrinimas ir pranešimai */
-const V = 'ltncaa-v2';
+const V = 'ltncaa-v3';
 const SHELL = ['./', 'index.html', 'players.html', 'charts.html', 'compare.html', 'insights.html', 'metodika.html', 'rungtynes.html', 'rungtynes.js', 'style.css', 'extra.css', 'polish.css', 'modern.css', 'insights.css',
   'theme.js', 'media.js', 'pnav.js', 'pwa.js', 'config.js', 'home.js', 'app.js', 'charts.js', 'compare.js', 'insights.js', 'share.js', 'manifest.webmanifest', 'icons/icon-192.png', 'ncaa-logo.png'];
 

@@ -127,7 +127,7 @@ else(async()=>{
   if(!p){pf.innerHTML='<p class="empty">Žaidėjas nerastas</p>';return}
   const games={};await Promise.all(players.map(async q=>{const g=await load(`data/games/${q.id}.json`);if(g&&g.length)games[q.id]=g}));
   const g=games[id],head=`<section class="card who">${avatar(p)}<h2>${esc(p.name)}</h2>${teamLogo(p.team,'tl')}<div class="mt">${esc(p.team)}${confChip(p.team,p.conference)}</div>
-    <div class="mt">${p.position} · ${p.height_cm} cm (${ftin(p.height_cm)})${p.class_year?' · '+esc(p.class_year):''}${p.jersey?' · #'+esc(p.jersey):''}</div>${(formBadge(id)||recBadge(id))?`<div class="mt">${formBadge(id)} ${recBadge(id)}</div>`:''}`;
+    <div class="mt">${p.position} · ${p.height_cm} cm (${ftin(p.height_cm)})${ageTxt(p.id)?' · '+ageTxt(p.id):''}${p.class_year?' · '+esc(p.class_year):''}${p.jersey?' · #'+esc(p.jersey):''}</div>${(formBadge(id)||recBadge(id))?`<div class="mt">${formBadge(id)} ${recBadge(id)}</div>`:''}`;
   if(!g){pf.innerHTML=`<div class="hero">${head}<p class="empty">Duomenų dar nėra</p></section></div>`;return}
   const a=agg(g),all=Object.values(games).map(agg),vals=AX.map(([k])=>pct(all,k,a[k])),pa=k=>a[k].toFixed(1);
   const best=k=>g.reduce((m,x)=>x[k]>m[k]?x:m);

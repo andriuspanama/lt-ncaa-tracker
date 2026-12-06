@@ -498,3 +498,5 @@ img.tl.xs{width:18px;height:18px;object-fit:contain;vertical-align:-4px;margin-r
 .gc[data-e] .gc-who{order:3}
 .gc[data-e] .gc-t{min-width:0}.gc[data-e] .gc-n{flex:1 1 0;overflow:hidden}.gc[data-e] .gc-s{flex:none}
 @media (max-width:480px){.gc[data-e] .gc-side{border-top:0;padding-top:0}}
+
+.age{color:var(--tx);font-weight:700}
