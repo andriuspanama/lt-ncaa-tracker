@@ -677,7 +677,27 @@
     "link": "https://www.espn.com/video/clip/_/id/50695548/game-highlights",
     "dur": 84
    }
+  },
+  "401917382": {
+   "hl": {
+    "kind": "espn",
+    "title": "Sacramento State Hornets vs. Utah Valley Wolverines: Game Highlights",
+    "thumb": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1205/95ba513c-4b0d-41aa-84f7-1ec5c44648c1/95ba513c-4b0d-41aa-84f7-1ec5c44648c1.jpg",
+    "src": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1205/95ba513c-4b0d-41aa-84f7-1ec5c44648c1/95ba513c-4b0d-41aa-84f7-1ec5c44648c1.mp4",
+    "link": "https://www.espn.com/video/clip/_/id/50696759/game-highlights",
+    "dur": 84
+   }
+  },
+  "401920711": {
+   "hl": {
+    "kind": "espn",
+    "title": "Rhodes College Lynx vs. Lipscomb Bisons: Game Highlights",
+    "thumb": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1205/5e113cb2-5e66-4c64-8212-e2537ece6a2a/5e113cb2-5e66-4c64-8212-e2537ece6a2a.jpg",
+    "src": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1205/5e113cb2-5e66-4c64-8212-e2537ece6a2a/5e113cb2-5e66-4c64-8212-e2537ece6a2a.mp4",
+    "link": "https://www.espn.com/video/clip/_/id/50696972/game-highlights",
+    "dur": 84
+   }
   }
  },
- "updated": "2026-12-05T22:48:50+00:00"
+ "updated": "2026-12-06T00:13:14+00:00"
 }

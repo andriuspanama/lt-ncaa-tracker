@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "newest": "2026-12-05",
  "players": {
   "motiejus-krivas": {
@@ -357,8 +357,16 @@
    "new": []
   },
   "modestas-babraitis": {
-   "gp": 2,
-   "records": {},
+   "gp": 3,
+   "records": {
+    "stl": {
+     "v": 2,
+     "date": "2026-12-05",
+     "eid": "401917382",
+     "opp": "Sacramento State Hornets",
+     "home": true
+    }
+   },
    "counts": {},
    "new": []
   },
@@ -1387,7 +1395,7 @@
    "new": []
   },
   "petras-padegimas": {
-   "gp": 9,
+   "gp": 10,
    "records": {
     "pts": {
      "v": 4,
@@ -1508,7 +1516,7 @@
    "new": []
   },
   "titas-sargiunas": {
-   "gp": 11,
+   "gp": 12,
    "records": {
     "pts": {
      "v": 17,
@@ -1518,11 +1526,11 @@
      "home": true
     },
     "reb": {
-     "v": 6,
-     "date": "2026-11-29",
-     "eid": "401916320",
-     "opp": "Ohio State Buckeyes",
-     "home": false
+     "v": 9,
+     "date": "2026-12-05",
+     "eid": "401920711",
+     "opp": "Rhodes Lynx",
+     "home": true
     },
     "ast": {
      "v": 5,
@@ -1556,7 +1564,15 @@
    "counts": {
     "t3": 3
    },
-   "new": []
+   "new": [
+    {
+     "stat": "reb",
+     "v": 9,
+     "prev": 6,
+     "date": "2026-12-05",
+     "opp": "Rhodes Lynx"
+    }
+   ]
   },
   "jonas-sirtautas": {
    "gp": 7,

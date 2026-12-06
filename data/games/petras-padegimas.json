@@ -196,5 +196,27 @@
   "tpa": 0,
   "ftm": 0,
   "fta": 0
+ },
+ {
+  "event_id": "401911823",
+  "date": "2026-12-05",
+  "opponent": "Wofford Terriers",
+  "home": true,
+  "result": "W",
+  "score": "74-70",
+  "min": 4,
+  "pts": 0,
+  "reb": 0,
+  "ast": 0,
+  "stl": 0,
+  "blk": 0,
+  "to": 1,
+  "pf": 0,
+  "fgm": 0,
+  "fga": 2,
+  "tpm": 0,
+  "tpa": 2,
+  "ftm": 0,
+  "fta": 0
  }
 ]

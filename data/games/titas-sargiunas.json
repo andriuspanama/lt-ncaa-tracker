@@ -240,5 +240,27 @@
   "tpa": 6,
   "ftm": 2,
   "fta": 2
+ },
+ {
+  "event_id": "401920711",
+  "date": "2026-12-05",
+  "opponent": "Rhodes Lynx",
+  "home": true,
+  "result": "W",
+  "score": "85-63",
+  "min": 29,
+  "pts": 12,
+  "reb": 9,
+  "ast": 0,
+  "stl": 0,
+  "blk": 0,
+  "to": 2,
+  "pf": 1,
+  "fgm": 4,
+  "fga": 7,
+  "tpm": 2,
+  "tpa": 5,
+  "ftm": 2,
+  "fta": 2
  }
 ]

@@ -3745,9 +3745,9 @@
   "team": "BYU",
   "opponent": "Northwestern Wildcats",
   "home": true,
-  "state": "in",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "91",
+  "against": "57",
   "opp_rank": null
  },
  {
@@ -3756,9 +3756,9 @@
   "team": "Mercer",
   "opponent": "Wofford Terriers",
   "home": true,
-  "state": "in",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "74",
+  "against": "70",
   "opp_rank": null
  },
  {
@@ -3767,9 +3767,9 @@
   "team": "Utah Valley",
   "opponent": "Sacramento State Hornets",
   "home": true,
-  "state": "in",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "86",
+  "against": "59",
   "opp_rank": null
  },
  {
@@ -3789,9 +3789,9 @@
   "team": "Lipscomb",
   "opponent": "Rhodes Lynx",
   "home": true,
-  "state": "in",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "85",
+  "against": "63",
   "opp_rank": null
  },
  {
@@ -3800,9 +3800,9 @@
   "team": "Portland State",
   "opponent": "Idaho Vandals",
   "home": true,
-  "state": "in",
-  "for": "37",
-  "against": "38",
+  "state": "post",
+  "for": "78",
+  "against": "71",
   "opp_rank": null
  },
  {
@@ -3811,7 +3811,7 @@
   "team": "Boise State",
   "opponent": "Wichita State Shockers",
   "home": false,
-  "state": "pre",
+  "state": "in",
   "for": null,
   "against": null,
   "opp_rank": null
@@ -3822,7 +3822,7 @@
   "team": "Kansas City",
   "opponent": "Duquesne Dukes",
   "home": false,
-  "state": "pre",
+  "state": "in",
   "for": null,
   "against": null,
   "opp_rank": null
@@ -3833,7 +3833,7 @@
   "team": "South Dakota",
   "opponent": "San Francisco Dons",
   "home": false,
-  "state": "pre",
+  "state": "in",
   "for": null,
   "against": null,
   "opp_rank": null

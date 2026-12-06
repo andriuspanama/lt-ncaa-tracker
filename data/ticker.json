@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "items": [
   {
    "id": "paulius-murauskas",
@@ -98,6 +98,22 @@
    "gs": 11.9
   },
   {
+   "id": "titas-sargiunas",
+   "name": "Titas Sargiūnas",
+   "team": "Lipscomb",
+   "date": "2026-12-05",
+   "opp": "Rhodes Lynx",
+   "home": true,
+   "res": "W",
+   "score": "85-63",
+   "pts": 12,
+   "reb": 9,
+   "ast": 0,
+   "stl": 0,
+   "blk": 0,
+   "gs": 10.8
+  },
+  {
    "id": "motiejus-krivas",
    "name": "Motiejus Krivas",
    "team": "Arizona Wildcats",
@@ -144,22 +160,6 @@
    "stl": 0,
    "blk": 0,
    "gs": 9.1
-  },
-  {
-   "id": "regimantas-ciunys",
-   "name": "Regimantas Ciunys",
-   "team": "UMBC",
-   "date": "2026-12-05",
-   "opp": "Delaware State Hornets",
-   "home": false,
-   "res": "W",
-   "score": "64-60",
-   "pts": 4,
-   "reb": 4,
-   "ast": 0,
-   "stl": 1,
-   "blk": 0,
-   "gs": 6.0
   }
  ]
 }

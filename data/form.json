@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "min_games": 10,
  "window": 5,
  "max_gp": 12,
- "eligible": 9,
+ "eligible": 10,
  "players": {
   "motiejus-krivas": {
    "gp": 10,
@@ -269,40 +269,80 @@
     4
    ]
   },
-  "titas-sargiunas": {
-   "gp": 11,
+  "petras-padegimas": {
+   "gp": 10,
    "season": {
-    "ppg": 10.3,
-    "mpg": 26.2,
-    "rpg": 3.5,
-    "apg": 2.3,
-    "imp": 6.4,
-    "fga": 8.5
+    "ppg": 1.4,
+    "mpg": 6.6,
+    "rpg": 1.5,
+    "apg": 0.0,
+    "imp": 0.9,
+    "fga": 1.1
    },
    "last5": {
-    "ppg": 8.8,
-    "mpg": 22.6,
-    "rpg": 3.6,
-    "apg": 2.4,
-    "imp": 6.0,
-    "fga": 7.2
+    "ppg": 2.0,
+    "mpg": 6.6,
+    "rpg": 1.2,
+    "apg": 0.0,
+    "imp": 1.0,
+    "fga": 1.6
    },
    "prev": {
-    "ppg": 11.5,
-    "mpg": 29.2,
-    "rpg": 3.5,
-    "apg": 2.2,
-    "imp": 6.8,
-    "fga": 9.5
+    "ppg": 0.8,
+    "mpg": 6.6,
+    "rpg": 1.8,
+    "apg": 0.0,
+    "imp": 0.8,
+    "fga": 0.6
    },
-   "d_imp": -0.4,
-   "d_ppg": -1.5,
-   "d_mpg": -3.6,
-   "tags": [
-    "role_down"
-   ],
+   "d_imp": 0.1,
+   "d_ppg": 0.6,
+   "d_mpg": 0.0,
+   "tags": [],
    "spark": [
-    6,
+    2,
+    0,
+    0,
+    2,
+    0,
+    2,
+    2,
+    4,
+    2,
+    0
+   ]
+  },
+  "titas-sargiunas": {
+   "gp": 12,
+   "season": {
+    "ppg": 10.4,
+    "mpg": 26.4,
+    "rpg": 4.0,
+    "apg": 2.1,
+    "imp": 6.8,
+    "fga": 8.3
+   },
+   "last5": {
+    "ppg": 8.6,
+    "mpg": 23.6,
+    "rpg": 5.2,
+    "apg": 2.0,
+    "imp": 6.0,
+    "fga": 7.0
+   },
+   "prev": {
+    "ppg": 11.7,
+    "mpg": 28.4,
+    "rpg": 3.1,
+    "apg": 2.1,
+    "imp": 7.4,
+    "fga": 9.3
+   },
+   "d_imp": -0.8,
+   "d_ppg": -1.8,
+   "d_mpg": -2.8,
+   "tags": [],
+   "spark": [
     12,
     17,
     10,
@@ -311,7 +351,8 @@
     7,
     0,
     9,
-    15
+    15,
+    12
    ]
   },
   "nikas-stuknys": {
@@ -417,9 +458,7 @@
   "best": [
    "paulius-narvilas"
   ],
-  "role_down": [
-   "titas-sargiunas"
-  ],
+  "role_down": [],
   "minutes_up": [
    "paulius-narvilas"
   ]
