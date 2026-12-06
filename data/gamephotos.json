@@ -479,7 +479,9 @@
   "401921028": "2026-12-06",
   "401917983": "2026-12-06",
   "401924954": "2026-12-06",
-  "401924955": "2026-12-06"
+  "401924955": "2026-12-06",
+  "401906776": "2026-12-06",
+  "401921822": "2026-12-06"
  },
  "videos": {
   "401920692": [
@@ -850,6 +852,24 @@
     "thumb": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1201/35671eb9-1fd5-4f07-9053-b003c3685911/35671eb9-1fd5-4f07-9053-b003c3685911.jpg",
     "src": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1201/35671eb9-1fd5-4f07-9053-b003c3685911/35671eb9-1fd5-4f07-9053-b003c3685911.mp4",
     "link": "https://www.espn.com/video/clip/_/id/50649788/kris-keinys-somehow-gets-1-fall"
+   }
+  ],
+  "401921822": [
+   {
+    "player": "alex-bieliauskas",
+    "headline": "Aleksas Bieliauskas throws down the hammer",
+    "duration": 12,
+    "thumb": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1206/e1930c41-ecc1-486c-98c4-f96dc5328c18/e1930c41-ecc1-486c-98c4-f96dc5328c18.jpg",
+    "src": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1206/e1930c41-ecc1-486c-98c4-f96dc5328c18/e1930c41-ecc1-486c-98c4-f96dc5328c18.mp4",
+    "link": "https://www.espn.com/video/clip/_/id/50703679/aleksas-bieliauskas-throws-hammer"
+   },
+   {
+    "player": "arminas-vilkas",
+    "headline": "Arminas Vilkas throws down big flush vs. South Carolina Gamecocks",
+    "duration": 19,
+    "thumb": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1206/7cb154ad-af1b-447a-a15d-69405500da79/7cb154ad-af1b-447a-a15d-69405500da79.jpg",
+    "src": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1206/7cb154ad-af1b-447a-a15d-69405500da79/7cb154ad-af1b-447a-a15d-69405500da79.mp4",
+    "link": "https://www.espn.com/video/clip/_/id/50703754/arminas-vilkas-throws-big-flush-vs-south-carolina-gamecocks"
    }
   ]
  },

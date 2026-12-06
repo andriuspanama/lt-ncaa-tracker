@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-06",
- "newest": "2026-12-05",
+ "newest": "2026-12-06",
  "players": {
   "motiejus-krivas": {
    "gp": 10,
@@ -191,20 +191,20 @@
    "new": []
   },
   "arturas-butajevas": {
-   "gp": 3,
+   "gp": 4,
    "records": {
     "pts": {
-     "v": 2,
-     "date": "2026-11-13",
-     "eid": "401906772",
-     "opp": "Merrimack Warriors",
+     "v": 4,
+     "date": "2026-12-06",
+     "eid": "401906776",
+     "opp": "Vermont Catamounts",
      "home": true
     },
     "reb": {
      "v": 6,
-     "date": "2026-11-05",
-     "eid": "401906770",
-     "opp": "Jacksonville Dolphins",
+     "date": "2026-12-06",
+     "eid": "401906776",
+     "opp": "Vermont Catamounts",
      "home": true
     },
     "ast": {
@@ -423,7 +423,7 @@
    "new": []
   },
   "alex-bieliauskas": {
-   "gp": 8,
+   "gp": 9,
    "records": {
     "pts": {
      "v": 25,
@@ -476,7 +476,7 @@
    "new": []
   },
   "gabrielius-bubnys": {
-   "gp": 7,
+   "gp": 8,
    "records": {
     "pts": {
      "v": 10,
@@ -487,10 +487,10 @@
     },
     "reb": {
      "v": 3,
-     "date": "2026-11-23",
-     "eid": "401921210",
-     "opp": "Temple Owls",
-     "home": true
+     "date": "2026-12-06",
+     "eid": "401921822",
+     "opp": "South Carolina Gamecocks",
+     "home": false
     },
     "ast": {
      "v": 1,
@@ -1664,7 +1664,7 @@
    ]
   },
   "nikas-stuknys": {
-   "gp": 10,
+   "gp": 11,
    "records": {
     "pts": {
      "v": 9,
@@ -1706,7 +1706,7 @@
    "new": []
   },
   "arminas-vilkas": {
-   "gp": 10,
+   "gp": 11,
    "records": {
     "pts": {
      "v": 20,
@@ -1748,15 +1748,7 @@
     "dd": 1,
     "p20": 1
    },
-   "new": [
-    {
-     "stat": "reb",
-     "v": 12,
-     "prev": 8,
-     "date": "2026-12-02",
-     "opp": "Eastern Kentucky Colonels"
-    }
-   ]
+   "new": []
   },
   "matas-vokietaitis": {
    "gp": 9,

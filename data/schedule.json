@@ -3976,9 +3976,9 @@
   "team": "Florida Gators",
   "opponent": "Vermont Catamounts",
   "home": true,
-  "state": "in",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "87",
+  "against": "47",
   "opp_rank": null
  },
  {
@@ -3987,9 +3987,9 @@
   "team": "South Carolina",
   "opponent": "UT Martin Skyhawks",
   "home": true,
-  "state": "in",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "64",
+  "against": "57",
   "opp_rank": null
  },
  {
@@ -3998,9 +3998,9 @@
   "team": "UT Martin",
   "opponent": "South Carolina Gamecocks",
   "home": false,
-  "state": "in",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "57",
+  "against": "64",
   "opp_rank": null
  },
  {
@@ -4009,7 +4009,7 @@
   "team": "Clemson Tigers",
   "opponent": "Le Moyne Dolphins",
   "home": true,
-  "state": "pre",
+  "state": "in",
   "for": null,
   "against": null,
   "opp_rank": null
@@ -4020,7 +4020,7 @@
   "team": "Dartmouth Big Green",
   "opponent": "Maine Maritime Mariners",
   "home": true,
-  "state": "pre",
+  "state": "in",
   "for": null,
   "against": null,
   "opp_rank": null
@@ -4031,7 +4031,7 @@
   "team": "Quinnipiac",
   "opponent": "Siena Saints",
   "home": true,
-  "state": "pre",
+  "state": "in",
   "for": null,
   "against": null,
   "opp_rank": null

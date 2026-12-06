@@ -66,22 +66,6 @@
    "gs": 15.4
   },
   {
-   "id": "justas-stonkus",
-   "name": "Justas Stonkus",
-   "team": "California Baptist",
-   "date": "2026-12-03",
-   "opp": "UC San Diego Tritons",
-   "home": false,
-   "res": "W",
-   "score": "83-77",
-   "pts": 16,
-   "reb": 6,
-   "ast": 3,
-   "stl": 0,
-   "blk": 0,
-   "gs": 13.9
-  },
-  {
    "id": "mykolas-ivanauskas",
    "name": "Mykolas Ivanauskas",
    "team": "Northern Illinois Huskies",
@@ -96,22 +80,6 @@
    "stl": 0,
    "blk": 1,
    "gs": 12.1
-  },
-  {
-   "id": "vince-buzelis",
-   "name": "Vince Buzelis",
-   "team": "South Dakota",
-   "date": "2026-12-03",
-   "opp": "North Florida Ospreys",
-   "home": false,
-   "res": "W",
-   "score": "78-67",
-   "pts": 17,
-   "reb": 7,
-   "ast": 3,
-   "stl": 0,
-   "blk": 1,
-   "gs": 11.9
   },
   {
    "id": "mantas-juzenas",
@@ -160,6 +128,38 @@
    "stl": 1,
    "blk": 2,
    "gs": 10.7
+  },
+  {
+   "id": "gediminas-alisas",
+   "name": "Gediminas Alisas",
+   "team": "Stephen F. Austin",
+   "date": "2026-12-05",
+   "opp": "East Texas A&M Lions",
+   "home": true,
+   "res": "W",
+   "score": "73-66",
+   "pts": 8,
+   "reb": 5,
+   "ast": 6,
+   "stl": 0,
+   "blk": 0,
+   "gs": 9.9
+  },
+  {
+   "id": "paulius-narvilas",
+   "name": "Paulius Narvilas",
+   "team": "VMI Keydets",
+   "date": "2026-12-05",
+   "opp": "East Tennessee State Buccaneers",
+   "home": true,
+   "res": "L",
+   "score": "68-70",
+   "pts": 10,
+   "reb": 7,
+   "ast": 2,
+   "stl": 0,
+   "blk": 0,
+   "gs": 9.1
   }
  ]
 }

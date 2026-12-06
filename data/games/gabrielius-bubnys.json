@@ -152,5 +152,27 @@
   "tpa": 2,
   "ftm": 0,
   "fta": 0
+ },
+ {
+  "event_id": "401921822",
+  "date": "2026-12-06",
+  "opponent": "South Carolina Gamecocks",
+  "home": false,
+  "result": "L",
+  "score": "57-64",
+  "min": 14,
+  "pts": 0,
+  "reb": 3,
+  "ast": 0,
+  "stl": 0,
+  "blk": 0,
+  "to": 0,
+  "pf": 1,
+  "fgm": 0,
+  "fga": 1,
+  "tpm": 0,
+  "tpa": 1,
+  "ftm": 0,
+  "fta": 0
  }
 ]

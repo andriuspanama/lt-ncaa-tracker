@@ -404,37 +404,36 @@
    ]
   },
   "nikas-stuknys": {
-   "gp": 10,
+   "gp": 11,
    "season": {
-    "ppg": 3.7,
-    "mpg": 18.0,
+    "ppg": 4.1,
+    "mpg": 18.3,
     "rpg": 2.8,
-    "apg": 3.4,
-    "imp": 4.9,
-    "fga": 2.4
+    "apg": 3.3,
+    "imp": 5.1,
+    "fga": 2.6
    },
    "last5": {
-    "ppg": 2.6,
-    "mpg": 15.4,
-    "rpg": 2.0,
-    "apg": 3.6,
-    "imp": 4.2,
-    "fga": 1.6
+    "ppg": 3.4,
+    "mpg": 17.8,
+    "rpg": 2.6,
+    "apg": 4.0,
+    "imp": 5.0,
+    "fga": 2.4
    },
    "prev": {
-    "ppg": 4.8,
-    "mpg": 20.6,
-    "rpg": 3.6,
-    "apg": 3.2,
-    "imp": 5.6,
-    "fga": 3.2
+    "ppg": 4.7,
+    "mpg": 18.7,
+    "rpg": 3.0,
+    "apg": 2.7,
+    "imp": 5.1,
+    "fga": 2.8
    },
-   "d_imp": -0.7,
-   "d_ppg": -1.1,
-   "d_mpg": -2.6,
+   "d_imp": -0.1,
+   "d_ppg": -0.7,
+   "d_mpg": -0.5,
    "tags": [],
    "spark": [
-    5,
     0,
     5,
     9,
@@ -443,41 +442,44 @@
     0,
     7,
     2,
-    0
+    0,
+    8
    ]
   },
   "arminas-vilkas": {
-   "gp": 10,
+   "gp": 11,
    "season": {
-    "ppg": 8.1,
-    "mpg": 23.2,
-    "rpg": 5.8,
-    "apg": 0.4,
-    "imp": 7.0,
-    "fga": 5.3
-   },
-   "last5": {
-    "ppg": 9.4,
-    "mpg": 22.4,
-    "rpg": 6.2,
-    "apg": 0.4,
-    "imp": 8.2,
-    "fga": 5.4
-   },
-   "prev": {
-    "ppg": 6.8,
-    "mpg": 24.0,
+    "ppg": 8.2,
+    "mpg": 23.8,
     "rpg": 5.4,
-    "apg": 0.4,
-    "imp": 5.9,
+    "apg": 0.5,
+    "imp": 7.0,
     "fga": 5.2
    },
-   "d_imp": 1.1,
-   "d_ppg": 1.3,
-   "d_mpg": -0.8,
-   "tags": [],
+   "last5": {
+    "ppg": 10.8,
+    "mpg": 26.0,
+    "rpg": 6.0,
+    "apg": 0.6,
+    "imp": 10.1,
+    "fga": 5.8
+   },
+   "prev": {
+    "ppg": 6.0,
+    "mpg": 22.0,
+    "rpg": 4.8,
+    "apg": 0.3,
+    "imp": 4.5,
+    "fga": 4.7
+   },
+   "d_imp": 3.1,
+   "d_ppg": 2.6,
+   "d_mpg": 2.2,
+   "tags": [
+    "progress",
+    "best"
+   ],
    "spark": [
-    6,
     7,
     0,
     5,
@@ -486,11 +488,13 @@
     10,
     20,
     4,
-    11
+    11,
+    9
    ]
   }
  },
  "hot": [
+  "arminas-vilkas",
   "paulius-narvilas",
   "dovydas-butka",
   "motiejus-krivas"
@@ -501,11 +505,13 @@
  ],
  "tags": {
   "progress": [
+   "arminas-vilkas",
    "paulius-narvilas",
    "dovydas-butka",
    "motiejus-krivas"
   ],
   "best": [
+   "arminas-vilkas",
    "paulius-narvilas",
    "dovydas-butka"
   ],
