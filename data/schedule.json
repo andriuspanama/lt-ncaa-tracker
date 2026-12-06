@@ -363,6 +363,17 @@
   "opp_rank": null
  },
  {
+  "event_id": "401924950",
+  "date": "2026-11-04T01:00Z",
+  "team": "Houston Christian Huskies",
+  "opponent": "Louisiana Christian Wildcats",
+  "home": true,
+  "state": "post",
+  "for": "108",
+  "against": "45",
+  "opp_rank": null
+ },
+ {
   "event_id": "401920702",
   "date": "2026-11-04T01:00Z",
   "team": "Lipscomb",
@@ -803,6 +814,17 @@
   "opp_rank": null
  },
  {
+  "event_id": "401924951",
+  "date": "2026-11-08T00:00Z",
+  "team": "Houston Christian Huskies",
+  "opponent": "Western Illinois Leathernecks",
+  "home": false,
+  "state": "post",
+  "for": "74",
+  "against": "67",
+  "opp_rank": null
+ },
+ {
   "event_id": "401925772",
   "date": "2026-11-08T00:00Z",
   "team": "Mercer",
@@ -1064,6 +1086,17 @@
   "state": "post",
   "for": "76",
   "against": "68",
+  "opp_rank": null
+ },
+ {
+  "event_id": "401924952",
+  "date": "2026-11-11T01:00Z",
+  "team": "Houston Christian Huskies",
+  "opponent": "South Dakota Coyotes",
+  "home": false,
+  "state": "post",
+  "for": "87",
+  "against": "76",
   "opp_rank": null
  },
  {
@@ -1438,6 +1471,17 @@
   "state": "post",
   "for": "72",
   "against": "81",
+  "opp_rank": null
+ },
+ {
+  "event_id": "401924953",
+  "date": "2026-11-14T01:00Z",
+  "team": "Houston Christian Huskies",
+  "opponent": "College of Biblical Studies Ambassadors",
+  "home": true,
+  "state": "post",
+  "for": "108",
+  "against": "73",
   "opp_rank": null
  },
  {
@@ -2068,6 +2112,17 @@
   "opp_rank": null
  },
  {
+  "event_id": "401921028",
+  "date": "2026-11-20T01:00Z",
+  "team": "Houston Christian Huskies",
+  "opponent": "Georgia Southern Eagles",
+  "home": true,
+  "state": "post",
+  "for": "79",
+  "against": "86",
+  "opp_rank": null
+ },
+ {
   "event_id": "401906867",
   "date": "2026-11-20T01:00Z",
   "team": "Texas",
@@ -2673,6 +2728,17 @@
   "opp_rank": null
  },
  {
+  "event_id": "401917983",
+  "date": "2026-11-25T00:30Z",
+  "team": "Houston Christian Huskies",
+  "opponent": "UL Monroe Warhawks",
+  "home": false,
+  "state": "post",
+  "for": "84",
+  "against": "58",
+  "opp_rank": null
+ },
+ {
   "event_id": "401921711",
   "date": "2026-11-25T01:00Z",
   "team": "Clemson Tigers",
@@ -3212,6 +3278,17 @@
   "opp_rank": null
  },
  {
+  "event_id": "401924954",
+  "date": "2026-12-01T01:00Z",
+  "team": "Houston Christian Huskies",
+  "opponent": "Western Illinois Leathernecks",
+  "home": true,
+  "state": "post",
+  "for": "80",
+  "against": "65",
+  "opp_rank": null
+ },
+ {
   "event_id": "401921010",
   "date": "2026-12-01T01:00Z",
   "team": "Kansas City",
@@ -3484,6 +3561,17 @@
   "state": "post",
   "for": "75",
   "against": "64",
+  "opp_rank": null
+ },
+ {
+  "event_id": "401924955",
+  "date": "2026-12-03T01:00Z",
+  "team": "Houston Christian Huskies",
+  "opponent": "Louisiana Ragin' Cajuns",
+  "home": false,
+  "state": "post",
+  "for": "68",
+  "against": "63",
   "opp_rank": null
  },
  {
@@ -3784,6 +3872,17 @@
   "opp_rank": null
  },
  {
+  "event_id": "401924956",
+  "date": "2026-12-05T22:00Z",
+  "team": "Houston Christian Huskies",
+  "opponent": "McNeese Cowboys",
+  "home": false,
+  "state": "post",
+  "for": "72",
+  "against": "92",
+  "opp_rank": null
+ },
+ {
   "event_id": "401920711",
   "date": "2026-12-05T22:00Z",
   "team": "Lipscomb",
@@ -3965,6 +4064,17 @@
   "team": "VMI Keydets",
   "opponent": "Christendom Crusaders",
   "home": true,
+  "state": "pre",
+  "for": null,
+  "against": null,
+  "opp_rank": null
+ },
+ {
+  "event_id": "401920821",
+  "date": "2026-12-08T00:00Z",
+  "team": "Houston Christian Huskies",
+  "opponent": "SE Louisiana Lions",
+  "home": false,
   "state": "pre",
   "for": null,
   "against": null,
@@ -4785,6 +4895,17 @@
   "opp_rank": null
  },
  {
+  "event_id": "401924957",
+  "date": "2026-12-18T01:30Z",
+  "team": "Houston Christian Huskies",
+  "opponent": "Nicholls Colonels",
+  "home": true,
+  "state": "pre",
+  "for": null,
+  "against": null,
+  "opp_rank": null
+ },
+ {
   "event_id": "401911353",
   "date": "2026-12-18T23:00Z",
   "team": "Florida Gators",
@@ -4965,6 +5086,17 @@
   "date": "2026-12-19T20:00Z",
   "team": "UT Martin",
   "opponent": "Champion Christian Tigers",
+  "home": true,
+  "state": "pre",
+  "for": null,
+  "against": null,
+  "opp_rank": null
+ },
+ {
+  "event_id": "401924958",
+  "date": "2026-12-19T21:30Z",
+  "team": "Houston Christian Huskies",
+  "opponent": "LSU New Orleans Privateers",
   "home": true,
   "state": "pre",
   "for": null,
@@ -5401,6 +5533,17 @@
   "opp_rank": null
  },
  {
+  "event_id": "401919054",
+  "date": "2026-12-23T01:00Z",
+  "team": "Houston Christian Huskies",
+  "opponent": "TCU Horned Frogs",
+  "home": false,
+  "state": "pre",
+  "for": null,
+  "against": null,
+  "opp_rank": null
+ },
+ {
   "event_id": "401911354",
   "date": "2026-12-23T01:00Z",
   "team": "UMBC",
@@ -5582,6 +5725,17 @@
   "team": "Stephen F. Austin",
   "opponent": "Northwestern State Demons",
   "home": true,
+  "state": "pre",
+  "for": null,
+  "against": null,
+  "opp_rank": null
+ },
+ {
+  "event_id": "401919046",
+  "date": "2026-12-30T01:00Z",
+  "team": "Houston Christian Huskies",
+  "opponent": "Oklahoma State Cowboys",
+  "home": false,
   "state": "pre",
   "for": null,
   "against": null,
@@ -6017,6 +6171,17 @@
   "opp_rank": null
  },
  {
+  "event_id": "401924959",
+  "date": "2027-01-02T21:30Z",
+  "team": "Houston Christian Huskies",
+  "opponent": "Incarnate Word Cardinals",
+  "home": true,
+  "state": "pre",
+  "for": null,
+  "against": null,
+  "opp_rank": null
+ },
+ {
   "event_id": "401927219",
   "date": "2027-01-02T21:30Z",
   "team": "Rhode Island",
@@ -6241,6 +6406,17 @@
   "date": "2027-01-05T00:30Z",
   "team": "Stephen F. Austin",
   "opponent": "McNeese Cowboys",
+  "home": false,
+  "state": "pre",
+  "for": null,
+  "against": null,
+  "opp_rank": null
+ },
+ {
+  "event_id": "401924960",
+  "date": "2027-01-05T01:00Z",
+  "team": "Houston Christian Huskies",
+  "opponent": "Texas A&M-Corpus Christi Islanders",
   "home": false,
   "state": "pre",
   "for": null,
@@ -6899,6 +7075,17 @@
  {
   "event_id": "401924961",
   "date": "2027-01-09T21:30Z",
+  "team": "Houston Christian Huskies",
+  "opponent": "Stephen F. Austin Lumberjacks",
+  "home": true,
+  "state": "pre",
+  "for": null,
+  "against": null,
+  "opp_rank": null
+ },
+ {
+  "event_id": "401924961",
+  "date": "2027-01-09T21:30Z",
   "team": "Stephen F. Austin",
   "opponent": "Houston Christian Huskies",
   "home": false,
@@ -7001,6 +7188,17 @@
   "team": "Stephen F. Austin",
   "opponent": "Incarnate Word Cardinals",
   "home": false,
+  "state": "pre",
+  "for": null,
+  "against": null,
+  "opp_rank": null
+ },
+ {
+  "event_id": "401924962",
+  "date": "2027-01-12T01:00Z",
+  "team": "Houston Christian Huskies",
+  "opponent": "Lamar Cardinals",
+  "home": true,
   "state": "pre",
   "for": null,
   "against": null,
@@ -7634,6 +7832,17 @@
   "opp_rank": null
  },
  {
+  "event_id": "401920992",
+  "date": "2027-01-16T23:00Z",
+  "team": "Houston Christian Huskies",
+  "opponent": "East Texas A&M Lions",
+  "home": false,
+  "state": "pre",
+  "for": null,
+  "against": null,
+  "opp_rank": null
+ },
+ {
   "event_id": "401917616",
   "date": "2027-01-16T23:00Z",
   "team": "Saint Mary's",
@@ -7782,6 +7991,17 @@
   "team": "Campbell",
   "opponent": "Stony Brook Seawolves",
   "home": true,
+  "state": "pre",
+  "for": null,
+  "against": null,
+  "opp_rank": null
+ },
+ {
+  "event_id": "401924983",
+  "date": "2027-01-19T00:30Z",
+  "team": "Houston Christian Huskies",
+  "opponent": "Northwestern State Demons",
+  "home": false,
   "state": "pre",
   "for": null,
   "against": null,
@@ -8294,6 +8514,17 @@
   "opp_rank": null
  },
  {
+  "event_id": "401924984",
+  "date": "2027-01-23T21:30Z",
+  "team": "Houston Christian Huskies",
+  "opponent": "UT Rio Grande Valley Vaqueros",
+  "home": true,
+  "state": "pre",
+  "for": null,
+  "against": null,
+  "opp_rank": null
+ },
+ {
   "event_id": "401911405",
   "date": "2027-01-23T21:30Z",
   "team": "New Mexico",
@@ -8529,6 +8760,17 @@
   "date": "2027-01-27T00:00Z",
   "team": "Western Michigan",
   "opponent": "Bowling Green Falcons",
+  "home": true,
+  "state": "pre",
+  "for": null,
+  "against": null,
+  "opp_rank": null
+ },
+ {
+  "event_id": "401924985",
+  "date": "2027-01-27T01:00Z",
+  "team": "Houston Christian Huskies",
+  "opponent": "Texas A&M-Corpus Christi Islanders",
   "home": true,
   "state": "pre",
   "for": null,
@@ -9075,6 +9317,17 @@
   "opp_rank": null
  },
  {
+  "event_id": "401924986",
+  "date": "2027-01-30T22:30Z",
+  "team": "Houston Christian Huskies",
+  "opponent": "UT Rio Grande Valley Vaqueros",
+  "home": false,
+  "state": "pre",
+  "for": null,
+  "against": null,
+  "opp_rank": null
+ },
+ {
   "event_id": "401925024",
   "date": "2027-01-30T22:30Z",
   "team": "Stephen F. Austin",
@@ -9233,6 +9486,17 @@
   "date": "2027-01-31T20:30Z",
   "team": "Northern Kentucky",
   "opponent": "Cleveland State Vikings",
+  "home": false,
+  "state": "pre",
+  "for": null,
+  "against": null,
+  "opp_rank": null
+ },
+ {
+  "event_id": "401924987",
+  "date": "2027-02-02T00:00Z",
+  "team": "Houston Christian Huskies",
+  "opponent": "Incarnate Word Cardinals",
   "home": false,
   "state": "pre",
   "for": null,
@@ -9735,6 +9999,17 @@
   "opp_rank": null
  },
  {
+  "event_id": "401920834",
+  "date": "2027-02-06T21:30Z",
+  "team": "Houston Christian Huskies",
+  "opponent": "SE Louisiana Lions",
+  "home": true,
+  "state": "pre",
+  "for": null,
+  "against": null,
+  "opp_rank": null
+ },
+ {
   "event_id": "401911896",
   "date": "2027-02-06T21:30Z",
   "team": "Mercer",
@@ -9949,6 +10224,17 @@
   "team": "Stephen F. Austin",
   "opponent": "East Texas A&M Lions",
   "home": false,
+  "state": "pre",
+  "for": null,
+  "against": null,
+  "opp_rank": null
+ },
+ {
+  "event_id": "401924988",
+  "date": "2027-02-09T01:00Z",
+  "team": "Houston Christian Huskies",
+  "opponent": "McNeese Cowboys",
+  "home": true,
   "state": "pre",
   "for": null,
   "against": null,
@@ -10538,6 +10824,17 @@
   "opp_rank": null
  },
  {
+  "event_id": "401924989",
+  "date": "2027-02-13T23:00Z",
+  "team": "Houston Christian Huskies",
+  "opponent": "LSU New Orleans Privateers",
+  "home": false,
+  "state": "pre",
+  "for": null,
+  "against": null,
+  "opp_rank": null
+ },
+ {
   "event_id": "401924903",
   "date": "2027-02-13T23:00Z",
   "team": "New Mexico",
@@ -10663,6 +10960,17 @@
   "date": "2027-02-14T03:30Z",
   "team": "Saint Mary's",
   "opponent": "Loyola Marymount Lions",
+  "home": false,
+  "state": "pre",
+  "for": null,
+  "against": null,
+  "opp_rank": null
+ },
+ {
+  "event_id": "401924990",
+  "date": "2027-02-16T00:30Z",
+  "team": "Houston Christian Huskies",
+  "opponent": "Nicholls Colonels",
   "home": false,
   "state": "pre",
   "for": null,
@@ -11275,6 +11583,17 @@
   "opp_rank": null
  },
  {
+  "event_id": "401924991",
+  "date": "2027-02-21T01:00Z",
+  "team": "Houston Christian Huskies",
+  "opponent": "Northwestern State Demons",
+  "home": true,
+  "state": "pre",
+  "for": null,
+  "against": null,
+  "opp_rank": null
+ },
+ {
   "event_id": "401902411",
   "date": "2027-02-21T01:30Z",
   "team": "Florida Gators",
@@ -11401,6 +11720,17 @@
   "team": "Stephen F. Austin",
   "opponent": "LSU New Orleans Privateers",
   "home": false,
+  "state": "pre",
+  "for": null,
+  "against": null,
+  "opp_rank": null
+ },
+ {
+  "event_id": "401921002",
+  "date": "2027-02-23T01:00Z",
+  "team": "Houston Christian Huskies",
+  "opponent": "East Texas A&M Lions",
+  "home": true,
   "state": "pre",
   "for": null,
   "against": null,
@@ -12012,6 +12342,17 @@
   "opp_rank": null
  },
  {
+  "event_id": "401924992",
+  "date": "2027-02-27T22:30Z",
+  "team": "Houston Christian Huskies",
+  "opponent": "Stephen F. Austin Lumberjacks",
+  "home": false,
+  "state": "pre",
+  "for": null,
+  "against": null,
+  "opp_rank": null
+ },
+ {
   "event_id": "401922754",
   "date": "2027-02-27T22:30Z",
   "team": "Iowa State",
@@ -12116,6 +12457,17 @@
   "team": "Quinnipiac",
   "opponent": "Merrimack Warriors",
   "home": true,
+  "state": "pre",
+  "for": null,
+  "against": null,
+  "opp_rank": null
+ },
+ {
+  "event_id": "401924993",
+  "date": "2027-03-02T00:00Z",
+  "team": "Houston Christian Huskies",
+  "opponent": "Lamar Cardinals",
+  "home": false,
   "state": "pre",
   "for": null,
   "against": null,

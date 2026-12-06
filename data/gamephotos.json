@@ -472,7 +472,14 @@
   "401919035": "2026-12-06",
   "401921067": "2026-12-06",
   "401909777": "2026-12-06",
-  "401917383": "2026-12-06"
+  "401917383": "2026-12-06",
+  "401924950": "2026-12-06",
+  "401924951": "2026-12-06",
+  "401924953": "2026-12-06",
+  "401921028": "2026-12-06",
+  "401917983": "2026-12-06",
+  "401924954": "2026-12-06",
+  "401924955": "2026-12-06"
  },
  "videos": {
   "401920692": [
@@ -797,6 +804,52 @@
     "thumb": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1204/93a5963e-8ac9-4b02-9198-2e31b0390e85/93a5963e-8ac9-4b02-9198-2e31b0390e85.jpg",
     "src": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1204/93a5963e-8ac9-4b02-9198-2e31b0390e85/93a5963e-8ac9-4b02-9198-2e31b0390e85.mp4",
     "link": "https://www.espn.com/video/clip/_/id/50682021/justas-stonkus-drains-trey-vs-uc-san-diego-tritons"
+   }
+  ],
+  "401924953": [
+   {
+    "player": "kris-keinys",
+    "headline": "Kris Keinys rocks the rim with slam",
+    "duration": 21,
+    "thumb": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1114/557bde90-f749-4f2c-945d-1b282cb08463/557bde90-f749-4f2c-945d-1b282cb08463.jpg",
+    "src": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1114/557bde90-f749-4f2c-945d-1b282cb08463/557bde90-f749-4f2c-945d-1b282cb08463.mp4",
+    "link": "https://www.espn.com/video/clip/_/id/50476430/kris-keinys-rocks-rim-slam"
+   }
+  ],
+  "401917983": [
+   {
+    "player": "kris-keinys",
+    "headline": "Kris Keinys elevates for slam dunk vs. UL Monroe Warhawks",
+    "duration": 13,
+    "thumb": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1125/18c7fd51-122d-4561-a3a8-dac17bd965f7/18c7fd51-122d-4561-a3a8-dac17bd965f7.jpg",
+    "src": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1125/18c7fd51-122d-4561-a3a8-dac17bd965f7/18c7fd51-122d-4561-a3a8-dac17bd965f7.mp4",
+    "link": "https://www.espn.com/video/clip/_/id/50588230/kris-keinys-elevates-slam-dunk-vs-ul-monroe-warhawks"
+   },
+   {
+    "player": "kris-keinys",
+    "headline": "Kris Keinys elevates for slam dunk vs. UL Monroe Warhawks",
+    "duration": 18,
+    "thumb": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1125/3bd30b53-20ae-4573-8eb2-6636ed5ee704/3bd30b53-20ae-4573-8eb2-6636ed5ee704.jpg",
+    "src": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1125/3bd30b53-20ae-4573-8eb2-6636ed5ee704/3bd30b53-20ae-4573-8eb2-6636ed5ee704.mp4",
+    "link": "https://www.espn.com/video/clip/_/id/50588528/kris-keinys-elevates-slam-dunk-vs-ul-monroe-warhawks"
+   }
+  ],
+  "401924954": [
+   {
+    "player": "kris-keinys",
+    "headline": "Kris Keinys throws down big dunk vs. Western Illinois Leathernecks",
+    "duration": 16,
+    "thumb": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1201/f156e8ca-1430-4cc8-9008-b2b099c88a7e/f156e8ca-1430-4cc8-9008-b2b099c88a7e.jpg",
+    "src": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1201/f156e8ca-1430-4cc8-9008-b2b099c88a7e/f156e8ca-1430-4cc8-9008-b2b099c88a7e.mp4",
+    "link": "https://www.espn.com/video/clip/_/id/50649116/kris-keinys-throws-big-dunk-vs-western-illinois-leathernecks"
+   },
+   {
+    "player": "kris-keinys",
+    "headline": "Kris Keinys somehow gets the and-1 to fall",
+    "duration": 19,
+    "thumb": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1201/35671eb9-1fd5-4f07-9053-b003c3685911/35671eb9-1fd5-4f07-9053-b003c3685911.jpg",
+    "src": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1201/35671eb9-1fd5-4f07-9053-b003c3685911/35671eb9-1fd5-4f07-9053-b003c3685911.mp4",
+    "link": "https://www.espn.com/video/clip/_/id/50649788/kris-keinys-somehow-gets-1-fall"
    }
   ]
  },

@@ -743,6 +743,26 @@
       "verified": false,
       "notes": "Gali būti ESPN sąraše kaip Ernestas Valauskas. Šaltinis: Dartmouth Athletics (6'4\", Šiauliai).",
       "roster_status": "active"
+    },
+    {
+      "id": "kris-keinys",
+      "name": "Kris Keinys",
+      "aliases": [
+        "Kristupas Keinys"
+      ],
+      "espn_id": "5174796",
+      "height_cm": 203,
+      "position": "F",
+      "team": "Houston Christian Huskies",
+      "conference": "Southland",
+      "class_year": "Junior",
+      "birth_year": 2004,
+      "photo": null,
+      "status": "citizenship_user_confirmed",
+      "verified": false,
+      "notes": "Gimė Klaipėdoje (ESPN). Pridėta pagal savininko prašymą.",
+      "roster_status": "active",
+      "jersey": "8"
     }
   ]
 }

@@ -1962,6 +1962,55 @@
      "opp": "App State Mountaineers"
     }
    ]
+  },
+  "kris-keinys": {
+   "gp": 8,
+   "records": {
+    "pts": {
+     "v": 12,
+     "date": "2026-11-24",
+     "eid": "401917983",
+     "opp": "UL Monroe Warhawks",
+     "home": false
+    },
+    "reb": {
+     "v": 7,
+     "date": "2026-11-03",
+     "eid": "401924950",
+     "opp": "Louisiana Christian Wildcats",
+     "home": true
+    },
+    "ast": {
+     "v": 5,
+     "date": "2026-11-03",
+     "eid": "401924950",
+     "opp": "Louisiana Christian Wildcats",
+     "home": true
+    },
+    "stl": {
+     "v": 1,
+     "date": "2026-11-13",
+     "eid": "401924953",
+     "opp": "College of Biblical Studies Ambassadors",
+     "home": true
+    },
+    "blk": {
+     "v": 1,
+     "date": "2026-11-30",
+     "eid": "401924954",
+     "opp": "Western Illinois Leathernecks",
+     "home": true
+    },
+    "tpm": {
+     "v": 2,
+     "date": "2026-11-10",
+     "eid": "401924952",
+     "opp": "South Dakota Coyotes",
+     "home": false
+    }
+   },
+   "counts": {},
+   "new": []
   }
  }
 }
