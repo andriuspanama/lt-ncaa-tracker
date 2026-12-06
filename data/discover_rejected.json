@@ -55,7 +55,7 @@
   "id": "uu7HtbDK2wY"
  },
  "Get Some MACtion": {
-  "n": 5,
+  "n": 6,
   "pvz": "MAC MBB: Western Michigan Highlights vs. Buffalo | 12.2.26",
   "id": "WOAp5G3ouxA"
  },
@@ -65,13 +65,18 @@
   "id": "ov6-gWZiH2c"
  },
  "WAGERBIRD": {
-  "n": 5,
+  "n": 8,
   "pvz": "Quinnipiac vs Iona Final Score 82-86 & CBB Recap: Over 132.5 WON (12/4/26)",
   "id": "Ue14E62aV2c"
  },
  "House of Highlights": {
-  "n": 2,
+  "n": 4,
   "pvz": "Saint Mary's vs Oklahoma State - FULL GAME HIGHLIGHTS | December 5, 2026 | BIG 1",
   "id": "b-ptnxcYBK4"
+ },
+ "NBC Sports": {
+  "n": 1,
+  "pvz": "No. 6 Arizona Wildcats vs. No. 15 St. John's Red Storm | COLLEGE BASKETBALL HIGH",
+  "id": "L3ffmw6jRjM"
  }
 }
