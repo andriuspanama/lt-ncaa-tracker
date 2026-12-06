@@ -5,7 +5,7 @@
    {
     "cat": "ppg",
     "label": "Taškai per rungtynes",
-    "value": 26.625,
+    "value": 26.333334,
     "rank": 6
    }
   ]
@@ -21,14 +21,14 @@
     30.0
    ],
    [
-    "Jake Hall",
-    28.714285
+    "Dior Johnson",
+    27.11111
    ]
   ],
   "rpg": [
    [
     "Demetrius Lilley",
-    15.0
+    15.3
    ],
    [
     "Evin Eversole",
@@ -41,16 +41,16 @@
   ],
   "apg": [
    [
-    "Donovan Dent",
-    9.333333
-   ],
-   [
     "Jeremy Fears Jr.",
-    9.25
+    9.555555
    ],
    [
     "Brock Harding",
-    8.875
+    8.777778
+   ],
+   [
+    "Donovan Dent",
+    8.7
    ]
   ],
   "spg": [
