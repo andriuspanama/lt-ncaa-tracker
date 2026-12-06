@@ -3976,7 +3976,7 @@
   "team": "Florida Gators",
   "opponent": "Vermont Catamounts",
   "home": true,
-  "state": "pre",
+  "state": "in",
   "for": null,
   "against": null,
   "opp_rank": null
@@ -3987,7 +3987,7 @@
   "team": "South Carolina",
   "opponent": "UT Martin Skyhawks",
   "home": true,
-  "state": "pre",
+  "state": "in",
   "for": null,
   "against": null,
   "opp_rank": null
@@ -3998,7 +3998,7 @@
   "team": "UT Martin",
   "opponent": "South Carolina Gamecocks",
   "home": false,
-  "state": "pre",
+  "state": "in",
   "for": null,
   "against": null,
   "opp_rank": null
