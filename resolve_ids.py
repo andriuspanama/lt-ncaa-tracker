@@ -3,6 +3,7 @@ import json
 from common import get, norm, same_person
 B = "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball"
 PATH = "data/players.json"
+import add_players; add_players.run()          # naujai pridėti žaidėjai (data/extra_players.json)
 data = json.load(open(PATH, encoding="utf-8"))
 todo = [p for p in data["players"] if not p.get("espn_id")]
 if not todo:
