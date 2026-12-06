@@ -697,7 +697,27 @@
     "link": "https://www.espn.com/video/clip/_/id/50696972/game-highlights",
     "dur": 84
    }
+  },
+  "401919035": {
+   "hl": {
+    "kind": "espn",
+    "title": "Boise State Broncos vs. Wichita State Shockers: Game Highlights",
+    "thumb": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1206/fa3b67c6-cbfd-4dbf-b5cd-c0438f4a3865/fa3b67c6-cbfd-4dbf-b5cd-c0438f4a3865.jpg",
+    "src": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1206/fa3b67c6-cbfd-4dbf-b5cd-c0438f4a3865/fa3b67c6-cbfd-4dbf-b5cd-c0438f4a3865.mp4",
+    "link": "https://www.espn.com/video/clip/_/id/50698436/game-highlights",
+    "dur": 84
+   }
+  },
+  "401917383": {
+   "hl": {
+    "kind": "espn",
+    "title": "California Baptist Lancers vs. UC Riverside Highlanders: Game Highlights",
+    "thumb": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1206/9cce5b64-091f-462e-9f91-e0bd75a29c98/9cce5b64-091f-462e-9f91-e0bd75a29c98.jpg",
+    "src": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1206/9cce5b64-091f-462e-9f91-e0bd75a29c98/9cce5b64-091f-462e-9f91-e0bd75a29c98.mp4",
+    "link": "https://www.espn.com/video/clip/_/id/50699598/game-highlights",
+    "dur": 83
+   }
   }
  },
- "updated": "2026-12-06T00:13:14+00:00"
+ "updated": "2026-12-06T07:46:09+00:00"
 }

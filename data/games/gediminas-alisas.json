@@ -174,5 +174,27 @@
   "tpa": 0,
   "ftm": 2,
   "fta": 3
+ },
+ {
+  "event_id": "401920985",
+  "date": "2026-12-05",
+  "opponent": "East Texas A&M Lions",
+  "home": true,
+  "result": "W",
+  "score": "73-66",
+  "min": 25,
+  "pts": 8,
+  "reb": 5,
+  "ast": 6,
+  "stl": 0,
+  "blk": 0,
+  "to": 1,
+  "pf": 0,
+  "fgm": 3,
+  "fga": 6,
+  "tpm": 0,
+  "tpa": 0,
+  "ftm": 2,
+  "fta": 4
  }
 ]

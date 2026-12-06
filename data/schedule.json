@@ -3778,9 +3778,9 @@
   "team": "Buffalo",
   "opponent": "Miami (OH) RedHawks",
   "home": true,
-  "state": "in",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "75",
+  "against": "72",
   "opp_rank": null
  },
  {
@@ -3811,9 +3811,9 @@
   "team": "Boise State",
   "opponent": "Wichita State Shockers",
   "home": false,
-  "state": "in",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "75",
+  "against": "93",
   "opp_rank": null
  },
  {
@@ -3822,9 +3822,9 @@
   "team": "Kansas City",
   "opponent": "Duquesne Dukes",
   "home": false,
-  "state": "in",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "76",
+  "against": "71",
   "opp_rank": null
  },
  {
@@ -3833,9 +3833,9 @@
   "team": "South Dakota",
   "opponent": "San Francisco Dons",
   "home": false,
-  "state": "in",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "58",
+  "against": "79",
   "opp_rank": null
  },
  {
@@ -3844,9 +3844,9 @@
   "team": "Iowa State",
   "opponent": "Purdue Boilermakers",
   "home": true,
-  "state": "pre",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "69",
+  "against": "43",
   "opp_rank": null
  },
  {
@@ -3855,9 +3855,9 @@
   "team": "Stephen F. Austin",
   "opponent": "East Texas A&M Lions",
   "home": true,
-  "state": "pre",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "73",
+  "against": "66",
   "opp_rank": null
  },
  {
@@ -3866,9 +3866,9 @@
   "team": "California Baptist",
   "opponent": "UC Riverside Highlanders",
   "home": false,
-  "state": "pre",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "73",
+  "against": "62",
   "opp_rank": null
  },
  {

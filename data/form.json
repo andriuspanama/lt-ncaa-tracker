@@ -2,8 +2,8 @@
  "updated": "2026-12-06",
  "min_games": 10,
  "window": 5,
- "max_gp": 12,
- "eligible": 10,
+ "max_gp": 13,
+ "eligible": 11,
  "players": {
   "motiejus-krivas": {
    "gp": 10,
@@ -97,38 +97,83 @@
     10
    ]
   },
-  "vince-buzelis": {
-   "gp": 12,
+  "dovydas-butka": {
+   "gp": 10,
    "season": {
-    "ppg": 15.2,
-    "mpg": 27.2,
-    "rpg": 6.0,
+    "ppg": 17.6,
+    "mpg": 29.8,
+    "rpg": 8.9,
     "apg": 2.1,
-    "imp": 13.2,
+    "imp": 16.7,
+    "fga": 11.7
+   },
+   "last5": {
+    "ppg": 19.6,
+    "mpg": 31.4,
+    "rpg": 9.0,
+    "apg": 2.4,
+    "imp": 18.8,
+    "fga": 13.2
+   },
+   "prev": {
+    "ppg": 15.6,
+    "mpg": 28.2,
+    "rpg": 8.8,
+    "apg": 1.8,
+    "imp": 14.6,
+    "fga": 10.2
+   },
+   "d_imp": 2.1,
+   "d_ppg": 2.0,
+   "d_mpg": 1.6,
+   "tags": [
+    "progress",
+    "best"
+   ],
+   "spark": [
+    18,
+    14,
+    16,
+    13,
+    17,
+    16,
+    22,
+    17,
+    21,
+    22
+   ]
+  },
+  "vince-buzelis": {
+   "gp": 13,
+   "season": {
+    "ppg": 14.5,
+    "mpg": 26.8,
+    "rpg": 5.7,
+    "apg": 2.0,
+    "imp": 12.3,
     "fga": 9.4
    },
    "last5": {
-    "ppg": 16.0,
-    "mpg": 27.2,
-    "rpg": 6.2,
-    "apg": 2.2,
-    "imp": 13.9,
-    "fga": 12.2
+    "ppg": 14.0,
+    "mpg": 25.0,
+    "rpg": 5.0,
+    "apg": 2.4,
+    "imp": 11.2,
+    "fga": 11.4
    },
    "prev": {
-    "ppg": 14.6,
-    "mpg": 27.3,
-    "rpg": 5.9,
-    "apg": 2.0,
-    "imp": 12.7,
-    "fga": 7.4
+    "ppg": 14.9,
+    "mpg": 27.9,
+    "rpg": 6.1,
+    "apg": 1.8,
+    "imp": 13.0,
+    "fga": 8.1
    },
-   "d_imp": 0.7,
-   "d_ppg": 0.8,
-   "d_mpg": -0.1,
+   "d_imp": -1.1,
+   "d_ppg": -0.5,
+   "d_mpg": -1.8,
    "tags": [],
    "spark": [
-    26,
     11,
     5,
     17,
@@ -137,7 +182,8 @@
     14,
     14,
     18,
-    17
+    17,
+    7
    ]
   },
   "nedas-raupelis": {
@@ -227,37 +273,38 @@
    ]
   },
   "kajus-kublickas": {
-   "gp": 11,
+   "gp": 12,
    "season": {
-    "ppg": 10.3,
+    "ppg": 10.0,
     "mpg": 22.6,
-    "rpg": 2.4,
-    "apg": 2.4,
-    "imp": 7.2,
-    "fga": 5.4
+    "rpg": 2.2,
+    "apg": 2.3,
+    "imp": 7.0,
+    "fga": 5.2
    },
    "last5": {
-    "ppg": 7.4,
-    "mpg": 20.4,
-    "rpg": 1.8,
-    "apg": 1.6,
-    "imp": 3.5,
-    "fga": 4.8
+    "ppg": 5.8,
+    "mpg": 17.6,
+    "rpg": 1.6,
+    "apg": 1.4,
+    "imp": 2.8,
+    "fga": 4.0
    },
    "prev": {
-    "ppg": 12.7,
-    "mpg": 24.5,
-    "rpg": 2.8,
+    "ppg": 13.0,
+    "mpg": 26.1,
+    "rpg": 2.7,
     "apg": 3.0,
-    "imp": 10.3,
-    "fga": 5.8
+    "imp": 9.9,
+    "fga": 6.1
    },
-   "d_imp": -3.7,
-   "d_ppg": -2.9,
-   "d_mpg": -2.2,
-   "tags": [],
+   "d_imp": -4.1,
+   "d_ppg": -4.2,
+   "d_mpg": -5.0,
+   "tags": [
+    "role_down"
+   ],
    "spark": [
-    15,
     6,
     16,
     12,
@@ -266,7 +313,8 @@
     10,
     6,
     2,
-    4
+    4,
+    7
    ]
   },
   "petras-padegimas": {
@@ -444,6 +492,7 @@
  },
  "hot": [
   "paulius-narvilas",
+  "dovydas-butka",
   "motiejus-krivas"
  ],
  "cold": [
@@ -453,12 +502,16 @@
  "tags": {
   "progress": [
    "paulius-narvilas",
+   "dovydas-butka",
    "motiejus-krivas"
   ],
   "best": [
-   "paulius-narvilas"
+   "paulius-narvilas",
+   "dovydas-butka"
   ],
-  "role_down": [],
+  "role_down": [
+   "kajus-kublickas"
+  ],
   "minutes_up": [
    "paulius-narvilas"
   ]

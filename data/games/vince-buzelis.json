@@ -262,5 +262,27 @@
   "tpa": 1,
   "ftm": 4,
   "fta": 6
+ },
+ {
+  "event_id": "401921067",
+  "date": "2026-12-05",
+  "opponent": "San Francisco Dons",
+  "home": false,
+  "result": "L",
+  "score": "58-79",
+  "min": 21,
+  "pts": 7,
+  "reb": 2,
+  "ast": 1,
+  "stl": 0,
+  "blk": 0,
+  "to": 1,
+  "pf": 4,
+  "fgm": 3,
+  "fga": 9,
+  "tpm": 1,
+  "tpa": 3,
+  "ftm": 0,
+  "fta": 0
  }
 ]

@@ -322,7 +322,7 @@
    "new": []
   },
   "gediminas-alisas": {
-   "gp": 8,
+   "gp": 9,
    "records": {
     "pts": {
      "v": 18,
@@ -340,9 +340,9 @@
     },
     "ast": {
      "v": 6,
-     "date": "2026-11-14",
-     "eid": "401921096",
-     "opp": "Rice Owls",
+     "date": "2026-12-05",
+     "eid": "401920985",
+     "opp": "East Texas A&M Lions",
      "home": true
     },
     "stl": {
@@ -518,7 +518,7 @@
    "new": []
   },
   "matas-buteliauskas": {
-   "gp": 8,
+   "gp": 9,
    "records": {
     "pts": {
      "v": 14,
@@ -536,10 +536,10 @@
     },
     "ast": {
      "v": 1,
-     "date": "2026-12-02",
-     "eid": "401911036",
-     "opp": "Western Michigan Broncos",
-     "home": false
+     "date": "2026-12-05",
+     "eid": "401911042",
+     "opp": "Miami (OH) RedHawks",
+     "home": true
     },
     "stl": {
      "v": 2,
@@ -567,14 +567,14 @@
    "new": []
   },
   "dovydas-butka": {
-   "gp": 9,
+   "gp": 10,
    "records": {
     "pts": {
      "v": 22,
-     "date": "2026-11-27",
-     "eid": "401927366",
-     "opp": "Drake Bulldogs",
-     "home": true
+     "date": "2026-12-05",
+     "eid": "401919035",
+     "opp": "Wichita State Shockers",
+     "home": false
     },
     "reb": {
      "v": 14,
@@ -606,15 +606,15 @@
     },
     "tpm": {
      "v": 1,
-     "date": "2026-11-24",
-     "eid": "401922023",
-     "opp": "Idaho State Bengals",
-     "home": true
+     "date": "2026-12-05",
+     "eid": "401919035",
+     "opp": "Wichita State Shockers",
+     "home": false
     }
    },
    "counts": {
     "dd": 3,
-    "p20": 2,
+    "p20": 3,
     "s3": 1
    },
    "new": []
@@ -641,7 +641,7 @@
    "new": []
   },
   "vince-buzelis": {
-   "gp": 12,
+   "gp": 13,
    "records": {
     "pts": {
      "v": 26,
@@ -680,9 +680,9 @@
     },
     "tpm": {
      "v": 1,
-     "date": "2026-12-03",
-     "eid": "401922225",
-     "opp": "North Florida Ospreys",
+     "date": "2026-12-05",
+     "eid": "401921067",
+     "opp": "San Francisco Dons",
      "home": false
     }
    },
@@ -1301,7 +1301,7 @@
    "new": []
   },
   "kajus-kublickas": {
-   "gp": 11,
+   "gp": 12,
    "records": {
     "pts": {
      "v": 16,
@@ -1472,7 +1472,7 @@
    "new": []
   },
   "dominykas-pleta": {
-   "gp": 8,
+   "gp": 9,
    "records": {
     "pts": {
      "v": 15,
@@ -1610,14 +1610,14 @@
    "new": []
   },
   "justas-stonkus": {
-   "gp": 8,
+   "gp": 9,
    "records": {
     "pts": {
-     "v": 18,
-     "date": "2026-11-13",
-     "eid": "401920345",
-     "opp": "Arkansas-Pine Bluff Golden Lions",
-     "home": true
+     "v": 22,
+     "date": "2026-12-05",
+     "eid": "401917383",
+     "opp": "UC Riverside Highlanders",
+     "home": false
     },
     "reb": {
      "v": 9,
@@ -1649,16 +1649,17 @@
     }
    },
    "counts": {
-    "t3": 2,
+    "p20": 1,
+    "t3": 3,
     "s3": 1
    },
    "new": [
     {
-     "stat": "tpm",
-     "v": 4,
-     "prev": 3,
-     "date": "2026-12-03",
-     "opp": "UC San Diego Tritons"
+     "stat": "pts",
+     "v": 22,
+     "prev": 18,
+     "date": "2026-12-05",
+     "opp": "UC Riverside Highlanders"
     }
    ]
   },

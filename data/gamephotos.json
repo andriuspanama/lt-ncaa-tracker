@@ -466,7 +466,13 @@
   "401919208": "2026-12-06",
   "401917382": "2026-12-06",
   "401911823": "2026-12-06",
-  "401920711": "2026-12-06"
+  "401920711": "2026-12-06",
+  "401920985": "2026-12-06",
+  "401911042": "2026-12-06",
+  "401919035": "2026-12-06",
+  "401921067": "2026-12-06",
+  "401909777": "2026-12-06",
+  "401917383": "2026-12-06"
  },
  "videos": {
   "401920692": [
@@ -975,6 +981,13 @@
     "player": "paulius-murauskas",
     "headline": "Paulius Murauskas has 24 points, 14 rebounds in Arizona State's 59-54 victory over Oklahoma",
     "link": "http://www.espn.com/ncb/recap?gameId=401906809"
+   }
+  ],
+  "401917383": [
+   {
+    "player": "justas-stonkus",
+    "headline": "Cal Baptist earns 73-62 win over UC Riverside",
+    "link": "http://www.espn.com/ncb/recap?gameId=401917383"
    }
   ]
  }

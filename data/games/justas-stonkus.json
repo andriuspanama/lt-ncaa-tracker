@@ -174,5 +174,27 @@
   "tpa": 7,
   "ftm": 0,
   "fta": 0
+ },
+ {
+  "event_id": "401917383",
+  "date": "2026-12-05",
+  "opponent": "UC Riverside Highlanders",
+  "home": false,
+  "result": "W",
+  "score": "73-62",
+  "min": 33,
+  "pts": 22,
+  "reb": 6,
+  "ast": 0,
+  "stl": 1,
+  "blk": 0,
+  "to": 2,
+  "pf": 3,
+  "fgm": 7,
+  "fga": 14,
+  "tpm": 3,
+  "tpa": 7,
+  "ftm": 5,
+  "fta": 6
  }
 ]

@@ -18,6 +18,22 @@
    "gs": 21.5
   },
   {
+   "id": "dovydas-butka",
+   "name": "Dovydas Butka",
+   "team": "Boise State",
+   "date": "2026-12-05",
+   "opp": "Wichita State Shockers",
+   "home": false,
+   "res": "L",
+   "score": "75-93",
+   "pts": 22,
+   "reb": 8,
+   "ast": 1,
+   "stl": 0,
+   "blk": 1,
+   "gs": 15.6
+  },
+  {
    "id": "matas-deniusas",
    "name": "Matas Deniušas",
    "team": "Rhode Island",
@@ -32,6 +48,22 @@
    "stl": 1,
    "blk": 1,
    "gs": 15.5
+  },
+  {
+   "id": "justas-stonkus",
+   "name": "Justas Stonkus",
+   "team": "California Baptist",
+   "date": "2026-12-05",
+   "opp": "UC Riverside Highlanders",
+   "home": false,
+   "res": "W",
+   "score": "73-62",
+   "pts": 22,
+   "reb": 6,
+   "ast": 0,
+   "stl": 1,
+   "blk": 0,
+   "gs": 15.4
   },
   {
    "id": "justas-stonkus",
@@ -128,38 +160,6 @@
    "stl": 1,
    "blk": 2,
    "gs": 10.7
-  },
-  {
-   "id": "mykolas-ivanauskas",
-   "name": "Mykolas Ivanauskas",
-   "team": "Northern Illinois Huskies",
-   "date": "2026-12-03",
-   "opp": "Green Bay Phoenix",
-   "home": false,
-   "res": "W",
-   "score": "74-71",
-   "pts": 10,
-   "reb": 7,
-   "ast": 0,
-   "stl": 1,
-   "blk": 0,
-   "gs": 9.9
-  },
-  {
-   "id": "paulius-narvilas",
-   "name": "Paulius Narvilas",
-   "team": "VMI Keydets",
-   "date": "2026-12-05",
-   "opp": "East Tennessee State Buccaneers",
-   "home": true,
-   "res": "L",
-   "score": "68-70",
-   "pts": 10,
-   "reb": 7,
-   "ast": 2,
-   "stl": 0,
-   "blk": 0,
-   "gs": 9.1
   }
  ]
 }
