@@ -268,7 +268,7 @@
    "new": []
   },
   "liutauras-lelevicius": {
-   "gp": 8,
+   "gp": 9,
    "records": {
     "pts": {
      "v": 21,
@@ -293,16 +293,16 @@
     },
     "stl": {
      "v": 1,
-     "date": "2026-12-01",
-     "eid": "401918077",
-     "opp": "Auburn Tigers",
+     "date": "2026-12-06",
+     "eid": "401918078",
+     "opp": "Le Moyne Dolphins",
      "home": true
     },
     "blk": {
      "v": 1,
-     "date": "2026-11-06",
-     "eid": "401912208",
-     "opp": "American University Eagles",
+     "date": "2026-12-06",
+     "eid": "401918078",
+     "opp": "Le Moyne Dolphins",
      "home": true
     },
     "tpm": {

@@ -4009,9 +4009,9 @@
   "team": "Clemson Tigers",
   "opponent": "Le Moyne Dolphins",
   "home": true,
-  "state": "in",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "64",
+  "against": "40",
   "opp_rank": null
  },
  {

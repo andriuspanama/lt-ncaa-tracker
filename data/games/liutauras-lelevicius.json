@@ -174,5 +174,27 @@
   "tpa": 3,
   "ftm": 0,
   "fta": 1
+ },
+ {
+  "event_id": "401918078",
+  "date": "2026-12-06",
+  "opponent": "Le Moyne Dolphins",
+  "home": true,
+  "result": "W",
+  "score": "64-40",
+  "min": 32,
+  "pts": 5,
+  "reb": 7,
+  "ast": 1,
+  "stl": 1,
+  "blk": 1,
+  "to": 1,
+  "pf": 2,
+  "fgm": 2,
+  "fga": 7,
+  "tpm": 1,
+  "tpa": 6,
+  "ftm": 0,
+  "fta": 0
  }
 ]
