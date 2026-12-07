@@ -4053,9 +4053,9 @@
   "team": "California",
   "opponent": "Vanderbilt Commodores",
   "home": true,
-  "state": "pre",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "70",
+  "against": "87",
   "opp_rank": 12
  },
  {

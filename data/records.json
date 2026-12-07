@@ -837,7 +837,7 @@
    "new": []
   },
   "dominykas-daubaris": {
-   "gp": 7,
+   "gp": 8,
    "records": {
     "pts": {
      "v": 9,
@@ -876,10 +876,10 @@
     },
     "tpm": {
      "v": 1,
-     "date": "2026-12-02",
-     "eid": "401918058",
-     "opp": "Utah Utes",
-     "home": false
+     "date": "2026-12-06",
+     "eid": "401918059",
+     "opp": "Vanderbilt Commodores",
+     "home": true
     }
    },
    "counts": {
@@ -942,7 +942,7 @@
    "new": []
   },
   "nojus-indrusaitis": {
-   "gp": 8,
+   "gp": 9,
    "records": {
     "pts": {
      "v": 30,
@@ -960,9 +960,9 @@
     },
     "ast": {
      "v": 5,
-     "date": "2026-11-23",
-     "eid": "401918057",
-     "opp": "Alabama State Hornets",
+     "date": "2026-12-06",
+     "eid": "401918059",
+     "opp": "Vanderbilt Commodores",
      "home": true
     },
     "stl": {

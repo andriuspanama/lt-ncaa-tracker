@@ -152,5 +152,27 @@
   "tpa": 2,
   "ftm": 0,
   "fta": 0
+ },
+ {
+  "event_id": "401918059",
+  "date": "2026-12-06",
+  "opponent": "Vanderbilt Commodores",
+  "home": true,
+  "result": "L",
+  "score": "70-87",
+  "min": 16,
+  "pts": 5,
+  "reb": 2,
+  "ast": 1,
+  "stl": 0,
+  "blk": 0,
+  "to": 1,
+  "pf": 1,
+  "fgm": 2,
+  "fga": 3,
+  "tpm": 1,
+  "tpa": 1,
+  "ftm": 0,
+  "fta": 0
  }
 ]
