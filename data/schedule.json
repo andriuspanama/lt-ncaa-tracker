@@ -4020,9 +4020,9 @@
   "team": "Dartmouth Big Green",
   "opponent": "Maine Maritime Mariners",
   "home": true,
-  "state": "in",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "98",
+  "against": "61",
   "opp_rank": null
  },
  {
@@ -4031,9 +4031,9 @@
   "team": "Quinnipiac",
   "opponent": "Siena Saints",
   "home": true,
-  "state": "in",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "78",
+  "against": "99",
   "opp_rank": null
  },
  {
@@ -4042,9 +4042,9 @@
   "team": "Longwood",
   "opponent": "James Madison Dukes",
   "home": false,
-  "state": "pre",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "81",
+  "against": "79",
   "opp_rank": null
  },
  {

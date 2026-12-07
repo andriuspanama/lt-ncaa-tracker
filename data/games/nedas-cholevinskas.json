@@ -196,5 +196,27 @@
   "tpa": 1,
   "ftm": 0,
   "fta": 0
+ },
+ {
+  "event_id": "401924860",
+  "date": "2026-12-06",
+  "opponent": "Siena Saints",
+  "home": true,
+  "result": "L",
+  "score": "78-99",
+  "min": 10,
+  "pts": 3,
+  "reb": 0,
+  "ast": 0,
+  "stl": 0,
+  "blk": 0,
+  "to": 0,
+  "pf": 2,
+  "fgm": 1,
+  "fga": 3,
+  "tpm": 1,
+  "tpa": 3,
+  "ftm": 0,
+  "fta": 0
  }
 ]

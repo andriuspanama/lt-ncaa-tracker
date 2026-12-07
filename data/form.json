@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "min_games": 10,
  "window": 5,
  "max_gp": 13,
- "eligible": 11,
+ "eligible": 12,
  "players": {
   "motiejus-krivas": {
    "gp": 10,
@@ -184,6 +184,49 @@
     18,
     17,
     7
+   ]
+  },
+  "nedas-cholevinskas": {
+   "gp": 10,
+   "season": {
+    "ppg": 4.0,
+    "mpg": 10.5,
+    "rpg": 1.4,
+    "apg": 0.2,
+    "imp": 1.8,
+    "fga": 3.7
+   },
+   "last5": {
+    "ppg": 5.0,
+    "mpg": 11.6,
+    "rpg": 1.4,
+    "apg": 0.2,
+    "imp": 2.7,
+    "fga": 3.8
+   },
+   "prev": {
+    "ppg": 3.0,
+    "mpg": 9.4,
+    "rpg": 1.4,
+    "apg": 0.2,
+    "imp": 1.0,
+    "fga": 3.6
+   },
+   "d_imp": 0.9,
+   "d_ppg": 1.0,
+   "d_mpg": 1.1,
+   "tags": [],
+   "spark": [
+    6,
+    0,
+    6,
+    0,
+    3,
+    8,
+    8,
+    3,
+    3,
+    3
    ]
   },
   "nedas-raupelis": {
