@@ -4064,9 +4064,9 @@
   "team": "VMI Keydets",
   "opponent": "Christendom Crusaders",
   "home": true,
-  "state": "pre",
-  "for": null,
-  "against": null,
+  "state": "in",
+  "for": "48",
+  "against": "33",
   "opp_rank": null
  },
  {
