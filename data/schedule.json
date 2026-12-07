@@ -4276,7 +4276,7 @@
   "state": "pre",
   "for": null,
   "against": null,
-  "opp_rank": null
+  "opp_rank": 25
  },
  {
   "event_id": "401917564",
@@ -4584,7 +4584,7 @@
   "state": "pre",
   "for": null,
   "against": null,
-  "opp_rank": 20
+  "opp_rank": 16
  },
  {
   "event_id": "401909549",
@@ -4620,17 +4620,6 @@
   "opp_rank": null
  },
  {
-  "event_id": "401909779",
-  "date": "2026-12-13T18:00Z",
-  "team": "Iowa State",
-  "opponent": "North Carolina Central Eagles",
-  "home": true,
-  "state": "pre",
-  "for": null,
-  "against": null,
-  "opp_rank": null
- },
- {
   "event_id": "401920712",
   "date": "2026-12-13T21:00Z",
   "team": "Lipscomb",
@@ -4647,6 +4636,17 @@
   "team": "UT Arlington",
   "opponent": "Arkansas Razorbacks",
   "home": false,
+  "state": "pre",
+  "for": null,
+  "against": null,
+  "opp_rank": null
+ },
+ {
+  "event_id": "401909779",
+  "date": "2026-12-13T23:00Z",
+  "team": "Iowa State",
+  "opponent": "North Carolina Central Eagles",
+  "home": true,
   "state": "pre",
   "for": null,
   "against": null,
@@ -4705,7 +4705,7 @@
   "state": "pre",
   "for": null,
   "against": null,
-  "opp_rank": 13
+  "opp_rank": 6
  },
  {
   "event_id": "401926110",
@@ -4936,7 +4936,7 @@
   "state": "pre",
   "for": null,
   "against": null,
-  "opp_rank": 25
+  "opp_rank": 23
  },
  {
   "event_id": "401928851",
@@ -5112,7 +5112,7 @@
   "state": "pre",
   "for": null,
   "against": null,
-  "opp_rank": 14
+  "opp_rank": 12
  },
  {
   "event_id": "401920714",
@@ -5420,7 +5420,7 @@
   "state": "pre",
   "for": null,
   "against": null,
-  "opp_rank": 6
+  "opp_rank": 13
  },
  {
   "event_id": "401929451",
@@ -5684,7 +5684,7 @@
   "state": "pre",
   "for": null,
   "against": null,
-  "opp_rank": 2
+  "opp_rank": 11
  },
  {
   "event_id": "401906778",
@@ -6113,7 +6113,7 @@
   "state": "pre",
   "for": null,
   "against": null,
-  "opp_rank": 13
+  "opp_rank": 6
  },
  {
   "event_id": "401921018",
@@ -6146,7 +6146,7 @@
   "state": "pre",
   "for": null,
   "against": null,
-  "opp_rank": 17
+  "opp_rank": 14
  },
  {
   "event_id": "401913434",
@@ -6245,7 +6245,7 @@
   "state": "pre",
   "for": null,
   "against": null,
-  "opp_rank": 5
+  "opp_rank": 3
  },
  {
   "event_id": "401902310",
@@ -6256,7 +6256,7 @@
   "state": "pre",
   "for": null,
   "against": null,
-  "opp_rank": 3
+  "opp_rank": 9
  },
  {
   "event_id": "401922769",
@@ -6289,7 +6289,7 @@
   "state": "pre",
   "for": null,
   "against": null,
-  "opp_rank": 6
+  "opp_rank": 13
  },
  {
   "event_id": "401911537",
@@ -6311,7 +6311,7 @@
   "state": "pre",
   "for": null,
   "against": null,
-  "opp_rank": 21
+  "opp_rank": 19
  },
  {
   "event_id": "401922770",
@@ -6630,7 +6630,7 @@
   "state": "pre",
   "for": null,
   "against": null,
-  "opp_rank": null
+  "opp_rank": 25
  },
  {
   "event_id": "401922783",
@@ -6817,7 +6817,7 @@
   "state": "pre",
   "for": null,
   "against": null,
-  "opp_rank": 12
+  "opp_rank": 10
  },
  {
   "event_id": "401922785",
@@ -6850,7 +6850,7 @@
   "state": "pre",
   "for": null,
   "against": null,
-  "opp_rank": 23
+  "opp_rank": 21
  },
  {
   "event_id": "401913279",
@@ -6872,7 +6872,7 @@
   "state": "pre",
   "for": null,
   "against": null,
-  "opp_rank": 10
+  "opp_rank": 5
  },
  {
   "event_id": "401927233",
@@ -7070,7 +7070,7 @@
   "state": "pre",
   "for": null,
   "against": null,
-  "opp_rank": 2
+  "opp_rank": 11
  },
  {
   "event_id": "401924961",
@@ -7246,7 +7246,7 @@
   "state": "pre",
   "for": null,
   "against": null,
-  "opp_rank": 12
+  "opp_rank": 10
  },
  {
   "event_id": "401902334",
@@ -7268,7 +7268,7 @@
   "state": "pre",
   "for": null,
   "against": null,
-  "opp_rank": 9
+  "opp_rank": 8
  },
  {
   "event_id": "401922794",
@@ -7279,7 +7279,7 @@
   "state": "pre",
   "for": null,
   "against": null,
-  "opp_rank": 21
+  "opp_rank": 19
  },
  {
   "event_id": "401922794",
@@ -7290,7 +7290,7 @@
   "state": "pre",
   "for": null,
   "against": null,
-  "opp_rank": 6
+  "opp_rank": 13
  },
  {
   "event_id": "401924902",
@@ -7334,7 +7334,7 @@
   "state": "pre",
   "for": null,
   "against": null,
-  "opp_rank": 7
+  "opp_rank": 18
  },
  {
   "event_id": "401911856",
@@ -7653,7 +7653,7 @@
   "state": "pre",
   "for": null,
   "against": null,
-  "opp_rank": 24
+  "opp_rank": null
  },
  {
   "event_id": "401905707",
@@ -7719,7 +7719,7 @@
   "state": "pre",
   "for": null,
   "against": null,
-  "opp_rank": 25
+  "opp_rank": 23
  },
  {
   "event_id": "401911861",
@@ -7818,7 +7818,7 @@
   "state": "pre",
   "for": null,
   "against": null,
-  "opp_rank": 6
+  "opp_rank": 13
  },
  {
   "event_id": "401922801",
@@ -7873,7 +7873,7 @@
   "state": "pre",
   "for": null,
   "against": null,
-  "opp_rank": 9
+  "opp_rank": 8
  },
  {
   "event_id": "401922808",
@@ -8071,7 +8071,7 @@
   "state": "pre",
   "for": null,
   "against": null,
-  "opp_rank": 17
+  "opp_rank": 14
  },
  {
   "event_id": "401911869",
@@ -8093,7 +8093,7 @@
   "state": "pre",
   "for": null,
   "against": null,
-  "opp_rank": 24
+  "opp_rank": null
  },
  {
   "event_id": "401911869",
@@ -8181,7 +8181,7 @@
   "state": "pre",
   "for": null,
   "against": null,
-  "opp_rank": 21
+  "opp_rank": 19
  },
  {
   "event_id": "401911483",
@@ -8335,7 +8335,7 @@
   "state": "pre",
   "for": null,
   "against": null,
-  "opp_rank": 9
+  "opp_rank": 8
  },
  {
   "event_id": "401911107",
@@ -8819,7 +8819,7 @@
   "state": "pre",
   "for": null,
   "against": null,
-  "opp_rank": 20
+  "opp_rank": 16
  },
  {
   "event_id": "401911880",
@@ -8852,7 +8852,7 @@
   "state": "pre",
   "for": null,
   "against": null,
-  "opp_rank": 5
+  "opp_rank": 3
  },
  {
   "event_id": "401902363",
@@ -8907,7 +8907,7 @@
   "state": "pre",
   "for": null,
   "against": null,
-  "opp_rank": null
+  "opp_rank": 25
  },
  {
   "event_id": "401917630",
@@ -9105,7 +9105,7 @@
   "state": "pre",
   "for": null,
   "against": null,
-  "opp_rank": 13
+  "opp_rank": 6
  },
  {
   "event_id": "401902369",
@@ -9116,7 +9116,7 @@
   "state": "pre",
   "for": null,
   "against": null,
-  "opp_rank": 11
+  "opp_rank": 17
  },
  {
   "event_id": "401902370",
@@ -9534,7 +9534,7 @@
   "state": "pre",
   "for": null,
   "against": null,
-  "opp_rank": 3
+  "opp_rank": 9
  },
  {
   "event_id": "401911127",
@@ -9908,7 +9908,7 @@
   "state": "pre",
   "for": null,
   "against": null,
-  "opp_rank": 5
+  "opp_rank": 3
  },
  {
   "event_id": "401902382",
@@ -9919,7 +9919,7 @@
   "state": "pre",
   "for": null,
   "against": null,
-  "opp_rank": 3
+  "opp_rank": 9
  },
  {
   "event_id": "401922711",
@@ -10282,7 +10282,7 @@
   "state": "pre",
   "for": null,
   "against": null,
-  "opp_rank": 24
+  "opp_rank": null
  },
  {
   "event_id": "401911132",
@@ -10304,7 +10304,7 @@
   "state": "pre",
   "for": null,
   "against": null,
-  "opp_rank": 10
+  "opp_rank": 5
  },
  {
   "event_id": "401917645",
@@ -10645,7 +10645,7 @@
   "state": "pre",
   "for": null,
   "against": null,
-  "opp_rank": 10
+  "opp_rank": 5
  },
  {
   "event_id": "401905440",
@@ -10689,7 +10689,7 @@
   "state": "pre",
   "for": null,
   "against": null,
-  "opp_rank": 12
+  "opp_rank": 10
  },
  {
   "event_id": "401911137",
@@ -10920,7 +10920,7 @@
   "state": "pre",
   "for": null,
   "against": null,
-  "opp_rank": 6
+  "opp_rank": 13
  },
  {
   "event_id": "401922719",
@@ -10953,7 +10953,7 @@
   "state": "pre",
   "for": null,
   "against": null,
-  "opp_rank": 20
+  "opp_rank": 16
  },
  {
   "event_id": "401917648",
@@ -11085,7 +11085,7 @@
   "state": "pre",
   "for": null,
   "against": null,
-  "opp_rank": 25
+  "opp_rank": 23
  },
  {
   "event_id": "401912043",
@@ -11129,7 +11129,7 @@
   "state": "pre",
   "for": null,
   "against": null,
-  "opp_rank": 17
+  "opp_rank": 14
  },
  {
   "event_id": "401922733",
@@ -11349,7 +11349,7 @@
   "state": "pre",
   "for": null,
   "against": null,
-  "opp_rank": 10
+  "opp_rank": 5
  },
  {
   "event_id": "401918213",
@@ -11503,7 +11503,7 @@
   "state": "pre",
   "for": null,
   "against": null,
-  "opp_rank": 23
+  "opp_rank": 21
  },
  {
   "event_id": "401925076",
@@ -11756,7 +11756,7 @@
   "state": "pre",
   "for": null,
   "against": null,
-  "opp_rank": 21
+  "opp_rank": 19
  },
  {
   "event_id": "401920526",
@@ -11767,7 +11767,7 @@
   "state": "pre",
   "for": null,
   "against": null,
-  "opp_rank": 6
+  "opp_rank": 13
  },
  {
   "event_id": "401912058",
@@ -11800,7 +11800,7 @@
   "state": "pre",
   "for": null,
   "against": null,
-  "opp_rank": 11
+  "opp_rank": 17
  },
  {
   "event_id": "401911157",
@@ -11954,7 +11954,7 @@
   "state": "pre",
   "for": null,
   "against": null,
-  "opp_rank": 23
+  "opp_rank": 21
  },
  {
   "event_id": "401917664",
@@ -12119,7 +12119,7 @@
   "state": "pre",
   "for": null,
   "against": null,
-  "opp_rank": 11
+  "opp_rank": 17
  },
  {
   "event_id": "401922751",
@@ -12493,7 +12493,7 @@
   "state": "pre",
   "for": null,
   "against": null,
-  "opp_rank": 10
+  "opp_rank": 5
  },
  {
   "event_id": "401913341",
@@ -12581,7 +12581,7 @@
   "state": "pre",
   "for": null,
   "against": null,
-  "opp_rank": 3
+  "opp_rank": 9
  },
  {
   "event_id": "401922757",
@@ -12724,7 +12724,7 @@
   "state": "pre",
   "for": null,
   "against": null,
-  "opp_rank": 9
+  "opp_rank": 8
  },
  {
   "event_id": "401902444",
@@ -12746,7 +12746,7 @@
   "state": "pre",
   "for": null,
   "against": null,
-  "opp_rank": 7
+  "opp_rank": 18
  },
  {
   "event_id": "401902445",

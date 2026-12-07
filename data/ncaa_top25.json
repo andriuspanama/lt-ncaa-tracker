@@ -6,7 +6,7 @@
     "cat": "ppg",
     "label": "Taškai per rungtynes",
     "value": 26.333334,
-    "rank": 6
+    "rank": 5
    }
   ]
  },
@@ -21,8 +21,8 @@
     30.0
    ],
    [
-    "Dior Johnson",
-    27.11111
+    "Jake Hall",
+    27.0
    ]
   ],
   "rpg": [
@@ -31,12 +31,12 @@
     15.3
    ],
    [
-    "Evin Eversole",
-    14.0
-   ],
-   [
     "Ivan Juric",
     13.333333
+   ],
+   [
+    "William Berg",
+    12.888889
    ]
   ],
   "apg": [
@@ -63,7 +63,7 @@
     5.0
    ],
    [
-    "Dontrell Johnson",
+    "Kennyh Hardeman",
     5.0
    ]
   ],
@@ -111,15 +111,15 @@
   ],
   "ftp": [
    [
+    "Trayvon Barbary",
+    100.0
+   ],
+   [
     "Rob Dix",
     100.0
    ],
    [
     "Lorenzo Sparks",
-    100.0
-   ],
-   [
-    "Donovan Cooks",
     100.0
    ]
   ]
