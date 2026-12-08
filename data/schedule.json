@@ -4064,9 +4064,9 @@
   "team": "VMI Keydets",
   "opponent": "Christendom Crusaders",
   "home": true,
-  "state": "in",
-  "for": "48",
-  "against": "33",
+  "state": "post",
+  "for": "90",
+  "against": "41",
   "opp_rank": null
  },
  {
@@ -4075,9 +4075,9 @@
   "team": "Houston Christian Huskies",
   "opponent": "SE Louisiana Lions",
   "home": false,
-  "state": "pre",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "77",
+  "against": "84",
   "opp_rank": null
  },
  {

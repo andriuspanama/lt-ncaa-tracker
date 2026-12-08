@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "min_games": 10,
  "window": 5,
  "max_gp": 13,
@@ -51,41 +51,38 @@
    ]
   },
   "paulius-narvilas": {
-   "gp": 11,
+   "gp": 12,
    "season": {
-    "ppg": 7.3,
-    "mpg": 25.3,
-    "rpg": 4.5,
-    "apg": 0.7,
-    "imp": 5.6,
+    "ppg": 7.2,
+    "mpg": 24.5,
+    "rpg": 4.9,
+    "apg": 0.8,
+    "imp": 5.9,
     "fga": 5.8
    },
    "last5": {
-    "ppg": 10.4,
-    "mpg": 30.0,
-    "rpg": 4.6,
-    "apg": 1.4,
+    "ppg": 9.8,
+    "mpg": 27.4,
+    "rpg": 6.2,
+    "apg": 1.2,
     "imp": 8.2,
-    "fga": 7.6
+    "fga": 7.8
    },
    "prev": {
-    "ppg": 4.7,
-    "mpg": 21.3,
-    "rpg": 4.3,
-    "apg": 0.2,
-    "imp": 3.4,
+    "ppg": 5.4,
+    "mpg": 22.4,
+    "rpg": 4.0,
+    "apg": 0.4,
+    "imp": 4.2,
     "fga": 4.3
    },
-   "d_imp": 2.7,
-   "d_ppg": 3.1,
-   "d_mpg": 4.7,
+   "d_imp": 2.3,
+   "d_ppg": 2.6,
+   "d_mpg": 2.9,
    "tags": [
-    "progress",
-    "best",
-    "minutes_up"
+    "progress"
    ],
    "spark": [
-    2,
     4,
     10,
     2,
@@ -94,7 +91,8 @@
     10,
     17,
     5,
-    10
+    10,
+    7
    ]
   },
   "dovydas-butka": {
@@ -555,14 +553,11 @@
   ],
   "best": [
    "arminas-vilkas",
-   "paulius-narvilas",
    "dovydas-butka"
   ],
   "role_down": [
    "kajus-kublickas"
   ],
-  "minutes_up": [
-   "paulius-narvilas"
-  ]
+  "minutes_up": []
  }
 }

@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-07",
- "newest": "2026-12-06",
+ "updated": "2026-12-08",
+ "newest": "2026-12-07",
  "players": {
   "motiejus-krivas": {
    "gp": 10,
@@ -219,7 +219,7 @@
    "new": []
   },
   "paulius-narvilas": {
-   "gp": 11,
+   "gp": 12,
    "records": {
     "pts": {
      "v": 17,
@@ -230,9 +230,9 @@
     },
     "reb": {
      "v": 10,
-     "date": "2026-11-02",
-     "eid": "401926200",
-     "opp": "Virginia Lynchburg Dragons",
+     "date": "2026-12-07",
+     "eid": "401926204",
+     "opp": "Christendom Crusaders",
      "home": true
     },
     "ast": {
@@ -258,9 +258,9 @@
     },
     "tpm": {
      "v": 1,
-     "date": "2026-12-01",
-     "eid": "401911819",
-     "opp": "UNC Greensboro Spartans",
+     "date": "2026-12-07",
+     "eid": "401926204",
+     "opp": "Christendom Crusaders",
      "home": true
     }
    },
@@ -1945,18 +1945,10 @@
     "t3": 3,
     "ft": 1
    },
-   "new": [
-    {
-     "stat": "tpm",
-     "v": 5,
-     "prev": 4,
-     "date": "2026-11-29",
-     "opp": "App State Mountaineers"
-    }
-   ]
+   "new": []
   },
   "kris-keinys": {
-   "gp": 8,
+   "gp": 9,
    "records": {
     "pts": {
      "v": 12,

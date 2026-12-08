@@ -240,5 +240,27 @@
   "tpa": 1,
   "ftm": 0,
   "fta": 0
+ },
+ {
+  "event_id": "401926204",
+  "date": "2026-12-07",
+  "opponent": "Christendom Crusaders",
+  "home": true,
+  "result": "W",
+  "score": "90-41",
+  "min": 16,
+  "pts": 7,
+  "reb": 10,
+  "ast": 1,
+  "stl": 0,
+  "blk": 0,
+  "to": 1,
+  "pf": 1,
+  "fgm": 3,
+  "fga": 5,
+  "tpm": 1,
+  "tpa": 2,
+  "ftm": 0,
+  "fta": 0
  }
 ]
