@@ -350,12 +350,10 @@
   },
   "401911313": {
    "hl": {
-    "kind": "espn",
-    "title": "Brown Bears vs. Rhode Island Rams: Game Highlights",
-    "thumb": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1202/80f32cc2-8bc8-447f-8c46-8683e3d36316/80f32cc2-8bc8-447f-8c46-8683e3d36316.jpg",
-    "src": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1202/80f32cc2-8bc8-447f-8c46-8683e3d36316/80f32cc2-8bc8-447f-8c46-8683e3d36316.mp4",
-    "link": "https://www.espn.com/video/clip/_/id/50659156/game-highlights",
-    "dur": 83
+    "kind": "yt",
+    "id": "X9fOEeRpErs",
+    "title": "Men's Basketball Highlights vs. Rhode Island",
+    "ch": "Atlantic 10"
    }
   },
   "401918962": {
@@ -733,6 +731,12 @@
     "id": "I_4Nc9vswKE",
     "title": "Le Moyne vs. Clemson Condensed Game | 2026-27 ACC Men's Basketball",
     "ch": "ACC Digital Network"
+   },
+   "full": {
+    "kind": "yt",
+    "id": "_yQ9hdNlZcU",
+    "title": "LeMoyne vs. Clemson Full Game Replay | 2026-27 ACC Men's Basketball",
+    "ch": "ACC Digital Network"
    }
   },
   "401917558": {
@@ -787,7 +791,24 @@
     "ch": "Sun Devil Athletics",
     "auto": true
    }
+  },
+  "401909706": {
+   "full": {
+    "kind": "yt",
+    "id": "PFM0a1oP-Y4",
+    "title": "Buffalo vs Pitt Full Game Replay | 2026-27 ACC Men's Basketball",
+    "ch": "ACC Digital Network"
+   }
+  },
+  "401929172": {
+   "hl": {
+    "kind": "yt",
+    "id": "JqNwJzuNReU",
+    "title": "MBB Game Highlights: Boise State vs. UNT (November 28, 2026)",
+    "ch": "American Conference",
+    "auto": true
+   }
   }
  },
- "updated": "2026-12-09T07:47:46+00:00"
+ "updated": "2026-12-09T09:17:16+00:00"
 }
