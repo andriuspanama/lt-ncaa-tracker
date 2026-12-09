@@ -31,6 +31,8 @@ def build_index(teams):
     def add(v, can):
         for x in {v, re.sub(r"\bsaint\b", "st", v), re.sub(r"^st\b", "saint", v)}:    # „St. Mary's“ = „Saint Mary's“
             if len(x) >= 3: vmap.setdefault(x, set()).add(can)
+            c = x.replace(" ", "")                                                  # „LeMoyne“ = „Le Moyne“
+            if c != x and len(c) >= 6: vmap.setdefault(c, set()).add(can)
     for full, info in teams.items():
         can = nrm(full); add(can, can)
         loc = nrm(info.get("location") or "")
@@ -57,6 +59,17 @@ def canon(name, vmap):
     for k in range(len(w) - 1, 1, -1):                      # nukertam komandos „mascot“ galūnę
         if " ".join(w[:k]) in vmap: return sorted(vmap[" ".join(w[:k])])[0]
     return n
+
+def teams_ok(ev, found, vmap, title=""):
+    """Abi komandos pavadinime – arba bent lietuvio komanda, o varžovo vardas neatpažintas („LeMoyne“, „UConn“…) ir nėra kitos žinomos komandos."""
+    if ev["teams"] <= found: return True
+    q = nrm(ev.get("query") or "")
+    mine = {c for c in ev["teams"] if q and (c == q or c.startswith(q + " ") or q.startswith(c + " ") or c in vmap.get(q, ()))}
+    if not mine or not mine <= found or not re.search(r"\b(vs\.?|v\.|at|versus)\b", title, re.I): return False
+    group = set(ev["teams"])
+    for cs in vmap.values():
+        if cs & ev["teams"]: group |= cs
+    return not (found - group)                      # pavadinime nėra jokios kitos žinomos komandos
 
 def teams_in(title, vmap, order):
     """Kurias komandas mini pavadinimas. Ilgiausi variantai pirmi, kad „Texas Tech“ nebūtų palaikyta „Texas“."""
@@ -179,7 +192,7 @@ def match(ev, vids, kind, vmap, order):
     best = None
     for v in vids:
         if not (full_ok(ev, v["title"]) if kind == "full" else hl_ok(ev, v["title"])): continue
-        if not ev["teams"] <= teams_in(v["title"], vmap, order): continue
+        if not teams_ok(ev, teams_in(v["title"], vmap, order), vmap, v["title"]): continue
         d = (tparse(v["pub"]) - ev["dt"]).total_seconds() / 86400
         if d < -0.2 or d > YT_WINDOW_DAYS: continue
         if best is None or d < best[0]: best = (d, v)
@@ -243,7 +256,7 @@ if __name__ == "__main__":
                     try: found[q] = search_channel(cid, q)
                     except Exception as ex: print("Paieškos klaida", q, str(ex)[:70]); found[q] = []
                 for v in found[q]:
-                    if ev["teams"] <= teams_in(v["title"], vmap, order) and full_ok(ev, v["title"]):
+                    if teams_ok(ev, teams_in(v["title"], vmap, order), vmap, v["title"]) and full_ok(ev, v["title"]):
                         out["events"].setdefault(eid, {})["full"] = {"kind": "yt", "id": v["id"], "title": v["title"][:160], "ch": ch.get("name") or ""}
                         hit += 1; n_yt += 1; print("YouTube (paieška):", ev["name"], "←", v["title"][:70]); break
         # --- santraukos: RSS rodo tik ~15 naujausių, o konferencijos vakare įkelia dešimtis → ieškome kanale ---
@@ -259,7 +272,7 @@ if __name__ == "__main__":
                     try: found[q] = search_channel(cid, q)
                     except Exception as ex: print("Paieškos klaida", q, str(ex)[:70]); found[q] = []
                 for v in found[q]:
-                    if not (hl_ok(ev, v["title"]) and ev["teams"] <= teams_in(v["title"], vmap, order)): continue
+                    if not (hl_ok(ev, v["title"]) and teams_ok(ev, teams_in(v["title"], vmap, order), vmap, v["title"])): continue
                     if not re.search(r"\b(\d{1,2}[./]\d{1,2}[./]\d{2,4}|20\d\d)\b", v["title"]) and pairs[frozenset(ev["teams"])] > 1: continue   # be datos neaišku, kuri iš kelių rungtynių
                     out["events"].setdefault(eid, {})["hl"] = {"kind": "yt", "id": v["id"], "title": v["title"][:160], "ch": ch.get("name") or ""}
                     hit += 1; n_yt += 1; print("YouTube (paieška, hl):", ev["name"], "←", v["title"][:70]); break

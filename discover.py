@@ -77,7 +77,7 @@ MONTHS = "january|february|march|april|may|june|july|august|september|october|no
 def title_date(title):
     m = re.search(rf"\b({MONTHS})\w*\.? (\d{{1,2}}),? (\d{{4}})\b", title, re.I)
     if m: return dt.datetime.strptime(f"{m[1][:3]} {m[2]} {m[3]}", "%b %d %Y").date()
-    m = re.search(r"\b(\d{1,2})[./](\d{1,2})[./](\d{2}|\d{4})\b", title)
+    m = re.search(r"\b(\d{1,2})[./-](\d{1,2})[./-](\d{2}|\d{4})\b", title)
     if m:
         try: return dt.date(int(m[3]) % 100 + 2000, int(m[1]), int(m[2]))
         except ValueError: return None
@@ -98,7 +98,7 @@ def rk(s): return re.sub(r"[^a-z0-9]+", " ", (s or "").lower().replace("'", ""))
 
 def classify(ev, v, now, f, vmap, order, official):
     if not official(v["ch"]) or f.OTHER.search(v["title"]) or re.search(r"\bWBB\b|\bfootball\b", v["title"], re.I): return None
-    if not ev["teams"] <= f.teams_in(v["title"], vmap, order): return None
+    if not f.teams_ok(ev, f.teams_in(v["title"], vmap, order), vmap, v["title"]): return None
     d = title_date(v["title"]); game = (ev["dt"] - dt.timedelta(hours=8)).date()
     if d: ok = abs((d - game).days) <= 1
     else: ok = when_ok(ev, v, now)
@@ -113,7 +113,7 @@ def classify(ev, v, now, f, vmap, order, official):
 def diagnose(ev, v, now, f, vmap, order, official):
     """Kodėl YouTube rezultatas netiko (diagnostikai)."""
     if f.OTHER.search(v["title"]) or re.search(r"\bWBB\b|\bfootball\b", v["title"], re.I): return "kita sporto šaka / moterys"
-    if not ev["teams"] <= f.teams_in(v["title"], vmap, order): return "pavadinime nėra abiejų komandų"
+    if not f.teams_ok(ev, f.teams_in(v["title"], vmap, order), vmap, v["title"]): return "pavadinime nėra abiejų komandų"
     d = title_date(v["title"]); game = (ev["dt"] - dt.timedelta(hours=8)).date()
     if d and abs((d - game).days) > 1: return f"data {d} ≠ {game}"
     if not d and not when_ok(ev, v, now): return f"paskelbta „{v['when']}“ – netinka"
