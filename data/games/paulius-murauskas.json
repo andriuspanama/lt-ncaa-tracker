@@ -196,5 +196,27 @@
   "tpa": 3,
   "ftm": 6,
   "fta": 9
+ },
+ {
+  "event_id": "401921736",
+  "date": "2026-12-08",
+  "opponent": "Mercer Bears",
+  "home": true,
+  "result": "W",
+  "score": "88-63",
+  "min": 34,
+  "pts": 27,
+  "reb": 9,
+  "ast": 3,
+  "stl": 0,
+  "blk": 1,
+  "to": 2,
+  "pf": 4,
+  "fgm": 9,
+  "fga": 19,
+  "tpm": 2,
+  "tpa": 5,
+  "ftm": 7,
+  "fta": 7
  }
 ]

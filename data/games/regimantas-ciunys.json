@@ -174,5 +174,27 @@
   "tpa": 0,
   "ftm": 2,
   "fta": 2
+ },
+ {
+  "event_id": "401921090",
+  "date": "2026-12-08",
+  "opponent": "Bucknell Bison",
+  "home": true,
+  "result": "L",
+  "score": "49-51",
+  "min": 27,
+  "pts": 0,
+  "reb": 7,
+  "ast": 1,
+  "stl": 2,
+  "blk": 2,
+  "to": 0,
+  "pf": 2,
+  "fgm": 0,
+  "fga": 1,
+  "tpm": 0,
+  "tpa": 0,
+  "ftm": 0,
+  "fta": 0
  }
 ]

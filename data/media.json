@@ -758,7 +758,36 @@
     "title": "Vanderbilt vs. Cal Full Game Replay | 2026-27 ACC Men's Basketball",
     "ch": "ACC Digital Network"
    }
+  },
+  "401906871": {
+   "hl": {
+    "kind": "espn",
+    "title": "Jackson State Tigers vs. Texas Longhorns: Game Highlights",
+    "thumb": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1209/dd144d08-ad5f-4678-9a11-34913aa06160/dd144d08-ad5f-4678-9a11-34913aa06160.jpg",
+    "src": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1209/dd144d08-ad5f-4678-9a11-34913aa06160/dd144d08-ad5f-4678-9a11-34913aa06160.mp4",
+    "link": "https://www.espn.com/video/clip/_/id/50728058/game-highlights",
+    "dur": 82
+   }
+  },
+  "401925918": {
+   "hl": {
+    "kind": "espn",
+    "title": "Evergreen State Geoducks vs. Portland State Vikings: Game Highlights",
+    "thumb": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1209/1fe1cf54-fefd-4482-ab14-163394d5ce49/1fe1cf54-fefd-4482-ab14-163394d5ce49.jpg",
+    "src": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1209/1fe1cf54-fefd-4482-ab14-163394d5ce49/1fe1cf54-fefd-4482-ab14-163394d5ce49.mp4",
+    "link": "https://www.espn.com/video/clip/_/id/50728757/game-highlights",
+    "dur": 84
+   }
+  },
+  "401921736": {
+   "hl": {
+    "kind": "yt",
+    "id": "J3UBONQc5YA",
+    "title": "Arizona State Men's Basketball vs. Mercer Bears game highlights | 12.08.26",
+    "ch": "Sun Devil Athletics",
+    "auto": true
+   }
   }
  },
- "updated": "2026-12-08T23:38:04+00:00"
+ "updated": "2026-12-09T07:47:46+00:00"
 }

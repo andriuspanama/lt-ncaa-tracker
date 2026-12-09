@@ -4086,9 +4086,9 @@
   "team": "UMBC",
   "opponent": "Bucknell Bison",
   "home": true,
-  "state": "in",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "49",
+  "against": "51",
   "opp_rank": null
  },
  {
@@ -4097,9 +4097,9 @@
   "team": "Kansas City",
   "opponent": "Denver Pioneers",
   "home": true,
-  "state": "pre",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "74",
+  "against": "77",
   "opp_rank": null
  },
  {
@@ -4108,9 +4108,9 @@
   "team": "Northern Kentucky",
   "opponent": "Defiance Yellow Jackets",
   "home": true,
-  "state": "pre",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "97",
+  "against": "54",
   "opp_rank": null
  },
  {
@@ -4119,9 +4119,9 @@
   "team": "Texas",
   "opponent": "Jackson State Tigers",
   "home": true,
-  "state": "pre",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "83",
+  "against": "41",
   "opp_rank": null
  },
  {
@@ -4130,9 +4130,9 @@
   "team": "South Dakota",
   "opponent": "Montana Grizzlies",
   "home": false,
-  "state": "pre",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "65",
+  "against": "58",
   "opp_rank": null
  },
  {
@@ -4141,9 +4141,9 @@
   "team": "Arizona State Sun Devils",
   "opponent": "Mercer Bears",
   "home": true,
-  "state": "pre",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "88",
+  "against": "63",
   "opp_rank": null
  },
  {
@@ -4152,9 +4152,9 @@
   "team": "Mercer",
   "opponent": "Arizona State Sun Devils",
   "home": false,
-  "state": "pre",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "63",
+  "against": "88",
   "opp_rank": null
  },
  {
@@ -4163,9 +4163,9 @@
   "team": "Portland State",
   "opponent": "Evergreen State Geoducks",
   "home": true,
-  "state": "pre",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "102",
+  "against": "48",
   "opp_rank": null
  },
  {

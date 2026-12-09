@@ -208,6 +208,28 @@
     "link": "http://www.espn.com/ncb/recap?gameId=401906809",
     "player": "paulius-murauskas"
    }
+  ],
+  "401921736": [
+   {
+    "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1209/3a04f7ff-4add-432d-983a-edb9e59163cc/3a04f7ff-4add-432d-983a-edb9e59163cc.jpg",
+    "caption": "Mercer Bears vs. Arizona State Sun Devils: Game Highlights Mercer Bears vs. Arizona State Sun Devils: Game Highlights",
+    "credit": null,
+    "w": 576,
+    "h": 324,
+    "link": "http://www.espn.com/ncb/recap?gameId=401921736",
+    "player": "paulius-murauskas"
+   }
+  ],
+  "401906871": [
+   {
+    "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1208/dm_261208_SEC_NCB_Interview_Spears_INT_261208/dm_261208_SEC_NCB_Interview_Spears_INT_261208.jpg",
+    "caption": "Spears Jr. explains how he approaches each game with the mentality to get better and credits his family for supporting his journey. Marcus Spears Jr. says he's focused on daily improvements after win",
+    "credit": null,
+    "w": 576,
+    "h": 324,
+    "link": "http://www.espn.com/ncb/recap?gameId=401906871",
+    "player": "matas-vokietaitis"
+   }
   ]
  },
  "checked": {
@@ -454,25 +476,25 @@
   "401919206": "2026-12-07",
   "401917377": "2026-12-07",
   "401921193": "2026-12-08",
-  "401909745": "2026-12-08",
-  "401906809": "2026-12-08",
-  "401911821": "2026-12-08",
-  "401909538": "2026-12-08",
-  "401919210": "2026-12-08",
-  "401921089": "2026-12-08",
-  "401917558": "2026-12-08",
-  "401911040": "2026-12-08",
-  "401924899": "2026-12-08",
-  "401919208": "2026-12-08",
-  "401917382": "2026-12-08",
-  "401911823": "2026-12-08",
-  "401920711": "2026-12-08",
-  "401920985": "2026-12-08",
-  "401911042": "2026-12-08",
-  "401919035": "2026-12-08",
-  "401921067": "2026-12-08",
-  "401909777": "2026-12-08",
-  "401917383": "2026-12-08",
+  "401909745": "2026-12-09",
+  "401906809": "2026-12-09",
+  "401911821": "2026-12-09",
+  "401909538": "2026-12-09",
+  "401919210": "2026-12-09",
+  "401921089": "2026-12-09",
+  "401917558": "2026-12-09",
+  "401911040": "2026-12-09",
+  "401924899": "2026-12-09",
+  "401919208": "2026-12-09",
+  "401917382": "2026-12-09",
+  "401911823": "2026-12-09",
+  "401920711": "2026-12-09",
+  "401920985": "2026-12-09",
+  "401911042": "2026-12-09",
+  "401919035": "2026-12-09",
+  "401921067": "2026-12-09",
+  "401909777": "2026-12-09",
+  "401917383": "2026-12-09",
   "401924950": "2026-12-06",
   "401924951": "2026-12-06",
   "401924953": "2026-12-06",
@@ -480,13 +502,19 @@
   "401917983": "2026-12-06",
   "401924954": "2026-12-06",
   "401924955": "2026-12-06",
-  "401906776": "2026-12-08",
-  "401921822": "2026-12-08",
-  "401918078": "2026-12-08",
-  "401924860": "2026-12-08",
-  "401918059": "2026-12-08",
-  "401926204": "2026-12-08",
-  "401920821": "2026-12-08"
+  "401906776": "2026-12-09",
+  "401921822": "2026-12-09",
+  "401918078": "2026-12-09",
+  "401924860": "2026-12-09",
+  "401918059": "2026-12-09",
+  "401926204": "2026-12-09",
+  "401920821": "2026-12-09",
+  "401921736": "2026-12-09",
+  "401922034": "2026-12-09",
+  "401921090": "2026-12-09",
+  "401928813": "2026-12-09",
+  "401925918": "2026-12-09",
+  "401906871": "2026-12-09"
  },
  "videos": {
   "401920692": [
@@ -876,6 +904,16 @@
     "src": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1206/7cb154ad-af1b-447a-a15d-69405500da79/7cb154ad-af1b-447a-a15d-69405500da79.mp4",
     "link": "https://www.espn.com/video/clip/_/id/50703754/arminas-vilkas-throws-big-flush-vs-south-carolina-gamecocks"
    }
+  ],
+  "401921736": [
+   {
+    "player": "paulius-murauskas",
+    "headline": "Paulius Murauskas gets the hoop and the harm",
+    "duration": 17,
+    "thumb": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1209/2d0bf4e4-df1b-4b77-a5d7-e62ed31f9126/2d0bf4e4-df1b-4b77-a5d7-e62ed31f9126.jpg",
+    "src": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1209/2d0bf4e4-df1b-4b77-a5d7-e62ed31f9126/2d0bf4e4-df1b-4b77-a5d7-e62ed31f9126.mp4",
+    "link": "https://www.espn.com/video/clip/_/id/50728750/paulius-murauskas-gets-hoop-harm"
+   }
   ]
  },
  "news": {
@@ -1066,6 +1104,20 @@
     "player": "justas-stonkus",
     "headline": "Cal Baptist earns 73-62 win over UC Riverside",
     "link": "http://www.espn.com/ncb/recap?gameId=401917383"
+   }
+  ],
+  "401921736": [
+   {
+    "player": "paulius-murauskas",
+    "headline": "Murauskas stretches 20-plus point streak to 10 games, Arizona State beats Mercer 88-63",
+    "link": "http://www.espn.com/ncb/recap?gameId=401921736"
+   }
+  ],
+  "401906871": [
+   {
+    "player": "matas-vokietaitis",
+    "headline": "No. 3 Texas beats Jackson State 83-41 behind Matas Vokietaitis’ 17 points",
+    "link": "http://www.espn.com/ncb/recap?gameId=401906871"
    }
   ]
  }

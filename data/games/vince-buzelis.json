@@ -284,5 +284,27 @@
   "tpa": 3,
   "ftm": 0,
   "fta": 0
+ },
+ {
+  "event_id": "401922034",
+  "date": "2026-12-08",
+  "opponent": "Montana Grizzlies",
+  "home": false,
+  "result": "W",
+  "score": "65-58",
+  "min": 30,
+  "pts": 10,
+  "reb": 10,
+  "ast": 2,
+  "stl": 0,
+  "blk": 1,
+  "to": 3,
+  "pf": 2,
+  "fgm": 5,
+  "fga": 10,
+  "tpm": 0,
+  "tpa": 1,
+  "ftm": 0,
+  "fta": 0
  }
 ]

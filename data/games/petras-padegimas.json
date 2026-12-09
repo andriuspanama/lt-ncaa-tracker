@@ -218,5 +218,27 @@
   "tpa": 2,
   "ftm": 0,
   "fta": 0
+ },
+ {
+  "event_id": "401921736",
+  "date": "2026-12-08",
+  "opponent": "Arizona State Sun Devils",
+  "home": false,
+  "result": "L",
+  "score": "63-88",
+  "min": 9,
+  "pts": 0,
+  "reb": 1,
+  "ast": 1,
+  "stl": 1,
+  "blk": 0,
+  "to": 0,
+  "pf": 1,
+  "fgm": 0,
+  "fga": 1,
+  "tpm": 0,
+  "tpa": 0,
+  "ftm": 0,
+  "fta": 0
  }
 ]

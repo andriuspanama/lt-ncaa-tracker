@@ -108,5 +108,27 @@
   "tpa": 1,
   "ftm": 3,
   "fta": 4
+ },
+ {
+  "event_id": "401925918",
+  "date": "2026-12-08",
+  "opponent": "Evergreen State Geoducks",
+  "home": true,
+  "result": "W",
+  "score": "102-48",
+  "min": 11,
+  "pts": 0,
+  "reb": 2,
+  "ast": 0,
+  "stl": 0,
+  "blk": 0,
+  "to": 1,
+  "pf": 0,
+  "fgm": 0,
+  "fga": 2,
+  "tpm": 0,
+  "tpa": 1,
+  "ftm": 0,
+  "fta": 0
  }
 ]
