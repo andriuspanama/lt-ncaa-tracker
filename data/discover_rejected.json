@@ -25,7 +25,7 @@
   "id": "Y-XBxT657Y0"
  },
  "Eli Sports Simulation": {
-  "n": 5,
+  "n": 7,
   "pvz": "Arizona Wildcats vs Colorado State Rams | November 23, 2026 | College Basketball",
   "id": "9_8Q_9pBub4"
  },
@@ -35,7 +35,7 @@
   "id": "Vi8st1VetTs"
  },
  "All sports Highlights": {
-  "n": 23,
+  "n": 25,
   "pvz": "Buffalo vs St Bonaventure Highlights 11/19/26 2026 College Basketball Highlights",
   "id": "gVA-67NSAlQ"
  },
@@ -55,7 +55,7 @@
   "id": "uu7HtbDK2wY"
  },
  "Get Some MACtion": {
-  "n": 13,
+  "n": 15,
   "pvz": "MAC MBB: Western Michigan Highlights vs. Buffalo | 12.2.26",
   "id": "WOAp5G3ouxA"
  },
@@ -65,7 +65,7 @@
   "id": "ov6-gWZiH2c"
  },
  "WAGERBIRD": {
-  "n": 24,
+  "n": 27,
   "pvz": "Quinnipiac vs Iona Final Score 82-86 & CBB Recap: Over 132.5 WON (12/4/26)",
   "id": "Ue14E62aV2c"
  },
@@ -80,18 +80,23 @@
   "id": "L3ffmw6jRjM"
  },
  "Nasser Tarek - ناصر طارق": {
-  "n": 4,
+  "n": 6,
   "pvz": "Vermont vs Florida 🏀 | Full Game Highlights | NCAA Men's Basketball December 06 ",
   "id": "nV4VyQyMBmU"
  },
  "Josh Callaway": {
-  "n": 2,
+  "n": 3,
   "pvz": "Oklahoma Basketball Highlights: Arizona State def. Oklahoma 59-54 | 12/5/2026",
   "id": "mX-xR-raFvQ"
  },
  "Rontype": {
-  "n": 1,
+  "n": 3,
   "pvz": "Basketball 26-27 #3 Florida vs Vermont 12/6/26",
   "id": "f-FwFFivDF8"
+ },
+ "Cal Bears": {
+  "n": 1,
+  "pvz": "Cal Basketball vs Utah 12-2-26",
+  "id": "NWODLTWUY9A"
  }
 }
