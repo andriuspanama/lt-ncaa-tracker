@@ -5,8 +5,16 @@
    {
     "cat": "ppg",
     "label": "Taškai per rungtynes",
-    "value": 26.333334,
+    "value": 26.4,
     "rank": 5
+   }
+  ],
+  "motiejus-krivas": [
+   {
+    "cat": "rpg",
+    "label": "Atkovoti kamuoliai per rungtynes",
+    "value": 9.9,
+    "rank": 25
    }
   ]
  },
@@ -28,15 +36,15 @@
   "rpg": [
    [
     "Demetrius Lilley",
-    15.3
-   ],
-   [
-    "Ivan Juric",
-    13.333333
+    14.727273
    ],
    [
     "William Berg",
     12.888889
+   ],
+   [
+    "Patrick Wessler",
+    12.8
    ]
   ],
   "apg": [
@@ -45,12 +53,12 @@
     9.555555
    ],
    [
-    "Brock Harding",
-    8.777778
-   ],
-   [
     "Donovan Dent",
     8.7
+   ],
+   [
+    "Brock Harding",
+    8.5
    ]
   ],
   "spg": [
@@ -59,11 +67,11 @@
     5.0
    ],
    [
-    "Jamir Smith",
+    "Kennyh Hardeman",
     5.0
    ],
    [
-    "Kennyh Hardeman",
+    "Dontrell Johnson",
     5.0
    ]
   ],
@@ -97,29 +105,29 @@
   ],
   "tpp": [
    [
-    "Cahlib Edwards",
-    100.0
-   ],
-   [
     "Quentin Wright",
     100.0
    ],
    [
     "Owen Walther",
     100.0
+   ],
+   [
+    "Maxwell Lanham",
+    100.0
    ]
   ],
   "ftp": [
+   [
+    "Gilbert Brown",
+    100.0
+   ],
    [
     "Trayvon Barbary",
     100.0
    ],
    [
     "Rob Dix",
-    100.0
-   ],
-   [
-    "Lorenzo Sparks",
     100.0
    ]
   ]

@@ -5665,6 +5665,17 @@
   "opp_rank": null
  },
  {
+  "event_id": "401919046",
+  "date": "2026-12-29T19:00Z",
+  "team": "Houston Christian Huskies",
+  "opponent": "Oklahoma State Cowboys",
+  "home": false,
+  "state": "pre",
+  "for": null,
+  "against": null,
+  "opp_rank": null
+ },
+ {
   "event_id": "401921824",
   "date": "2026-12-29T21:00Z",
   "team": "South Carolina",
@@ -5725,17 +5736,6 @@
   "team": "Stephen F. Austin",
   "opponent": "Northwestern State Demons",
   "home": true,
-  "state": "pre",
-  "for": null,
-  "against": null,
-  "opp_rank": null
- },
- {
-  "event_id": "401919046",
-  "date": "2026-12-30T01:00Z",
-  "team": "Houston Christian Huskies",
-  "opponent": "Oklahoma State Cowboys",
-  "home": false,
   "state": "pre",
   "for": null,
   "against": null,
