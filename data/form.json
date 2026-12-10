@@ -3,7 +3,7 @@
  "min_games": 10,
  "window": 5,
  "max_gp": 14,
- "eligible": 18,
+ "eligible": 19,
  "players": {
   "motiejus-krivas": {
    "gp": 10,
@@ -445,37 +445,36 @@
    ]
   },
   "mantas-juzenas": {
-   "gp": 11,
+   "gp": 12,
    "season": {
-    "ppg": 19.5,
-    "mpg": 35.5,
-    "rpg": 7.3,
+    "ppg": 18.0,
+    "mpg": 35.0,
+    "rpg": 7.2,
     "apg": 2.7,
-    "imp": 16.3,
-    "fga": 13.2
+    "imp": 14.8,
+    "fga": 12.8
    },
    "last5": {
-    "ppg": 18.0,
-    "mpg": 35.4,
-    "rpg": 4.4,
-    "apg": 2.2,
-    "imp": 14.0,
-    "fga": 12.6
+    "ppg": 14.4,
+    "mpg": 35.6,
+    "rpg": 4.2,
+    "apg": 2.0,
+    "imp": 10.2,
+    "fga": 11.8
    },
    "prev": {
-    "ppg": 20.7,
-    "mpg": 35.5,
-    "rpg": 9.7,
-    "apg": 3.2,
+    "ppg": 20.6,
+    "mpg": 34.6,
+    "rpg": 9.4,
+    "apg": 3.1,
     "imp": 18.2,
-    "fga": 13.7
+    "fga": 13.4
    },
-   "d_imp": -2.3,
-   "d_ppg": -1.5,
-   "d_mpg": -0.1,
+   "d_imp": -4.7,
+   "d_ppg": -3.6,
+   "d_mpg": 0.6,
    "tags": [],
    "spark": [
-    9,
     24,
     14,
     32,
@@ -484,7 +483,8 @@
     18,
     8,
     26,
-    18
+    18,
+    2
    ]
   },
   "augustinas-kiudulas": {
@@ -661,6 +661,49 @@
     12
    ]
   },
+  "justas-stonkus": {
+   "gp": 10,
+   "season": {
+    "ppg": 11.9,
+    "mpg": 27.2,
+    "rpg": 3.6,
+    "apg": 0.9,
+    "imp": 6.5,
+    "fga": 11.0
+   },
+   "last5": {
+    "ppg": 11.8,
+    "mpg": 28.8,
+    "rpg": 4.6,
+    "apg": 0.8,
+    "imp": 7.2,
+    "fga": 11.0
+   },
+   "prev": {
+    "ppg": 12.0,
+    "mpg": 25.6,
+    "rpg": 2.6,
+    "apg": 1.0,
+    "imp": 5.9,
+    "fga": 11.0
+   },
+   "d_imp": 0.6,
+   "d_ppg": -0.1,
+   "d_mpg": 1.6,
+   "tags": [],
+   "spark": [
+    2,
+    12,
+    15,
+    18,
+    13,
+    3,
+    4,
+    16,
+    22,
+    14
+   ]
+  },
   "nikas-stuknys": {
    "gp": 12,
    "season": {
@@ -798,8 +841,8 @@
  ],
  "cold": [
   "kajus-kublickas",
-  "matas-vokietaitis",
   "mantas-juzenas",
+  "matas-vokietaitis",
   "augustinas-kiudulas",
   "vince-buzelis"
  ],

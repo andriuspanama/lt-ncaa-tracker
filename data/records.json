@@ -1073,7 +1073,7 @@
    "new": []
   },
   "mantas-juzenas": {
-   "gp": 11,
+   "gp": 12,
    "records": {
     "pts": {
      "v": 32,
@@ -1616,7 +1616,7 @@
    "new": []
   },
   "justas-stonkus": {
-   "gp": 9,
+   "gp": 10,
    "records": {
     "pts": {
      "v": 22,
@@ -1656,18 +1656,10 @@
    },
    "counts": {
     "p20": 1,
-    "t3": 3,
+    "t3": 4,
     "s3": 1
    },
-   "new": [
-    {
-     "stat": "pts",
-     "v": 22,
-     "prev": 18,
-     "date": "2026-12-05",
-     "opp": "UC Riverside Highlanders"
-    }
-   ]
+   "new": []
   },
   "nikas-stuknys": {
    "gp": 12,

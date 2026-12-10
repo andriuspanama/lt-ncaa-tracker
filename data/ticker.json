@@ -66,6 +66,22 @@
    "gs": 8.3
   },
   {
+   "id": "justas-stonkus",
+   "name": "Justas Stonkus",
+   "team": "California Baptist",
+   "date": "2026-12-09",
+   "opp": "Utah Utes",
+   "home": false,
+   "res": "W",
+   "score": "80-77",
+   "pts": 14,
+   "reb": 3,
+   "ast": 0,
+   "stl": 0,
+   "blk": 0,
+   "gs": 8.3
+  },
+  {
    "id": "regimantas-ciunys",
    "name": "Regimantas Ciunys",
    "team": "UMBC",
@@ -144,22 +160,6 @@
    "stl": 0,
    "blk": 0,
    "gs": 0.3
-  },
-  {
-   "id": "kajus-kublickas",
-   "name": "Kajus Kublickas",
-   "team": "South Dakota",
-   "date": "2026-12-08",
-   "opp": "Montana Grizzlies",
-   "home": false,
-   "res": "W",
-   "score": "65-58",
-   "pts": 2,
-   "reb": 2,
-   "ast": 1,
-   "stl": 0,
-   "blk": 0,
-   "gs": 0.2
   }
  ]
 }

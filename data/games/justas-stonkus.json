@@ -196,5 +196,27 @@
   "tpa": 7,
   "ftm": 5,
   "fta": 6
+ },
+ {
+  "event_id": "401920346",
+  "date": "2026-12-09",
+  "opponent": "Utah Utes",
+  "home": false,
+  "result": "W",
+  "score": "80-77",
+  "min": 26,
+  "pts": 14,
+  "reb": 3,
+  "ast": 0,
+  "stl": 0,
+  "blk": 0,
+  "to": 1,
+  "pf": 1,
+  "fgm": 4,
+  "fga": 10,
+  "tpm": 3,
+  "tpa": 6,
+  "ftm": 3,
+  "fta": 4
  }
 ]

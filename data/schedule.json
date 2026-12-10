@@ -4262,9 +4262,9 @@
   "team": "California Baptist",
   "opponent": "Utah Utes",
   "home": false,
-  "state": "in",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "80",
+  "against": "77",
   "opp_rank": null
  },
  {
@@ -4273,9 +4273,9 @@
   "team": "BYU",
   "opponent": "Utah State Aggies",
   "home": true,
-  "state": "in",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "82",
+  "against": "95",
   "opp_rank": 25
  },
  {
@@ -4284,9 +4284,9 @@
   "team": "Saint Mary's",
   "opponent": "New Mexico State Aggies",
   "home": true,
-  "state": "in",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "77",
+  "against": "73",
   "opp_rank": null
  },
  {
