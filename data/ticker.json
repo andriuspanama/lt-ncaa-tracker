@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "items": [
   {
    "id": "paulius-murauskas",
@@ -34,20 +34,20 @@
    "gs": 19.4
   },
   {
-   "id": "paulius-narvilas",
-   "name": "Paulius Narvilas",
-   "team": "VMI Keydets",
-   "date": "2026-12-07",
-   "opp": "Christendom Crusaders",
-   "home": true,
+   "id": "armandas-bancevicius",
+   "name": "Armandas Bancevičius",
+   "team": "UT Martin",
+   "date": "2026-12-09",
+   "opp": "North Alabama Lions",
+   "home": false,
    "res": "W",
-   "score": "90-41",
-   "pts": 7,
-   "reb": 10,
+   "score": "83-67",
+   "pts": 9,
+   "reb": 3,
    "ast": 1,
-   "stl": 0,
-   "blk": 0,
-   "gs": 9.0
+   "stl": 1,
+   "blk": 1,
+   "gs": 8.4
   },
   {
    "id": "vince-buzelis",
@@ -82,6 +82,22 @@
    "gs": 6.1
   },
   {
+   "id": "nikas-stuknys",
+   "name": "Nikas Stuknys",
+   "team": "UT Martin",
+   "date": "2026-12-09",
+   "opp": "North Alabama Lions",
+   "home": false,
+   "res": "W",
+   "score": "83-67",
+   "pts": 0,
+   "reb": 5,
+   "ast": 5,
+   "stl": 3,
+   "blk": 0,
+   "gs": 3.1
+  },
+  {
    "id": "gabrielius-jokubauskas",
    "name": "Gabrielius Jokubauskas",
    "team": "Northern Kentucky",
@@ -98,20 +114,36 @@
    "gs": 2.7
   },
   {
-   "id": "kris-keinys",
-   "name": "Kris Keinys",
-   "team": "Houston Christian Huskies",
-   "date": "2026-12-07",
-   "opp": "SE Louisiana Lions",
+   "id": "gediminas-alisas",
+   "name": "Gediminas Alisas",
+   "team": "Stephen F. Austin",
+   "date": "2026-12-09",
+   "opp": "UT Arlington Mavericks",
+   "home": true,
+   "res": "W",
+   "score": "90-79",
+   "pts": 4,
+   "reb": 0,
+   "ast": 1,
+   "stl": 0,
+   "blk": 0,
+   "gs": 1.6
+  },
+  {
+   "id": "gabrielius-bubnys",
+   "name": "Gabrielius Bubnys",
+   "team": "UT Martin",
+   "date": "2026-12-09",
+   "opp": "North Alabama Lions",
    "home": false,
-   "res": "L",
-   "score": "77-84",
-   "pts": 2,
-   "reb": 1,
+   "res": "W",
+   "score": "83-67",
+   "pts": 1,
+   "reb": 4,
    "ast": 0,
    "stl": 0,
    "blk": 0,
-   "gs": 0.8
+   "gs": 0.3
   },
   {
    "id": "kajus-kublickas",
@@ -128,22 +160,6 @@
    "stl": 0,
    "blk": 0,
    "gs": 0.2
-  },
-  {
-   "id": "gantas-krizanauskas",
-   "name": "Gantas Križanauskas",
-   "team": "Portland State",
-   "date": "2026-12-08",
-   "opp": "Evergreen State Geoducks",
-   "home": true,
-   "res": "W",
-   "score": "102-48",
-   "pts": 0,
-   "reb": 2,
-   "ast": 0,
-   "stl": 0,
-   "blk": 0,
-   "gs": -1.4
   }
  ]
 }

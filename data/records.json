@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-09",
- "newest": "2026-12-08",
+ "updated": "2026-12-10",
+ "newest": "2026-12-09",
  "players": {
   "motiejus-krivas": {
    "gp": 10,
@@ -321,7 +321,7 @@
    "new": []
   },
   "gediminas-alisas": {
-   "gp": 9,
+   "gp": 10,
    "records": {
     "pts": {
      "v": 18,
@@ -370,14 +370,14 @@
    "new": []
   },
   "armandas-bancevicius": {
-   "gp": 9,
+   "gp": 10,
    "records": {
     "pts": {
      "v": 9,
-     "date": "2026-11-13",
-     "eid": "401926732",
-     "opp": "Champion Christian Tigers",
-     "home": true
+     "date": "2026-12-09",
+     "eid": "401926736",
+     "opp": "North Alabama Lions",
+     "home": false
     },
     "reb": {
      "v": 6,
@@ -475,7 +475,7 @@
    "new": []
   },
   "gabrielius-bubnys": {
-   "gp": 8,
+   "gp": 9,
    "records": {
     "pts": {
      "v": 10,
@@ -485,10 +485,10 @@
      "home": true
     },
     "reb": {
-     "v": 3,
-     "date": "2026-12-06",
-     "eid": "401921822",
-     "opp": "South Carolina Gamecocks",
+     "v": 4,
+     "date": "2026-12-09",
+     "eid": "401926736",
+     "opp": "North Alabama Lions",
      "home": false
     },
     "ast": {
@@ -1163,7 +1163,7 @@
    "new": []
   },
   "augustinas-kiudulas": {
-   "gp": 9,
+   "gp": 10,
    "records": {
     "pts": {
      "v": 16,
@@ -1670,7 +1670,7 @@
    ]
   },
   "nikas-stuknys": {
-   "gp": 11,
+   "gp": 12,
    "records": {
     "pts": {
      "v": 9,
@@ -1694,11 +1694,11 @@
      "home": true
     },
     "stl": {
-     "v": 2,
-     "date": "2026-11-13",
-     "eid": "401926732",
-     "opp": "Champion Christian Tigers",
-     "home": true
+     "v": 3,
+     "date": "2026-12-09",
+     "eid": "401926736",
+     "opp": "North Alabama Lions",
+     "home": false
     },
     "tpm": {
      "v": 1,
@@ -1708,11 +1708,21 @@
      "home": true
     }
    },
-   "counts": {},
-   "new": []
+   "counts": {
+    "s3": 1
+   },
+   "new": [
+    {
+     "stat": "stl",
+     "v": 3,
+     "prev": 2,
+     "date": "2026-12-09",
+     "opp": "North Alabama Lions"
+    }
+   ]
   },
   "arminas-vilkas": {
-   "gp": 11,
+   "gp": 12,
    "records": {
     "pts": {
      "v": 20,

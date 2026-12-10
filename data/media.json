@@ -808,7 +808,35 @@
     "ch": "American Conference",
     "auto": true
    }
+  },
+  "401909743": {
+   "hl": {
+    "kind": "yt",
+    "id": "856KBW2Q8Eg",
+    "title": "Arizona Basketball Highlights at SDSU",
+    "ch": "Big 12 Conference"
+   }
+  },
+  "401911044": {
+   "hl": {
+    "kind": "espn",
+    "title": "Western Michigan Broncos vs. UMass Minutemen: Game Highlights",
+    "thumb": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1210/f38e5711-633e-4fa6-8cbe-95ea68308f89/f38e5711-633e-4fa6-8cbe-95ea68308f89.jpg",
+    "src": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1210/f38e5711-633e-4fa6-8cbe-95ea68308f89/f38e5711-633e-4fa6-8cbe-95ea68308f89.mp4",
+    "link": "https://www.espn.com/video/clip/_/id/50737459/game-highlights",
+    "dur": 81
+   }
+  },
+  "401926736": {
+   "hl": {
+    "kind": "espn",
+    "title": "UT Martin Skyhawks vs. North Alabama Lions: Game Highlights",
+    "thumb": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1210/518427f8-eb01-4f5c-918b-dcd6bd1bc7fd/518427f8-eb01-4f5c-918b-dcd6bd1bc7fd.jpg",
+    "src": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1210/518427f8-eb01-4f5c-918b-dcd6bd1bc7fd/518427f8-eb01-4f5c-918b-dcd6bd1bc7fd.mp4",
+    "link": "https://www.espn.com/video/clip/_/id/50737635/game-highlights",
+    "dur": 83
+   }
   }
  },
- "updated": "2026-12-09T21:39:30+00:00"
+ "updated": "2026-12-10T03:17:20+00:00"
 }

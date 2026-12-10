@@ -240,5 +240,27 @@
   "tpa": 0,
   "ftm": 1,
   "fta": 1
+ },
+ {
+  "event_id": "401926736",
+  "date": "2026-12-09",
+  "opponent": "North Alabama Lions",
+  "home": false,
+  "result": "W",
+  "score": "83-67",
+  "min": 9,
+  "pts": 3,
+  "reb": 3,
+  "ast": 0,
+  "stl": 0,
+  "blk": 0,
+  "to": 1,
+  "pf": 4,
+  "fgm": 1,
+  "fga": 2,
+  "tpm": 0,
+  "tpa": 0,
+  "ftm": 1,
+  "fta": 2
  }
 ]

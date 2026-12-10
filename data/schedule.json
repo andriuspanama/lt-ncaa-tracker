@@ -4174,9 +4174,9 @@
   "team": "Kansas City",
   "opponent": "Eastern Illinois Panthers",
   "home": true,
-  "state": "pre",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "82",
+  "against": "69",
   "opp_rank": null
  },
  {
@@ -4185,9 +4185,9 @@
   "team": "Georgia State",
   "opponent": "Kennesaw State Owls",
   "home": true,
-  "state": "pre",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "73",
+  "against": "75",
   "opp_rank": null
  },
  {
@@ -4196,9 +4196,9 @@
   "team": "Western Michigan",
   "opponent": "Massachusetts Minutemen",
   "home": false,
-  "state": "pre",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "74",
+  "against": "77",
   "opp_rank": null
  },
  {
@@ -4207,9 +4207,9 @@
   "team": "Wright State Raiders",
   "opponent": "Cornerstone CORNERSTNE",
   "home": true,
-  "state": "pre",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "121",
+  "against": "53",
   "opp_rank": null
  },
  {
@@ -4218,9 +4218,9 @@
   "team": "Campbell",
   "opponent": "Davidson Wildcats",
   "home": false,
-  "state": "pre",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "70",
+  "against": "80",
   "opp_rank": null
  },
  {
@@ -4229,9 +4229,9 @@
   "team": "Stephen F. Austin",
   "opponent": "UT Arlington Mavericks",
   "home": true,
-  "state": "pre",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "90",
+  "against": "79",
   "opp_rank": null
  },
  {
@@ -4240,9 +4240,9 @@
   "team": "UT Arlington",
   "opponent": "Stephen F. Austin Lumberjacks",
   "home": false,
-  "state": "pre",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "79",
+  "against": "90",
   "opp_rank": null
  },
  {
@@ -4251,9 +4251,9 @@
   "team": "UT Martin",
   "opponent": "North Alabama Lions",
   "home": false,
-  "state": "pre",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "83",
+  "against": "67",
   "opp_rank": null
  },
  {
@@ -4262,7 +4262,7 @@
   "team": "California Baptist",
   "opponent": "Utah Utes",
   "home": false,
-  "state": "pre",
+  "state": "in",
   "for": null,
   "against": null,
   "opp_rank": null
@@ -4273,7 +4273,7 @@
   "team": "BYU",
   "opponent": "Utah State Aggies",
   "home": true,
-  "state": "pre",
+  "state": "in",
   "for": null,
   "against": null,
   "opp_rank": 25
@@ -4284,7 +4284,7 @@
   "team": "Saint Mary's",
   "opponent": "New Mexico State Aggies",
   "home": true,
-  "state": "pre",
+  "state": "in",
   "for": null,
   "against": null,
   "opp_rank": null
