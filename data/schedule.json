@@ -5654,6 +5654,17 @@
   "opp_rank": null
  },
  {
+  "event_id": "401918095",
+  "date": "2026-12-29T17:00Z",
+  "team": "Clemson Tigers",
+  "opponent": "Virginia Cavaliers",
+  "home": true,
+  "state": "pre",
+  "for": null,
+  "against": null,
+  "opp_rank": 11
+ },
+ {
   "event_id": "401919855",
   "date": "2026-12-29T19:00Z",
   "team": "Dartmouth Big Green",
@@ -5685,17 +5696,6 @@
   "for": null,
   "against": null,
   "opp_rank": null
- },
- {
-  "event_id": "401918095",
-  "date": "2026-12-29T23:00Z",
-  "team": "Clemson Tigers",
-  "opponent": "Virginia Cavaliers",
-  "home": true,
-  "state": "pre",
-  "for": null,
-  "against": null,
-  "opp_rank": 11
  },
  {
   "event_id": "401906778",
