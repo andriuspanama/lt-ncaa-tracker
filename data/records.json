@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-10",
- "newest": "2026-12-09",
+ "updated": "2026-12-11",
+ "newest": "2026-12-10",
  "players": {
   "motiejus-krivas": {
    "gp": 10,
@@ -218,7 +218,7 @@
    "new": []
   },
   "paulius-narvilas": {
-   "gp": 12,
+   "gp": 13,
    "records": {
     "pts": {
      "v": 17,
@@ -228,10 +228,10 @@
      "home": false
     },
     "reb": {
-     "v": 10,
-     "date": "2026-12-07",
-     "eid": "401926204",
-     "opp": "Christendom Crusaders",
+     "v": 13,
+     "date": "2026-12-10",
+     "eid": "401926205",
+     "opp": "Bluefield Ramblin' Rams",
      "home": true
     },
     "ast": {
@@ -264,7 +264,15 @@
     }
    },
    "counts": {},
-   "new": []
+   "new": [
+    {
+     "stat": "reb",
+     "v": 13,
+     "prev": 10,
+     "date": "2026-12-10",
+     "opp": "Bluefield Ramblin' Rams"
+    }
+   ]
   },
   "liutauras-lelevicius": {
    "gp": 9,
@@ -836,7 +844,7 @@
    "new": []
   },
   "dominykas-daubaris": {
-   "gp": 8,
+   "gp": 9,
    "records": {
     "pts": {
      "v": 9,
@@ -941,7 +949,7 @@
    "new": []
   },
   "nojus-indrusaitis": {
-   "gp": 9,
+   "gp": 10,
    "records": {
     "pts": {
      "v": 30,
@@ -1478,7 +1486,7 @@
    "new": []
   },
   "dominykas-pleta": {
-   "gp": 9,
+   "gp": 10,
    "records": {
     "pts": {
      "v": 15,

@@ -1,20 +1,12 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "players": {
   "paulius-murauskas": [
    {
     "cat": "ppg",
     "label": "Taškai per rungtynes",
     "value": 26.4,
-    "rank": 4
-   }
-  ],
-  "motiejus-krivas": [
-   {
-    "cat": "rpg",
-    "label": "Atkovoti kamuoliai per rungtynes",
-    "value": 9.9,
-    "rank": 25
+    "rank": 3
    }
   ]
  },
@@ -29,8 +21,8 @@
     27.0
    ],
    [
-    "Moses Demalek",
-    27.0
+    "Paulius Murauskas",
+    26.4
    ]
   ],
   "rpg": [
@@ -49,16 +41,16 @@
   ],
   "apg": [
    [
+    "T.J. Oliver",
+    10.0
+   ],
+   [
     "Jeremy Fears Jr.",
     9.3
    ],
    [
     "Donovan Dent",
     8.7
-   ],
-   [
-    "Brock Harding",
-    8.5
    ]
   ],
   "spg": [
@@ -85,7 +77,7 @@
     5.0
    ],
    [
-    "Evrad Makendi",
+    "Myles Amason",
     4.0
    ]
   ],

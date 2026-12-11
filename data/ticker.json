@@ -1,38 +1,6 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "items": [
-  {
-   "id": "paulius-murauskas",
-   "name": "Paulius Murauskas",
-   "team": "Arizona State Sun Devils",
-   "date": "2026-12-08",
-   "opp": "Mercer Bears",
-   "home": true,
-   "res": "W",
-   "score": "88-63",
-   "pts": 27,
-   "reb": 9,
-   "ast": 3,
-   "stl": 0,
-   "blk": 1,
-   "gs": 21.0
-  },
-  {
-   "id": "matas-vokietaitis",
-   "name": "Matas Vokietaitis",
-   "team": "Texas",
-   "date": "2026-12-08",
-   "opp": "Jackson State Tigers",
-   "home": true,
-   "res": "W",
-   "score": "83-41",
-   "pts": 17,
-   "reb": 12,
-   "ast": 0,
-   "stl": 0,
-   "blk": 2,
-   "gs": 19.4
-  },
   {
    "id": "armandas-bancevicius",
    "name": "Armandas Bancevičius",
@@ -48,22 +16,6 @@
    "stl": 1,
    "blk": 1,
    "gs": 8.4
-  },
-  {
-   "id": "vince-buzelis",
-   "name": "Vince Buzelis",
-   "team": "South Dakota",
-   "date": "2026-12-08",
-   "opp": "Montana Grizzlies",
-   "home": false,
-   "res": "W",
-   "score": "65-58",
-   "pts": 10,
-   "reb": 10,
-   "ast": 2,
-   "stl": 0,
-   "blk": 1,
-   "gs": 8.3
   },
   {
    "id": "justas-stonkus",
@@ -82,20 +34,52 @@
    "gs": 8.3
   },
   {
-   "id": "regimantas-ciunys",
-   "name": "Regimantas Ciunys",
-   "team": "UMBC",
-   "date": "2026-12-08",
-   "opp": "Bucknell Bison",
+   "id": "paulius-narvilas",
+   "name": "Paulius Narvilas",
+   "team": "VMI Keydets",
+   "date": "2026-12-10",
+   "opp": "Bluefield Ramblin' Rams",
    "home": true,
-   "res": "L",
-   "score": "49-51",
-   "pts": 0,
-   "reb": 7,
+   "res": "W",
+   "score": "89-46",
+   "pts": 4,
+   "reb": 13,
+   "ast": 0,
+   "stl": 0,
+   "blk": 0,
+   "gs": 7.3
+  },
+  {
+   "id": "dominykas-daubaris",
+   "name": "Dominykas Daubaris",
+   "team": "California",
+   "date": "2026-12-10",
+   "opp": "SE Louisiana Lions",
+   "home": true,
+   "res": "W",
+   "score": "77-62",
+   "pts": 4,
+   "reb": 1,
    "ast": 1,
-   "stl": 2,
+   "stl": 1,
    "blk": 2,
-   "gs": 6.1
+   "gs": 6.6
+  },
+  {
+   "id": "nojus-indrusaitis",
+   "name": "Nojus Indrušaitis",
+   "team": "California",
+   "date": "2026-12-10",
+   "opp": "SE Louisiana Lions",
+   "home": true,
+   "res": "W",
+   "score": "77-62",
+   "pts": 11,
+   "reb": 2,
+   "ast": 3,
+   "stl": 0,
+   "blk": 0,
+   "gs": 5.1
   },
   {
    "id": "nikas-stuknys",
@@ -114,20 +98,20 @@
    "gs": 3.1
   },
   {
-   "id": "gabrielius-jokubauskas",
-   "name": "Gabrielius Jokubauskas",
-   "team": "Northern Kentucky",
-   "date": "2026-12-08",
-   "opp": "Defiance Yellow Jackets",
-   "home": true,
+   "id": "dominykas-pleta",
+   "name": "Dominykas Pleta",
+   "team": "Iowa State",
+   "date": "2026-12-10",
+   "opp": "Iowa Hawkeyes",
+   "home": false,
    "res": "W",
-   "score": "97-54",
-   "pts": 10,
-   "reb": 3,
+   "score": "73-61",
+   "pts": 3,
+   "reb": 2,
    "ast": 0,
-   "stl": 0,
+   "stl": 2,
    "blk": 0,
-   "gs": 2.7
+   "gs": 2.1
   },
   {
    "id": "gediminas-alisas",
@@ -160,6 +144,22 @@
    "stl": 0,
    "blk": 0,
    "gs": 0.3
+  },
+  {
+   "id": "mantas-juzenas",
+   "name": "Mantas Juzėnas",
+   "team": "Saint Mary's",
+   "date": "2026-12-09",
+   "opp": "New Mexico State Aggies",
+   "home": true,
+   "res": "W",
+   "score": "77-73",
+   "pts": 2,
+   "reb": 7,
+   "ast": 2,
+   "stl": 1,
+   "blk": 0,
+   "gs": -1.5
   }
  ]
 }

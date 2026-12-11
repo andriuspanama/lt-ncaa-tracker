@@ -262,5 +262,27 @@
   "tpa": 2,
   "ftm": 0,
   "fta": 0
+ },
+ {
+  "event_id": "401926205",
+  "date": "2026-12-10",
+  "opponent": "Bluefield Ramblin' Rams",
+  "home": true,
+  "result": "W",
+  "score": "89-46",
+  "min": 17,
+  "pts": 4,
+  "reb": 13,
+  "ast": 0,
+  "stl": 0,
+  "blk": 0,
+  "to": 1,
+  "pf": 2,
+  "fgm": 2,
+  "fga": 2,
+  "tpm": 0,
+  "tpa": 0,
+  "ftm": 0,
+  "fta": 2
  }
 ]

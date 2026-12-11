@@ -4295,9 +4295,9 @@
   "team": "VMI Keydets",
   "opponent": "Bluefield Ramblin' Rams",
   "home": true,
-  "state": "in",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "89",
+  "against": "46",
   "opp_rank": null
  },
  {
@@ -4306,9 +4306,9 @@
   "team": "Iowa State",
   "opponent": "Iowa Hawkeyes",
   "home": false,
-  "state": "pre",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "73",
+  "against": "61",
   "opp_rank": null
  },
  {
@@ -4317,9 +4317,9 @@
   "team": "California",
   "opponent": "SE Louisiana Lions",
   "home": true,
-  "state": "pre",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "77",
+  "against": "62",
   "opp_rank": null
  },
  {

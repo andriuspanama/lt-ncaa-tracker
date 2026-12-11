@@ -196,5 +196,27 @@
   "tpa": 8,
   "ftm": 1,
   "fta": 1
+ },
+ {
+  "event_id": "401918060",
+  "date": "2026-12-10",
+  "opponent": "SE Louisiana Lions",
+  "home": true,
+  "result": "W",
+  "score": "77-62",
+  "min": 32,
+  "pts": 11,
+  "reb": 2,
+  "ast": 3,
+  "stl": 0,
+  "blk": 0,
+  "to": 2,
+  "pf": 3,
+  "fgm": 4,
+  "fga": 10,
+  "tpm": 2,
+  "tpa": 7,
+  "ftm": 1,
+  "fta": 2
  }
 ]
