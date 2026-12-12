@@ -339,7 +339,7 @@
    "new": []
   },
   "gediminas-alisas": {
-   "gp": 10,
+   "gp": 11,
    "records": {
     "pts": {
      "v": 18,
@@ -440,7 +440,7 @@
    "new": []
   },
   "alex-bieliauskas": {
-   "gp": 9,
+   "gp": 10,
    "records": {
     "pts": {
      "v": 25,
@@ -465,17 +465,17 @@
     },
     "stl": {
      "v": 1,
-     "date": "2026-11-18",
-     "eid": "401921141",
-     "opp": "Elon Phoenix",
+     "date": "2026-12-12",
+     "eid": "401920757",
+     "opp": "Youngstown State Penguins",
      "home": true
     },
     "blk": {
      "v": 2,
-     "date": "2026-12-01",
-     "eid": "401918962",
-     "opp": "NC State Wolfpack",
-     "home": false
+     "date": "2026-12-12",
+     "eid": "401920757",
+     "opp": "Youngstown State Penguins",
+     "home": true
     },
     "tpm": {
      "v": 3,
@@ -488,7 +488,8 @@
    "counts": {
     "dd": 3,
     "p20": 2,
-    "t3": 3
+    "t3": 3,
+    "ft": 1
    },
    "new": []
   },

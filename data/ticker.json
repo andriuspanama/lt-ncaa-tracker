@@ -66,6 +66,22 @@
    "gs": 16.9
   },
   {
+   "id": "alex-bieliauskas",
+   "name": "Alex Bieliauskas",
+   "team": "South Carolina",
+   "date": "2026-12-12",
+   "opp": "Youngstown State Penguins",
+   "home": true,
+   "res": "W",
+   "score": "76-67",
+   "pts": 15,
+   "reb": 7,
+   "ast": 2,
+   "stl": 1,
+   "blk": 2,
+   "gs": 16.5
+  },
+  {
    "id": "dovydas-butka",
    "name": "Dovydas Butka",
    "team": "Boise State",
@@ -98,6 +114,22 @@
    "gs": 9.2
   },
   {
+   "id": "gediminas-alisas",
+   "name": "Gediminas Alisas",
+   "team": "Stephen F. Austin",
+   "date": "2026-12-12",
+   "opp": "Louisiana Tech Bulldogs",
+   "home": false,
+   "res": "L",
+   "score": "61-64",
+   "pts": 12,
+   "reb": 3,
+   "ast": 2,
+   "stl": 0,
+   "blk": 0,
+   "gs": 8.6
+  },
+  {
    "id": "paulius-narvilas",
    "name": "Paulius Narvilas",
    "team": "VMI Keydets",
@@ -128,38 +160,6 @@
    "stl": 1,
    "blk": 2,
    "gs": 6.6
-  },
-  {
-   "id": "matas-deniusas",
-   "name": "Matas Deniušas",
-   "team": "Rhode Island",
-   "date": "2026-12-12",
-   "opp": "Tulane Green Wave",
-   "home": false,
-   "res": "L",
-   "score": "65-79",
-   "pts": 8,
-   "reb": 6,
-   "ast": 1,
-   "stl": 2,
-   "blk": 0,
-   "gs": 6.2
-  },
-  {
-   "id": "nojus-indrusaitis",
-   "name": "Nojus Indrušaitis",
-   "team": "California",
-   "date": "2026-12-10",
-   "opp": "SE Louisiana Lions",
-   "home": true,
-   "res": "W",
-   "score": "77-62",
-   "pts": 11,
-   "reb": 2,
-   "ast": 3,
-   "stl": 0,
-   "blk": 0,
-   "gs": 5.1
   }
  ]
 }

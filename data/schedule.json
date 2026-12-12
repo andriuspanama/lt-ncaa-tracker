@@ -4504,9 +4504,9 @@
   "team": "South Carolina",
   "opponent": "Youngstown State Penguins",
   "home": true,
-  "state": "in",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "76",
+  "against": "67",
   "opp_rank": null
  },
  {
@@ -4515,9 +4515,9 @@
   "team": "Stephen F. Austin",
   "opponent": "Louisiana Tech Bulldogs",
   "home": false,
-  "state": "in",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "61",
+  "against": "64",
   "opp_rank": null
  },
  {
@@ -4527,8 +4527,8 @@
   "opponent": "Cal State Fullerton Titans",
   "home": true,
   "state": "in",
-  "for": "63",
-  "against": "29",
+  "for": null,
+  "against": null,
   "opp_rank": null
  },
  {
@@ -4581,7 +4581,7 @@
   "team": "Texas",
   "opponent": "Miami Hurricanes",
   "home": true,
-  "state": "pre",
+  "state": "in",
   "for": null,
   "against": null,
   "opp_rank": 16
@@ -4592,7 +4592,7 @@
   "team": "FIU",
   "opponent": "Xavier Musketeers",
   "home": false,
-  "state": "pre",
+  "state": "in",
   "for": null,
   "against": null,
   "opp_rank": null

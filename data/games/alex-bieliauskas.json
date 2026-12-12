@@ -196,5 +196,27 @@
   "tpa": 4,
   "ftm": 0,
   "fta": 0
+ },
+ {
+  "event_id": "401920757",
+  "date": "2026-12-12",
+  "opponent": "Youngstown State Penguins",
+  "home": true,
+  "result": "W",
+  "score": "76-67",
+  "min": 25,
+  "pts": 15,
+  "reb": 7,
+  "ast": 2,
+  "stl": 1,
+  "blk": 2,
+  "to": 1,
+  "pf": 2,
+  "fgm": 4,
+  "fga": 8,
+  "tpm": 1,
+  "tpa": 3,
+  "ftm": 6,
+  "fta": 6
  }
 ]
