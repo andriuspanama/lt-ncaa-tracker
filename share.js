@@ -165,7 +165,7 @@
     if(logo){c.drawImage(logo,lx,ty-30,44,44);lx+=58}
     text(c,p.team,lx,ty,28,INK,'600','left',470,FS);
     text(c,d.line||'',64,ty+44,21,MUTE,'500','left',520,FS);
-    if(d.dd){round(c,64,ty+78,238,40,20,rgba(accent,.22));text(c,'DOUBLE-DOUBLE',183,ty+105,17,INK,'700','center',null,F,3)}
+    if(d.dd||d.td){round(c,64,ty+78,238,40,20,rgba(accent,.22));text(c,d.td?'TRIPLE-DOUBLE':'DOUBLE-DOUBLE',183,ty+105,17,INK,'700','center',null,F,3)}
     /* trys išsiskyrę rodikliai */
     const tl=(d.tiles||[]).slice(0,3),n=Math.max(tl.length,1),gap=18,tw=(W-128-(n-1)*gap)/n,ty2=1090;
     tl.forEach((t,i)=>{const x=64+i*(tw+gap);round(c,x,ty2,tw,196,28,'rgba(255,255,255,.07)');c.strokeStyle='rgba(255,255,255,.12)';c.lineWidth=1.5;c.beginPath();c.roundRect(x,ty2,tw,196,28);c.stroke();

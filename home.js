@@ -21,7 +21,7 @@ const short=n=>{const w=String(n).split(' ');return w.length>1?w[0][0]+'. '+w.sl
 function resCard(r){
   const m=media(r.eid),win=r.result==='W',fo=r.for,ag=r.against,has=fo!=null&&ag!=null;
   const chips=r.pl.map(p=>{const pp=S.byId[p.id]||{id:p.id,name:p.name,team:r.team};
-    return `<a class="pch" style="--tc:${teamColor(r.team)}" href="players/${esc(p.id)}.html">${avatar(pp,'sm')}<b>${esc(short(p.name))}</b>${[p.pts,p.reb,p.ast].filter(v=>v>=10).length>1?'<em>DD</em>':''}<span class="pln"><b>${p.pts}</b> tšk · <b>${p.reb}</b> atk · <b>${p.ast}</b> perd</span></a>`}).join('');
+    return `<a class="pch" style="--tc:${teamColor(r.team)}" href="players/${esc(p.id)}.html">${avatar(pp,'sm')}<b>${esc(short(p.name))}</b>${[p.pts,p.reb,p.ast,p.stl,p.blk].filter(v=>v>=10).length>=3?'<em>TD</em>':[p.pts,p.reb,p.ast,p.stl,p.blk].filter(v=>v>=10).length===2?'<em>DD</em>':''}<span class="pln"><b>${p.pts}</b> tšk · <b>${p.reb}</b> atk · <b>${p.ast}</b> perd</span></a>`}).join('');
   const tab=(k,ic,l)=>`<button type="button" class="gt mv" data-k="${k}">${ic}<span class="short">${l}</span></button>`;
   return `<article class="gc ${win?'W':'L'}" data-e="${esc(r.eid)}">
    <div class="gc-b"><div class="gc-t"><span class="gc-n">${teamLogo(r.team,'tl')}<b>${esc(r.team)}</b>${confChip(r.team)}</span><span class="gc-s${win?' w':''}">${has?esc(fo):sc(r)}</span></div>
@@ -60,7 +60,9 @@ function topStats(g){
   return c.sort((a,b)=>b.w-a.w).slice(0,3);
 }
 const statLine=t=>t.map(x=>`${x.v} ${x.u}`).join(' · ');
-const isDD=g=>['pts','reb','ast','stl','blk'].filter(k=>g[k]>=10).length>=2;
+const ddN=g=>['pts','reb','ast','stl','blk'].filter(k=>g[k]>=10).length;
+const isDD=g=>ddN(g)>=2;
+const ddLabel=g=>ddN(g)>=3?'TRIPLE-DOUBLE':ddN(g)===2?'DOUBLE-DOUBLE':'';
 const headUrl=p=>p.espn_id?`https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/${p.espn_id}.png`:((window.PHOTOS[p.id]&&window.PHOTOS[p.id].url)||p.photo||'').replace('width=100&height=100','width=500&height=500');
 
 /* ---- nuotraukos tinkamumas (euristika pagal parašą ir dydį; ESPN neleidžia „pamatyti“, ar kadras iš arti) ---- */
@@ -104,7 +106,7 @@ function posterHero(best){
   const g=best.g,p=best.p,tiles=topStats(g),sur=p.name.split(' ').slice(-1)[0].toUpperCase(),hu=headUrl(p),ini=p.name.split(' ').map(w=>w[0]).slice(0,2).join('');
   return `<a class="hph-link poster" href="players/${esc(p.id)}.html" style="--tc:${teamColor(p.team)}"><div class="pbg"><span class="pbig">${esc(sur)}</span></div>
    <div class="hph-img">${hu?`<img class="pimg" src="${esc(hu)}" alt="" referrerpolicy="no-referrer" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'pini',textContent:'${esc(ini)}'}))">`:`<span class="pini">${esc(ini)}</span>`}</div>
-   <div class="hph-txt"><div class="kick">VAKARO ŽAIDĖJAS · ${esc(fm(S.day))}${isDD(g)?' <i class="ddtag">DOUBLE-DOUBLE</i>':''}</div><h2>${esc(p.name)}</h2><div class="hm">${meta(best)}</div>
+   <div class="hph-txt"><div class="kick">VAKARO ŽAIDĖJAS · ${esc(fm(S.day))}${isDD(g)?' <i class="ddtag">'+ddLabel(g)+'</i>':''}</div><h2>${esc(p.name)}</h2><div class="hm">${meta(best)}</div>
    <div class="pst">${tiles.map(t=>`<div class="pt3"><b>${esc(t.v)}</b><span>${esc(t.u)}</span></div>`).join('')}</div></div></a>${shareBtn}`;
 }
 function heroHTML(rows){
@@ -117,7 +119,7 @@ function heroHTML(rows){
   const ph=pickPhoto(best);
   if(!ph)return posterHero(best);
   return `<a class="hph-link" href="players/${esc(best.p.id)}.html" style="--tc:${teamColor(best.p.team)}"><div class="hph-img"><img class="gp" src="${esc(ph.url)}" alt="${esc(ph.caption||best.p.name)}" referrerpolicy="no-referrer" onerror="this.closest('.hph').classList.add('nophoto');this.remove()"></div>
-   <div class="hph-shade"></div><div class="hph-txt"><div class="kick">VAKARO ŽAIDĖJAS · ${esc(fm(S.day))}${isDD(g)?' <i class="ddtag">DOUBLE-DOUBLE</i>':''}</div><h2>${esc(best.p.name)}</h2>
+   <div class="hph-shade"></div><div class="hph-txt"><div class="kick">VAKARO ŽAIDĖJAS · ${esc(fm(S.day))}${isDD(g)?' <i class="ddtag">'+ddLabel(g)+'</i>':''}</div><h2>${esc(best.p.name)}</h2>
    <div class="hl2">${esc(statLine(topStats(g)))}</div><div class="hm">${meta(best)}</div></div></a>
    <figcaption>${esc((ph.caption||'').slice(0,110))}${ph.credit?` · Foto: ${esc(ph.credit)}`:' · ESPN'}${ph.kind==='other'?' · archyvinė':''}</figcaption>${shareBtn}`;
 }
@@ -164,7 +166,7 @@ function go(day){S.day=day;S.week=monday(day);drawWeek();drawDay()}
   S.players.forEach((p,i)=>(files[i]||[]).forEach(g=>{
     if(!(g.min>0))return;S.evDate[g.event_id]=g.date;S.rows.push({p,g,eid:g.event_id,gs:GS(g)});
     const k=g.event_id+'|'+p.team;map[k]=map[k]||{eid:g.event_id,date:g.date,team:p.team,opp:g.opponent,home:g.home,result:g.result,score:g.score,rank:rank[k],for:(fa[k]||[])[0],against:(fa[k]||[])[1],pl:[]};
-    map[k].pl.push({id:p.id,name:p.name,pts:g.pts,reb:g.reb,ast:g.ast,min:g.min})}));
+    map[k].pl.push({id:p.id,name:p.name,pts:g.pts,reb:g.reb,ast:g.ast,stl:g.stl,blk:g.blk,min:g.min})}));
   S.res=Object.values(map).sort((a,b)=>b.date.localeCompare(a.date));
   /* pradinė diena: naujausia su rezultatais; jei nėra – artimiausia suplanuota */
   const dates=S.res.map(r=>r.date).sort(),first=dates.at(-1)||usDate((S.sched[0]||{}).date||new Date().toISOString())||new Date().toISOString().slice(0,10);
