@@ -1,9 +1,9 @@
 {
  "updated": "2026-12-12",
- "newest": "2026-12-11",
+ "newest": "2026-12-12",
  "players": {
   "motiejus-krivas": {
-   "gp": 10,
+   "gp": 11,
    "records": {
     "pts": {
      "v": 31,
@@ -20,10 +20,10 @@
      "home": true
     },
     "ast": {
-     "v": 5,
-     "date": "2026-11-23",
-     "eid": "401909743",
-     "opp": "Colorado State Rams",
+     "v": 10,
+     "date": "2026-12-12",
+     "eid": "401909746",
+     "opp": "Tennessee Tech Golden Eagles",
      "home": true
     },
     "stl": {
@@ -49,15 +49,25 @@
     }
    },
    "counts": {
-    "dd": 5,
-    "p20": 4,
+    "dd": 6,
+    "td": 1,
+    "p20": 5,
     "p30": 2,
-    "b3": 5
+    "b3": 5,
+    "ft": 1
    },
-   "new": []
+   "new": [
+    {
+     "stat": "ast",
+     "v": 10,
+     "prev": 5,
+     "date": "2026-12-12",
+     "opp": "Tennessee Tech Golden Eagles"
+    }
+   ]
   },
   "ugnius-jarusevicius": {
-   "gp": 6,
+   "gp": 7,
    "records": {
     "pts": {
      "v": 4,
@@ -75,10 +85,10 @@
     },
     "ast": {
      "v": 1,
-     "date": "2026-11-02",
-     "eid": "401909738",
-     "opp": "UCLA Bruins",
-     "home": false
+     "date": "2026-12-12",
+     "eid": "401909746",
+     "opp": "Tennessee Tech Golden Eagles",
+     "home": true
     },
     "stl": {
      "v": 2,
@@ -525,7 +535,7 @@
    "new": []
   },
   "matas-buteliauskas": {
-   "gp": 9,
+   "gp": 10,
    "records": {
     "pts": {
      "v": 14,
@@ -564,9 +574,9 @@
     },
     "tpm": {
      "v": 2,
-     "date": "2026-11-23",
-     "eid": "401911025",
-     "opp": "RIT Tigers",
+     "date": "2026-12-12",
+     "eid": "401911048",
+     "opp": "Purdue Fort Wayne Mastodons",
      "home": true
     }
    },
@@ -574,7 +584,7 @@
    "new": []
   },
   "dovydas-butka": {
-   "gp": 10,
+   "gp": 11,
    "records": {
     "pts": {
      "v": 22,
@@ -648,7 +658,7 @@
    "new": []
   },
   "vince-buzelis": {
-   "gp": 14,
+   "gp": 15,
    "records": {
     "pts": {
      "v": 26,
@@ -750,7 +760,7 @@
    "new": []
   },
   "nedas-raupelis": {
-   "gp": 10,
+   "gp": 11,
    "records": {
     "pts": {
      "v": 11,
@@ -791,18 +801,10 @@
    "counts": {
     "b3": 1
    },
-   "new": [
-    {
-     "stat": "blk",
-     "v": 3,
-     "prev": 2,
-     "date": "2026-12-05",
-     "opp": "Providence Friars"
-    }
-   ]
+   "new": []
   },
   "regimantas-ciunys": {
-   "gp": 9,
+   "gp": 10,
    "records": {
     "pts": {
      "v": 11,
@@ -896,7 +898,7 @@
    "new": []
   },
   "matas-deniusas": {
-   "gp": 9,
+   "gp": 10,
    "records": {
     "pts": {
      "v": 21,
@@ -921,10 +923,10 @@
     },
     "stl": {
      "v": 2,
-     "date": "2026-12-01",
-     "eid": "401911313",
-     "opp": "Brown Bears",
-     "home": true
+     "date": "2026-12-12",
+     "eid": "401919011",
+     "opp": "Tulane Green Wave",
+     "home": false
     },
     "blk": {
      "v": 1,
@@ -1171,14 +1173,14 @@
    "new": []
   },
   "augustinas-kiudulas": {
-   "gp": 10,
+   "gp": 11,
    "records": {
     "pts": {
-     "v": 16,
-     "date": "2026-11-20",
-     "eid": "401920922",
-     "opp": "Mount St. Mary's Mountaineers",
-     "home": false
+     "v": 18,
+     "date": "2026-12-12",
+     "eid": "401911050",
+     "opp": "Toledo Rockets",
+     "home": true
     },
     "reb": {
      "v": 9,
@@ -1219,7 +1221,15 @@
    "counts": {
     "t3": 2
    },
-   "new": []
+   "new": [
+    {
+     "stat": "pts",
+     "v": 18,
+     "prev": 16,
+     "date": "2026-12-12",
+     "opp": "Toledo Rockets"
+    }
+   ]
   },
   "mantas-kocanas": {
    "gp": 8,
@@ -1308,13 +1318,13 @@
    "new": []
   },
   "kajus-kublickas": {
-   "gp": 13,
+   "gp": 14,
    "records": {
     "pts": {
-     "v": 16,
-     "date": "2026-11-10",
-     "eid": "401924952",
-     "opp": "Houston Christian Huskies",
+     "v": 20,
+     "date": "2026-12-12",
+     "eid": "401922227",
+     "opp": "North Florida Ospreys",
      "home": true
     },
     "reb": {
@@ -1347,17 +1357,26 @@
     },
     "tpm": {
      "v": 3,
-     "date": "2026-11-18",
-     "eid": "401926064",
-     "opp": "Nebraska Cornhuskers",
-     "home": false
+     "date": "2026-12-12",
+     "eid": "401922227",
+     "opp": "North Florida Ospreys",
+     "home": true
     }
    },
    "counts": {
-    "t3": 1,
+    "p20": 1,
+    "t3": 2,
     "ft": 1
    },
-   "new": []
+   "new": [
+    {
+     "stat": "pts",
+     "v": 20,
+     "prev": 16,
+     "date": "2026-12-12",
+     "opp": "North Florida Ospreys"
+    }
+   ]
   },
   "mantas-laurencikas": {
    "gp": 4,
@@ -1859,7 +1878,7 @@
    "new": []
   },
   "mykolas-ivanauskas": {
-   "gp": 8,
+   "gp": 9,
    "records": {
     "pts": {
      "v": 12,

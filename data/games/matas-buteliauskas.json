@@ -196,5 +196,27 @@
   "tpa": 6,
   "ftm": 0,
   "fta": 0
+ },
+ {
+  "event_id": "401911048",
+  "date": "2026-12-12",
+  "opponent": "Purdue Fort Wayne Mastodons",
+  "home": true,
+  "result": "W",
+  "score": "73-45",
+  "min": 20,
+  "pts": 8,
+  "reb": 1,
+  "ast": 0,
+  "stl": 0,
+  "blk": 0,
+  "to": 0,
+  "pf": 1,
+  "fgm": 3,
+  "fga": 7,
+  "tpm": 2,
+  "tpa": 6,
+  "ftm": 0,
+  "fta": 0
  }
 ]

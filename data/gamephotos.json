@@ -230,6 +230,17 @@
     "link": "http://www.espn.com/ncb/recap?gameId=401906871",
     "player": "matas-vokietaitis"
    }
+  ],
+  "401909746": [
+   {
+    "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1212/30d8822c-4376-430c-9fd1-8652630cee11/30d8822c-4376-430c-9fd1-8652630cee11.jpg",
+    "caption": "Maksim Brnović cleans up missed alley-oop for Arizona    Maksim Brnović cleans up missed alley-oop for Arizona",
+    "credit": null,
+    "w": 576,
+    "h": 324,
+    "link": "http://www.espn.com/ncb/recap?gameId=401909746",
+    "player": "motiejus-krivas"
+   }
   ]
  },
  "checked": {
@@ -523,7 +534,15 @@
   "401926205": "2026-12-12",
   "401918060": "2026-12-12",
   "401909778": "2026-12-12",
-  "401925928": "2026-12-12"
+  "401925928": "2026-12-12",
+  "401909746": "2026-12-12",
+  "401911048": "2026-12-12",
+  "401925101": "2026-12-12",
+  "401922227": "2026-12-12",
+  "401919011": "2026-12-12",
+  "401921091": "2026-12-12",
+  "401911050": "2026-12-12",
+  "401920918": "2026-12-12"
  },
  "videos": {
   "401920692": [
@@ -1137,6 +1156,13 @@
     "player": "matas-vokietaitis",
     "headline": "No. 3 Texas beats Jackson State 83-41 behind Matas Vokietaitis’ 17 points",
     "link": "http://www.espn.com/ncb/recap?gameId=401906871"
+   }
+  ],
+  "401909746": [
+   {
+    "player": "motiejus-krivas",
+    "headline": "Holt scores 40 points, Krivas adds a triple-double and No. 13 Arizona beats Tennessee Tech 132-101",
+    "link": "http://www.espn.com/ncb/recap?gameId=401909746"
    }
   ]
  }

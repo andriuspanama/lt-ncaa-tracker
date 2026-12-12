@@ -174,5 +174,27 @@
   "tpa": 0,
   "ftm": 0,
   "fta": 0
+ },
+ {
+  "event_id": "401920918",
+  "date": "2026-12-12",
+  "opponent": "Lindenwood Lions",
+  "home": false,
+  "result": "L",
+  "score": "61-67",
+  "min": 12,
+  "pts": 0,
+  "reb": 1,
+  "ast": 0,
+  "stl": 0,
+  "blk": 0,
+  "to": 2,
+  "pf": 2,
+  "fgm": 0,
+  "fga": 2,
+  "tpm": 0,
+  "tpa": 0,
+  "ftm": 0,
+  "fta": 0
  }
 ]

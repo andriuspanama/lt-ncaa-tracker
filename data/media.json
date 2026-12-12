@@ -864,7 +864,37 @@
     "ch": "Big Ten Men's Basketball",
     "auto": true
    }
+  },
+  "401920918": {
+   "hl": {
+    "kind": "espn",
+    "title": "Northern Illinois Huskies vs. Lindenwood Lions: Game Highlights",
+    "thumb": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1212/2bb479fd-d609-4572-b8c5-faa055319597/2bb479fd-d609-4572-b8c5-faa055319597.jpg",
+    "src": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1212/2bb479fd-d609-4572-b8c5-faa055319597/2bb479fd-d609-4572-b8c5-faa055319597.mp4",
+    "link": "https://www.espn.com/video/clip/_/id/50763578/game-highlights",
+    "dur": 82
+   }
+  },
+  "401919011": {
+   "hl": {
+    "kind": "espn",
+    "title": "Rhode Island Rams vs. Tulane Green Wave: Game Highlights",
+    "thumb": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1212/e1554812-9de7-40e5-830a-229c0b3a81b9/e1554812-9de7-40e5-830a-229c0b3a81b9.jpg",
+    "src": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1212/e1554812-9de7-40e5-830a-229c0b3a81b9/e1554812-9de7-40e5-830a-229c0b3a81b9.mp4",
+    "link": "https://www.espn.com/video/clip/_/id/50763579/game-highlights",
+    "dur": 84
+   }
+  },
+  "401911050": {
+   "hl": {
+    "kind": "espn",
+    "title": "Toledo Rockets vs. Western Michigan Broncos: Game Highlights",
+    "thumb": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1212/35ec613a-f46a-48bf-b796-e7cddaa24ee7/35ec613a-f46a-48bf-b796-e7cddaa24ee7.jpg",
+    "src": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1212/35ec613a-f46a-48bf-b796-e7cddaa24ee7/35ec613a-f46a-48bf-b796-e7cddaa24ee7.mp4",
+    "link": "https://www.espn.com/video/clip/_/id/50763491/game-highlights",
+    "dur": 82
+   }
   }
  },
- "updated": "2026-12-12T19:46:12+00:00"
+ "updated": "2026-12-12T21:44:20+00:00"
 }

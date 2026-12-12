@@ -4350,9 +4350,9 @@
   "team": "Campbell",
   "opponent": "Gardner-Webb Runnin' Bulldogs",
   "home": false,
-  "state": "in",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "75",
+  "against": "71",
   "opp_rank": null
  },
  {
@@ -4361,9 +4361,9 @@
   "team": "Dartmouth Big Green",
   "opponent": "New Hampshire Wildcats",
   "home": false,
-  "state": "in",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "87",
+  "against": "75",
   "opp_rank": null
  },
  {
@@ -4372,9 +4372,9 @@
   "team": "UMBC",
   "opponent": "Wagner Seahawks",
   "home": false,
-  "state": "in",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "51",
+  "against": "62",
   "opp_rank": null
  },
  {
@@ -4383,9 +4383,9 @@
   "team": "Buffalo",
   "opponent": "Purdue Fort Wayne Mastodons",
   "home": true,
-  "state": "in",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "73",
+  "against": "45",
   "opp_rank": null
  },
  {
@@ -4394,9 +4394,9 @@
   "team": "Longwood",
   "opponent": "Delaware State Hornets",
   "home": false,
-  "state": "in",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "80",
+  "against": "91",
   "opp_rank": null
  },
  {
@@ -4405,9 +4405,9 @@
   "team": "Northern Illinois Huskies",
   "opponent": "Lindenwood Lions",
   "home": false,
-  "state": "in",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "61",
+  "against": "67",
   "opp_rank": null
  },
  {
@@ -4416,9 +4416,9 @@
   "team": "Quinnipiac",
   "opponent": "Hofstra Pride",
   "home": true,
-  "state": "in",
-  "for": "31",
-  "against": "22",
+  "state": "post",
+  "for": "66",
+  "against": "63",
   "opp_rank": null
  },
  {
@@ -4427,9 +4427,9 @@
   "team": "Rhode Island",
   "opponent": "Tulane Green Wave",
   "home": false,
-  "state": "in",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "65",
+  "against": "79",
   "opp_rank": null
  },
  {
@@ -4438,9 +4438,9 @@
   "team": "South Dakota",
   "opponent": "North Florida Ospreys",
   "home": true,
-  "state": "in",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "82",
+  "against": "89",
   "opp_rank": null
  },
  {
@@ -4449,9 +4449,9 @@
   "team": "Western Michigan",
   "opponent": "Toledo Rockets",
   "home": true,
-  "state": "in",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "75",
+  "against": "66",
   "opp_rank": null
  },
  {
@@ -4460,9 +4460,9 @@
   "team": "Arizona Wildcats",
   "opponent": "Tennessee Tech Golden Eagles",
   "home": true,
-  "state": "in",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "132",
+  "against": "101",
   "opp_rank": null
  },
  {
@@ -4471,9 +4471,9 @@
   "team": "Boise State",
   "opponent": "Texas A&M-Corpus Christi Islanders",
   "home": true,
-  "state": "in",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "94",
+  "against": "62",
   "opp_rank": null
  },
  {
@@ -4482,18 +4482,18 @@
   "team": "California",
   "opponent": "UC Riverside Highlanders",
   "home": true,
-  "state": "pre",
+  "state": "in",
   "for": null,
   "against": null,
   "opp_rank": null
  },
  {
   "event_id": "401929415",
-  "date": "2026-12-12T20:00Z",
+  "date": "2026-12-12T20:25Z",
   "team": "Georgia State",
   "opponent": "Texas Southern Tigers",
   "home": true,
-  "state": "pre",
+  "state": "in",
   "for": null,
   "against": null,
   "opp_rank": null
@@ -4504,7 +4504,7 @@
   "team": "South Carolina",
   "opponent": "Youngstown State Penguins",
   "home": true,
-  "state": "pre",
+  "state": "in",
   "for": null,
   "against": null,
   "opp_rank": null
@@ -4515,7 +4515,7 @@
   "team": "Stephen F. Austin",
   "opponent": "Louisiana Tech Bulldogs",
   "home": false,
-  "state": "pre",
+  "state": "in",
   "for": null,
   "against": null,
   "opp_rank": null
@@ -4526,7 +4526,7 @@
   "team": "BYU",
   "opponent": "Cal State Fullerton Titans",
   "home": true,
-  "state": "pre",
+  "state": "in",
   "for": null,
   "against": null,
   "opp_rank": null
@@ -4537,7 +4537,7 @@
   "team": "Clemson Tigers",
   "opponent": "TCU Horned Frogs",
   "home": false,
-  "state": "pre",
+  "state": "in",
   "for": null,
   "against": null,
   "opp_rank": null
@@ -4548,7 +4548,7 @@
   "team": "Kansas City",
   "opponent": "Southeast Missouri State Redhawks",
   "home": false,
-  "state": "pre",
+  "state": "in",
   "for": null,
   "against": null,
   "opp_rank": null

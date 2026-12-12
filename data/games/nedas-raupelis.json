@@ -218,5 +218,27 @@
   "tpa": 0,
   "ftm": 0,
   "fta": 0
+ },
+ {
+  "event_id": "401919011",
+  "date": "2026-12-12",
+  "opponent": "Tulane Green Wave",
+  "home": false,
+  "result": "L",
+  "score": "65-79",
+  "min": 18,
+  "pts": 4,
+  "reb": 12,
+  "ast": 1,
+  "stl": 0,
+  "blk": 2,
+  "to": 1,
+  "pf": 4,
+  "fgm": 1,
+  "fga": 1,
+  "tpm": 0,
+  "tpa": 0,
+  "ftm": 2,
+  "fta": 2
  }
 ]

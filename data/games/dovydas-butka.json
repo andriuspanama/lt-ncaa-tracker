@@ -218,5 +218,27 @@
   "tpa": 6,
   "ftm": 7,
   "fta": 8
+ },
+ {
+  "event_id": "401925101",
+  "date": "2026-12-12",
+  "opponent": "Texas A&M-Corpus Christi Islanders",
+  "home": true,
+  "result": "W",
+  "score": "94-62",
+  "min": 25,
+  "pts": 17,
+  "reb": 3,
+  "ast": 2,
+  "stl": 0,
+  "blk": 1,
+  "to": 0,
+  "pf": 1,
+  "fgm": 8,
+  "fga": 12,
+  "tpm": 0,
+  "tpa": 1,
+  "ftm": 1,
+  "fta": 2
  }
 ]

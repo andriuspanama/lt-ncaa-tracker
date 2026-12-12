@@ -130,5 +130,27 @@
   "tpa": 0,
   "ftm": 2,
   "fta": 2
+ },
+ {
+  "event_id": "401909746",
+  "date": "2026-12-12",
+  "opponent": "Tennessee Tech Golden Eagles",
+  "home": true,
+  "result": "W",
+  "score": "132-101",
+  "min": 6,
+  "pts": 0,
+  "reb": 0,
+  "ast": 1,
+  "stl": 0,
+  "blk": 0,
+  "to": 0,
+  "pf": 1,
+  "fgm": 0,
+  "fga": 0,
+  "tpm": 0,
+  "tpa": 0,
+  "ftm": 0,
+  "fta": 0
  }
 ]
