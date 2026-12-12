@@ -7183,6 +7183,17 @@
   "opp_rank": null
  },
  {
+  "event_id": "401911856",
+  "date": "2027-01-12T00:00Z",
+  "team": "Mercer",
+  "opponent": "Samford Bulldogs",
+  "home": true,
+  "state": "pre",
+  "for": null,
+  "against": null,
+  "opp_rank": null
+ },
+ {
   "event_id": "401924999",
   "date": "2027-01-12T00:00Z",
   "team": "Stephen F. Austin",
@@ -7335,17 +7346,6 @@
   "for": null,
   "against": null,
   "opp_rank": 18
- },
- {
-  "event_id": "401911856",
-  "date": "2027-01-14T00:00Z",
-  "team": "Mercer",
-  "opponent": "Samford Bulldogs",
-  "home": true,
-  "state": "pre",
-  "for": null,
-  "against": null,
-  "opp_rank": null
  },
  {
   "event_id": "401927237",
