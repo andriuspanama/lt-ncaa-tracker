@@ -4339,9 +4339,9 @@
   "team": "Florida Gators",
   "opponent": "Georgia Tech Yellow Jackets",
   "home": true,
-  "state": "pre",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "92",
+  "against": "77",
   "opp_rank": null
  },
  {
@@ -4350,7 +4350,7 @@
   "team": "Campbell",
   "opponent": "Gardner-Webb Runnin' Bulldogs",
   "home": false,
-  "state": "pre",
+  "state": "in",
   "for": null,
   "against": null,
   "opp_rank": null
@@ -4361,7 +4361,7 @@
   "team": "Dartmouth Big Green",
   "opponent": "New Hampshire Wildcats",
   "home": false,
-  "state": "pre",
+  "state": "in",
   "for": null,
   "against": null,
   "opp_rank": null
@@ -4372,7 +4372,7 @@
   "team": "UMBC",
   "opponent": "Wagner Seahawks",
   "home": false,
-  "state": "pre",
+  "state": "in",
   "for": null,
   "against": null,
   "opp_rank": null
@@ -4383,7 +4383,7 @@
   "team": "Buffalo",
   "opponent": "Purdue Fort Wayne Mastodons",
   "home": true,
-  "state": "pre",
+  "state": "in",
   "for": null,
   "against": null,
   "opp_rank": null
@@ -4394,7 +4394,7 @@
   "team": "Longwood",
   "opponent": "Delaware State Hornets",
   "home": false,
-  "state": "pre",
+  "state": "in",
   "for": null,
   "against": null,
   "opp_rank": null
@@ -4405,7 +4405,7 @@
   "team": "Northern Illinois Huskies",
   "opponent": "Lindenwood Lions",
   "home": false,
-  "state": "pre",
+  "state": "in",
   "for": null,
   "against": null,
   "opp_rank": null
@@ -4416,9 +4416,9 @@
   "team": "Quinnipiac",
   "opponent": "Hofstra Pride",
   "home": true,
-  "state": "pre",
-  "for": null,
-  "against": null,
+  "state": "in",
+  "for": "31",
+  "against": "22",
   "opp_rank": null
  },
  {
@@ -4427,7 +4427,7 @@
   "team": "Rhode Island",
   "opponent": "Tulane Green Wave",
   "home": false,
-  "state": "pre",
+  "state": "in",
   "for": null,
   "against": null,
   "opp_rank": null
@@ -4438,7 +4438,7 @@
   "team": "South Dakota",
   "opponent": "North Florida Ospreys",
   "home": true,
-  "state": "pre",
+  "state": "in",
   "for": null,
   "against": null,
   "opp_rank": null
@@ -4449,7 +4449,7 @@
   "team": "Western Michigan",
   "opponent": "Toledo Rockets",
   "home": true,
-  "state": "pre",
+  "state": "in",
   "for": null,
   "against": null,
   "opp_rank": null
@@ -4460,7 +4460,7 @@
   "team": "Arizona Wildcats",
   "opponent": "Tennessee Tech Golden Eagles",
   "home": true,
-  "state": "pre",
+  "state": "in",
   "for": null,
   "against": null,
   "opp_rank": null
@@ -4471,7 +4471,7 @@
   "team": "Boise State",
   "opponent": "Texas A&M-Corpus Christi Islanders",
   "home": true,
-  "state": "pre",
+  "state": "in",
   "for": null,
   "against": null,
   "opp_rank": null
