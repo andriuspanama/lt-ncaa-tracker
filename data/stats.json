@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "week_range": [
   "2026-12-07",
   "2026-12-13"
@@ -198,22 +198,22 @@
     "ft_pct": 50.0
    },
    "gabrielius-jokubauskas": {
-    "gp": 1,
-    "min": 16,
+    "gp": 2,
+    "min": 23,
     "pts": 10,
     "reb": 3,
-    "ast": 0,
+    "ast": 2,
     "stl": 0,
     "blk": 0,
     "to": 1,
     "fgm": 3,
-    "fga": 10,
+    "fga": 12,
     "tpm": 2,
-    "tpa": 8,
+    "tpa": 10,
     "ftm": 2,
     "fta": 4,
-    "fg_pct": 30.0,
-    "tp_pct": 25.0,
+    "fg_pct": 25.0,
+    "tp_pct": 20.0,
     "ft_pct": 50.0
    },
    "mantas-juzenas": {
@@ -846,22 +846,22 @@
     "ft_pct": 66.7
    },
    "gabrielius-jokubauskas": {
-    "gp": 3,
-    "min": 39,
+    "gp": 4,
+    "min": 46,
     "pts": 19,
     "reb": 6,
-    "ast": 1,
+    "ast": 3,
     "stl": 0,
     "blk": 1,
     "to": 1,
     "fgm": 6,
-    "fga": 16,
+    "fga": 18,
     "tpm": 5,
-    "tpa": 13,
+    "tpa": 15,
     "ftm": 2,
     "fta": 4,
-    "fg_pct": 37.5,
-    "tp_pct": 38.5,
+    "fg_pct": 33.3,
+    "tp_pct": 33.3,
     "ft_pct": 50.0
    },
    "mantas-juzenas": {
@@ -1627,22 +1627,22 @@
     "ft_pct": null
    },
    "gabrielius-jokubauskas": {
-    "gp": 10,
-    "min": 149,
+    "gp": 11,
+    "min": 156,
     "pts": 37,
     "reb": 25,
-    "ast": 2,
+    "ast": 4,
     "stl": 2,
     "blk": 7,
     "to": 8,
     "fgm": 11,
-    "fga": 41,
+    "fga": 43,
     "tpm": 9,
-    "tpa": 34,
+    "tpa": 36,
     "ftm": 6,
     "fta": 8,
-    "fg_pct": 26.8,
-    "tp_pct": 26.5,
+    "fg_pct": 25.6,
+    "tp_pct": 25.0,
     "ft_pct": 75.0
    },
    "mantas-juzenas": {

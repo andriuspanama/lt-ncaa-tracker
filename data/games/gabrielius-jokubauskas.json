@@ -218,5 +218,27 @@
   "tpa": 8,
   "ftm": 2,
   "fta": 4
+ },
+ {
+  "event_id": "401925928",
+  "date": "2026-12-11",
+  "opponent": "South Carolina State Bulldogs",
+  "home": true,
+  "result": "W",
+  "score": "82-76",
+  "min": 7,
+  "pts": 0,
+  "reb": 0,
+  "ast": 2,
+  "stl": 0,
+  "blk": 0,
+  "to": 0,
+  "pf": 1,
+  "fgm": 0,
+  "fga": 2,
+  "tpm": 0,
+  "tpa": 2,
+  "ftm": 0,
+  "fta": 0
  }
 ]

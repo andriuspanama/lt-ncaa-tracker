@@ -4328,9 +4328,9 @@
   "team": "Northern Kentucky",
   "opponent": "South Carolina State Bulldogs",
   "home": true,
-  "state": "pre",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "82",
+  "against": "76",
   "opp_rank": null
  },
  {
@@ -7579,6 +7579,17 @@
   "opp_rank": null
  },
  {
+  "event_id": "401902335",
+  "date": "2027-01-16T18:00Z",
+  "team": "Florida Gators",
+  "opponent": "Alabama Crimson Tide",
+  "home": false,
+  "state": "pre",
+  "for": null,
+  "against": null,
+  "opp_rank": null
+ },
+ {
   "event_id": "401911991",
   "date": "2027-01-16T18:00Z",
   "team": "Georgia State",
@@ -7639,17 +7650,6 @@
   "team": "FIU",
   "opponent": "Missouri State Bears",
   "home": true,
-  "state": "pre",
-  "for": null,
-  "against": null,
-  "opp_rank": null
- },
- {
-  "event_id": "401902335",
-  "date": "2027-01-16T19:00Z",
-  "team": "Florida Gators",
-  "opponent": "Alabama Crimson Tide",
-  "home": false,
   "state": "pre",
   "for": null,
   "against": null,
@@ -8569,17 +8569,6 @@
   "opp_rank": null
  },
  {
-  "event_id": "401905635",
-  "date": "2027-01-23T23:00Z",
-  "team": "FIU",
-  "opponent": "Western Kentucky Hilltoppers",
-  "home": false,
-  "state": "pre",
-  "for": null,
-  "against": null,
-  "opp_rank": null
- },
- {
   "event_id": "401902356",
   "date": "2027-01-23T23:00Z",
   "team": "Texas",
@@ -8595,6 +8584,17 @@
   "date": "2027-01-23T23:00Z",
   "team": "UT Arlington",
   "opponent": "North Alabama Lions",
+  "home": false,
+  "state": "pre",
+  "for": null,
+  "against": null,
+  "opp_rank": null
+ },
+ {
+  "event_id": "401905635",
+  "date": "2027-01-24T00:00Z",
+  "team": "FIU",
+  "opponent": "Western Kentucky Hilltoppers",
   "home": false,
   "state": "pre",
   "for": null,
