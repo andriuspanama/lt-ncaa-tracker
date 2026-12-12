@@ -4482,9 +4482,9 @@
   "team": "California",
   "opponent": "UC Riverside Highlanders",
   "home": true,
-  "state": "in",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "90",
+  "against": "72",
   "opp_rank": null
  },
  {
@@ -4493,9 +4493,9 @@
   "team": "Georgia State",
   "opponent": "Texas Southern Tigers",
   "home": true,
-  "state": "in",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "85",
+  "against": "80",
   "opp_rank": null
  },
  {
@@ -4527,8 +4527,8 @@
   "opponent": "Cal State Fullerton Titans",
   "home": true,
   "state": "in",
-  "for": null,
-  "against": null,
+  "for": "63",
+  "against": "29",
   "opp_rank": null
  },
  {
@@ -4559,7 +4559,7 @@
   "team": "Portland State",
   "opponent": "George Fox Bruins",
   "home": true,
-  "state": "pre",
+  "state": "in",
   "for": null,
   "against": null,
   "opp_rank": null
@@ -4570,14 +4570,14 @@
   "team": "Utah Valley",
   "opponent": "Pacific Tigers",
   "home": false,
-  "state": "pre",
+  "state": "in",
   "for": null,
   "against": null,
   "opp_rank": null
  },
  {
   "event_id": "401906872",
-  "date": "2026-12-12T22:30Z",
+  "date": "2026-12-12T22:50Z",
   "team": "Texas",
   "opponent": "Miami Hurricanes",
   "home": true,

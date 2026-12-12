@@ -233,13 +233,24 @@
   ],
   "401909746": [
    {
-    "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1212/30d8822c-4376-430c-9fd1-8652630cee11/30d8822c-4376-430c-9fd1-8652630cee11.jpg",
-    "caption": "Maksim Brnović cleans up missed alley-oop for Arizona    Maksim Brnović cleans up missed alley-oop for Arizona",
+    "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1212/5c564e1b-f043-4ed1-9339-33590a1c5d66/5c564e1b-f043-4ed1-9339-33590a1c5d66.jpg",
+    "caption": "Tennessee Tech Golden Eagles vs. Arizona Wildcats: Game Highlight Tennessee Tech Golden Eagles vs. Arizona Wildcats: Game Highlight",
     "credit": null,
     "w": 576,
     "h": 324,
     "link": "http://www.espn.com/ncb/recap?gameId=401909746",
     "player": "motiejus-krivas"
+   }
+  ],
+  "401918061": [
+   {
+    "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1212/99b3bffa-9ae1-4c08-aa2f-28509db9aec4/99b3bffa-9ae1-4c08-aa2f-28509db9aec4.jpg",
+    "caption": "UC Riverside Highlanders vs. California Golden Bears: Game Highlights UC Riverside Highlanders vs. California Golden Bears: Game Highlights",
+    "credit": null,
+    "w": 576,
+    "h": 324,
+    "link": "http://www.espn.com/ncb/recap?gameId=401918061",
+    "player": "nojus-indrusaitis"
    }
   ]
  },
@@ -542,7 +553,8 @@
   "401919011": "2026-12-12",
   "401921091": "2026-12-12",
   "401911050": "2026-12-12",
-  "401920918": "2026-12-12"
+  "401920918": "2026-12-12",
+  "401918061": "2026-12-12"
  },
  "videos": {
   "401920692": [
@@ -1163,6 +1175,20 @@
     "player": "motiejus-krivas",
     "headline": "Holt scores 40 points, Krivas adds a triple-double and No. 13 Arizona beats Tennessee Tech 132-101",
     "link": "http://www.espn.com/ncb/recap?gameId=401909746"
+   }
+  ],
+  "401918061": [
+   {
+    "player": "nojus-indrusaitis",
+    "headline": "Nojus Indrusaitis scores 24 to help Cal pull away for 90-72 victory over UC Riverside",
+    "link": "http://www.espn.com/ncb/recap?gameId=401918061"
+   }
+  ],
+  "401911050": [
+   {
+    "player": "augustinas-kiudulas",
+    "headline": "Western Michigan defeats Toledo 75-66",
+    "link": "http://www.espn.com/ncb/recap?gameId=401911050"
    }
   ]
  }

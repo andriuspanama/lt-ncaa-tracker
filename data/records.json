@@ -846,7 +846,7 @@
    "new": []
   },
   "dominykas-daubaris": {
-   "gp": 9,
+   "gp": 10,
    "records": {
     "pts": {
      "v": 9,
@@ -951,7 +951,7 @@
    "new": []
   },
   "nojus-indrusaitis": {
-   "gp": 10,
+   "gp": 11,
    "records": {
     "pts": {
      "v": 30,
@@ -968,17 +968,17 @@
      "home": true
     },
     "ast": {
-     "v": 5,
-     "date": "2026-12-06",
-     "eid": "401918059",
-     "opp": "Vanderbilt Commodores",
+     "v": 7,
+     "date": "2026-12-12",
+     "eid": "401918061",
+     "opp": "UC Riverside Highlanders",
      "home": true
     },
     "stl": {
      "v": 2,
-     "date": "2026-11-14",
-     "eid": "401918055",
-     "opp": "Utah Tech Trailblazers",
+     "date": "2026-12-12",
+     "eid": "401918061",
+     "opp": "UC Riverside Highlanders",
      "home": true
     },
     "blk": {
@@ -997,11 +997,19 @@
     }
    },
    "counts": {
-    "p20": 4,
+    "p20": 5,
     "p30": 1,
     "t3": 4
    },
-   "new": []
+   "new": [
+    {
+     "stat": "ast",
+     "v": 7,
+     "prev": 5,
+     "date": "2026-12-12",
+     "opp": "UC Riverside Highlanders"
+    }
+   ]
   },
   "dovydas-jencius": {
    "gp": 2,

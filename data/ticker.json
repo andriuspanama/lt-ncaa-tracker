@@ -18,6 +18,22 @@
    "gs": 32.7
   },
   {
+   "id": "nojus-indrusaitis",
+   "name": "Nojus Indrušaitis",
+   "team": "California",
+   "date": "2026-12-12",
+   "opp": "UC Riverside Highlanders",
+   "home": true,
+   "res": "W",
+   "score": "90-72",
+   "pts": 24,
+   "reb": 2,
+   "ast": 7,
+   "stl": 2,
+   "blk": 0,
+   "gs": 25.5
+  },
+  {
    "id": "kajus-kublickas",
    "name": "Kajus Kublickas",
    "team": "South Dakota",
@@ -144,22 +160,6 @@
    "stl": 0,
    "blk": 0,
    "gs": 5.1
-  },
-  {
-   "id": "matas-buteliauskas",
-   "name": "Matas Buteliauskas",
-   "team": "Buffalo",
-   "date": "2026-12-12",
-   "opp": "Purdue Fort Wayne Mastodons",
-   "home": true,
-   "res": "W",
-   "score": "73-45",
-   "pts": 8,
-   "reb": 1,
-   "ast": 0,
-   "stl": 0,
-   "blk": 0,
-   "gs": 4.4
   }
  ]
 }

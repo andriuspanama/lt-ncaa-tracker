@@ -3,7 +3,7 @@
  "min_games": 10,
  "window": 5,
  "max_gp": 15,
- "eligible": 24,
+ "eligible": 25,
  "players": {
   "motiejus-krivas": {
    "gp": 11,
@@ -490,6 +490,49 @@
     0
    ]
   },
+  "dominykas-daubaris": {
+   "gp": 10,
+   "season": {
+    "ppg": 4.2,
+    "mpg": 14.8,
+    "rpg": 3.3,
+    "apg": 0.8,
+    "imp": 5.9,
+    "fga": 2.4
+   },
+   "last5": {
+    "ppg": 4.0,
+    "mpg": 16.2,
+    "rpg": 2.0,
+    "apg": 0.6,
+    "imp": 4.7,
+    "fga": 2.4
+   },
+   "prev": {
+    "ppg": 4.4,
+    "mpg": 13.4,
+    "rpg": 4.6,
+    "apg": 1.0,
+    "imp": 7.1,
+    "fga": 2.4
+   },
+   "d_imp": -1.2,
+   "d_ppg": -0.2,
+   "d_mpg": 1.4,
+   "tags": [],
+   "spark": [
+    0,
+    3,
+    3,
+    9,
+    7,
+    6,
+    5,
+    5,
+    4,
+    0
+   ]
+  },
   "matas-deniusas": {
    "gp": 10,
    "season": {
@@ -534,37 +577,36 @@
    ]
   },
   "nojus-indrusaitis": {
-   "gp": 10,
+   "gp": 11,
    "season": {
-    "ppg": 15.9,
-    "mpg": 30.1,
-    "rpg": 3.5,
-    "apg": 2.6,
-    "imp": 11.9,
-    "fga": 12.0
+    "ppg": 16.6,
+    "mpg": 30.3,
+    "rpg": 3.4,
+    "apg": 3.0,
+    "imp": 13.1,
+    "fga": 11.8
    },
    "last5": {
-    "ppg": 13.8,
-    "mpg": 30.2,
-    "rpg": 3.4,
-    "apg": 3.4,
-    "imp": 9.8,
-    "fga": 12.4
+    "ppg": 14.0,
+    "mpg": 30.6,
+    "rpg": 3.2,
+    "apg": 4.4,
+    "imp": 11.4,
+    "fga": 11.4
    },
    "prev": {
-    "ppg": 18.0,
+    "ppg": 18.8,
     "mpg": 30.0,
-    "rpg": 3.6,
+    "rpg": 3.5,
     "apg": 1.8,
-    "imp": 13.9,
-    "fga": 11.6
+    "imp": 14.5,
+    "fga": 12.2
    },
-   "d_imp": -2.1,
-   "d_ppg": -2.1,
-   "d_mpg": 0.1,
+   "d_imp": -1.7,
+   "d_ppg": -2.6,
+   "d_mpg": 0.3,
    "tags": [],
    "spark": [
-    20,
     30,
     6,
     13,
@@ -573,7 +615,8 @@
     18,
     7,
     10,
-    11
+    11,
+    24
    ]
   },
   "gabrielius-jokubauskas": {
