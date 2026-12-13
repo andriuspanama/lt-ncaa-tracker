@@ -60,7 +60,7 @@ def official(name, idents=()):
     k = key(name)
     if k in ALLOWED or k in school_channels() or k in extra(): return True
     for i in idents:
-        if i and (k == i or (k.startswith(i + " ") and k[len(i) + 1:] in SUFFIX)): return True
+        if i and (k == i or (k.startswith(i + " ") and (k[len(i) + 1:] in SUFFIX or k[len(i) + 1:] in idents))): return True
     return False
 
 def load(p, d):
@@ -68,12 +68,16 @@ def load(p, d):
     except Exception: return d
 
 def video_ids(text):
-    ids = []
+    """Eilutės formatas: [full|hl] <YouTube nuoroda> [ESPN rungtynių ID]. Pvz.: hl https://youtu.be/XXXXXXXXXXX 401918059"""
+    out = {}
     for line in text.splitlines():
         if line.strip().startswith("#"): continue
-        m = re.search(r"(?:v=|youtu\.be/|/live/|/embed/)([\w-]{11})", line)
-        if m and m[1] not in ids: ids.append(m[1])
-    return ids
+        m = re.search(r"(?:v=|youtu\.be/|/live/|/embed/|/shorts/)([\w-]{11})", line)
+        if not m or m[1] in out: continue
+        kind = re.match(r"\s*(full|hl|highlights?)\b", line, re.I)
+        eid = re.search(r"(?<!\d)(\d{9})(?!\d)", line.replace(m[0], ""))
+        out[m[1]] = {"kind": ("hl" if kind and kind[1].lower().startswith("h") else "full") if kind else None, "eid": eid[1] if eid else None}
+    return out
 
 def oembed(vid):
     r = requests.get("https://www.youtube.com/oembed", params={"url": f"https://www.youtube.com/watch?v={vid}", "format": "json"}, timeout=30)
@@ -90,22 +94,25 @@ def run(evs, vmap, order):
     try: ids = video_ids(open(TXT, encoding="utf-8").read())
     except FileNotFoundError: return
     old = load(OUT, {}).get("videos", {}); videos = {}
-    for vid in ids:
+    for vid, opt in ids.items():
         info = old.get(vid)
         if not info:
             try: j = oembed(vid)
             except Exception as ex: print("Rankinis: nepavyko patikrinti", vid, str(ex)[:60]); continue
             if not official(j.get("author_name")):
-                print("Rankinis: praleista, ne oficialus kanalas:", vid, j.get("author_name")); continue
+                print(f"Rankinis: praleista, ne oficialus kanalas „{j.get('author_name')}“ ({vid}). Jei jis oficialus, įrašykite pavadinimą į data/official_channels.txt")
+                continue
             info = {"kind": "yt", "id": vid, "title": j.get("title", "")[:160], "ch": j["author_name"], "manual": True}
-        info["eid"] = find_event(info["title"], evs, vmap, order) or info.get("eid")
+        info["slot"] = opt["kind"] or ("hl" if re.search(r"highlight|recap|condensed|extended", info["title"], re.I) else "full")
+        info["eid"] = opt["eid"] or find_event(info["title"], evs, vmap, order) or info.get("eid")
         videos[vid] = info
-        print("Rankinis:", info["title"][:60], "→", info["eid"] or "rungtynės neatpažintos")
+        print("Rankinis:", info["slot"], "|", info["title"][:60], "→", info["eid"] or "rungtynės neatpažintos (galite pridėti ESPN rungtynių ID eilutės gale)")
     media = load(MEDIA, {"events": {}})
     for v in media["events"].values():                      # ištrinta eilutė – ištrinamas ir įrašas
-        if v.get("full", {}).get("manual") and v["full"]["id"] not in videos: del v["full"]
+        for slot in ("full", "hl"):
+            if v.get(slot, {}).get("manual") and v[slot]["id"] not in videos: del v[slot]
     for info in videos.values():
-        if info["eid"]: media["events"].setdefault(info["eid"], {})["full"] = info
+        if info["eid"]: media["events"].setdefault(info["eid"], {})[info["slot"]] = {k: v for k, v in info.items() if k not in ("slot", "eid")}
     media["events"] = {k: v for k, v in media["events"].items() if v}
     json.dump(media, open(MEDIA, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     json.dump({"videos": videos}, open(OUT, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
