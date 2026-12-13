@@ -1,0 +1,49 @@
+name: android-apk
+
+# Sukuria Android valdiklio APK ir įdeda į Releases.
+# Paleidimas: Actions → android-apk → Run workflow.
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - make_android.py
+      - .github/workflows/android.yml
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - uses: android-actions/setup-android@v3
+
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.9'
+
+      - name: Sukurti Android projektą
+        run: python3 make_android.py
+
+      - name: Sukompiliuoti APK
+        run: gradle -p android assembleRelease --no-daemon
+        env:
+          VER_CODE: ${{ github.run_number }}
+
+      - name: Paruošti failą
+        run: cp android/app/build/outputs/apk/release/app-release.apk lt-ncaa-widget.apk
+
+      - name: Paskelbti Releases
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: widget-v${{ github.run_number }}
+          name: LT NCAA valdiklis v${{ github.run_number }}
+          files: lt-ncaa-widget.apk
+          make_latest: true
