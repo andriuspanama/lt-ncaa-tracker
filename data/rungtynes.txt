@@ -1,0 +1,13 @@
+# Čia įklijuokite YouTube nuorodas, po vieną eilutėje. Priimami tik oficialūs kanalai (konferencijos, koledžai, transliuotojai).
+# Formatas:  [full arba hl] <nuoroda> [ESPN rungtynių ID]
+#   pvz.:  https://www.youtube.com/watch?v=XXXXXXXXXXX
+#          hl https://youtu.be/XXXXXXXXXXX 401918059
+# Be priešdėlio programa pati nustato, ar tai pilnos rungtynės, ar santrauka. Ištrynus eilutę, ištrinamas ir įrašas.
+https://www.youtube.com/watch?v=zG3YOyNqrEU
+https://www.youtube.com/watch?v=q32N7anoICE
+https://www.youtube.com/watch?v=0a16-DNj214
+https://www.youtube.com/watch?v=KCMk2ws_vHM
+https://www.youtube.com/watch?v=_tkMXXn-hu8
+https://www.youtube.com/watch?v=tBiCF-cCC2c
+https://www.youtube.com/watch?v=y_RHybZwOQs
+https://www.youtube.com/watch?v=cVLUhvGyW9Y
