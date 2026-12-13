@@ -45,7 +45,8 @@
     "kind": "yt",
     "id": "zG3YOyNqrEU",
     "title": "Adams State vs. Cal Full Game Replay | 2026-27 ACC Men's Basketball",
-    "ch": "ACC Digital Network"
+    "ch": "ACC Digital Network",
+    "manual": true
    }
   },
   "401912208": {
@@ -53,7 +54,8 @@
     "kind": "yt",
     "id": "q32N7anoICE",
     "title": "American vs. Clemson Full Game Replay | 2026-27 ACC Men's Basketball",
-    "ch": "ACC Digital Network"
+    "ch": "ACC Digital Network",
+    "manual": true
    }
   },
   "401918054": {
@@ -61,7 +63,8 @@
     "kind": "yt",
     "id": "0a16-DNj214",
     "title": "USC vs. Cal Full Game Replay | 2026-27 ACC Men's Basketball",
-    "ch": "ACC Digital Network"
+    "ch": "ACC Digital Network",
+    "manual": true
    },
    "hl": {
     "kind": "yt",
@@ -75,7 +78,8 @@
     "kind": "yt",
     "id": "KCMk2ws_vHM",
     "title": "East Texas A&M vs. Cal Full Game Replay | 2026-27 ACC Men's Basketball",
-    "ch": "ACC Digital Network"
+    "ch": "ACC Digital Network",
+    "manual": true
    },
    "hl": {
     "kind": "yt",
@@ -89,7 +93,8 @@
     "kind": "yt",
     "id": "_tkMXXn-hu8",
     "title": "Alabama State vs. Cal Full Game Replay | 2026-27 ACC Men's Basketball",
-    "ch": "ACC Digital Network"
+    "ch": "ACC Digital Network",
+    "manual": true
    },
    "hl": {
     "kind": "yt",
@@ -102,8 +107,9 @@
    "full": {
     "kind": "yt",
     "id": "tBiCF-cCC2c",
-    "title": "ULM vs. Arizona State Full Game Replay (11.13.26)",
-    "ch": "Big 12 Conference"
+    "title": "ULM vs. Arizona State Full Game Replay (11.13.26) | 2026-27 Monster Energy Big 12 Men's Basketball",
+    "ch": "Big 12 Conference",
+    "manual": true
    }
   },
   "401909738": {
@@ -111,7 +117,8 @@
     "kind": "yt",
     "id": "y_RHybZwOQs",
     "title": "UCLA vs. Arizona: 2026 Hall of Fame Series men's basketball regular season FULL REPLAY",
-    "ch": "NCAA March Madness"
+    "ch": "March Madness",
+    "manual": true
    }
   },
   "401918073": {
@@ -760,7 +767,8 @@
     "kind": "yt",
     "id": "cVLUhvGyW9Y",
     "title": "Vanderbilt vs. Cal Full Game Replay | 2026-27 ACC Men's Basketball",
-    "ch": "ACC Digital Network"
+    "ch": "ACC Digital Network",
+    "manual": true
    }
   },
   "401906871": {
@@ -958,5 +966,5 @@
    }
   }
  },
- "updated": "2026-12-13T08:42:39+00:00"
+ "updated": "2026-12-13T19:57:35+00:00"
 }
