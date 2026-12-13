@@ -151,7 +151,10 @@ def run(evs, vmap, order, now=None, fetch=search, pause=1.5):
         have = media["events"].get(eid, {})
         fresh = (now - ev["dt"]).days <= 7
         try:
-            res = fetch(q, fresh) if not have.get("full") else []
+            res = []
+            if not have.get("full"):                     # kanalai rašo „Svečiai vs. Šeimininkai Full Game Replay“ – ieškome tiksliau
+                res = fetch(f"{names[0]} {names[-1]} full game replay", fresh)
+                time.sleep(pause); res = res + fetch(q, fresh)
             if not have.get("hl"):                       # antra paieška santraukoms (oficialūs „highlights“)
                 time.sleep(pause); res = res + fetch(f"{names[0]} vs {names[-1]} highlights", fresh)
         except Exception as ex:

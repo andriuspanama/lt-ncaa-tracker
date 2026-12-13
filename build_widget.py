@@ -1,0 +1,45 @@
+"""data/widget.json – mažas „vakaro žaidėjas“ failas valdikliams (KWGT, Scriptable ir pan.) ir widget.html."""
+import json, datetime as dt, os
+
+BASE = "https://andriuspanama.github.io/lt-ncaa-tracker"
+MON = ["sausio", "vasario", "kovo", "balandžio", "gegužės", "birželio", "liepos", "rugpjūčio", "rugsėjo", "spalio", "lapkričio", "gruodžio"]
+
+def gs(g):
+    return (g["pts"] + 0.4 * g.get("fgm", 0) - 0.7 * g.get("fga", 0) - 0.4 * (g.get("fta", 0) - g.get("ftm", 0)) + 0.5 * g["reb"]
+            + g.get("stl", 0) + 0.7 * g["ast"] + 0.7 * g.get("blk", 0) - 0.4 * g.get("pf", 0) - g.get("to", 0))
+
+def score(g):
+    try: a, b = [int(x) for x in str(g.get("score", "")).split("-")]
+    except ValueError: return ""
+    h, l = max(a, b), min(a, b)
+    return f"{l}–{h}" if g.get("result") == "L" else f"{h}–{l}"
+
+def row(p, g):
+    cats = [k for k in ("pts", "reb", "ast", "stl", "blk") if g.get(k, 0) >= 10]
+    tag = "TRIPLE-DOUBLE" if len(cats) >= 3 else "DOUBLE-DOUBLE" if len(cats) == 2 else ""
+    d = dt.date.fromisoformat(g["date"])
+    return {"id": p["id"], "name": p["name"], "team": p["team"], "opponent": g["opponent"], "home": bool(g.get("home")),
+            "vs": ("prieš " if g.get("home") else "@ ") + g["opponent"], "result": g.get("result", ""), "score": score(g),
+            "pts": g["pts"], "reb": g["reb"], "ast": g["ast"], "stl": g.get("stl", 0), "blk": g.get("blk", 0), "min": g.get("min", 0),
+            "fg": f"{g.get('fgm', 0)}/{g.get('fga', 0)}", "line": f"{g['pts']} tšk. · {g['reb']} atk. · {g['ast']} perd.", "tag": tag,
+            "date": g["date"], "date_lt": f"{MON[d.month - 1]} {d.day} d.",
+            "photo": f"https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/{p['espn_id']}.png" if p.get("espn_id") else "",
+            "url": f"{BASE}/players/{p['id']}.html"}
+
+def run():
+    players = json.load(open("data/players.json", encoding="utf-8"))["players"]
+    rows = []
+    for p in players:
+        try: games = json.load(open(f"data/games/{p['id']}.json", encoding="utf-8"))
+        except FileNotFoundError: continue
+        rows += [(gs(g), p, g) for g in games if g.get("min", 0) > 0 and "pts" in g and "reb" in g and "ast" in g]
+    if not rows: return
+    day = max(g["date"] for _, _, g in rows)
+    today = sorted((r for r in rows if r[2]["date"] == day), key=lambda r: -r[0])
+    best = row(today[0][1], today[0][2])
+    out = {"updated": dt.datetime.now(dt.timezone.utc).isoformat(timespec="minutes"), "title": "Vakaro žaidėjas", **best,
+           "top3": [row(p, g) for _, p, g in today[:3]], "site": BASE + "/index.html"}
+    json.dump(out, open("data/widget.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    print("widget.json:", best["name"], best["line"])
+
+if __name__ == "__main__": run()

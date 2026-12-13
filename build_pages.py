@@ -38,3 +38,5 @@ if __name__ == "__main__":
     urls = [BASE + "/"] + [f"{BASE}/{s}.html" for s in ("players", "charts", "compare", "insights", "metodika")] + [f"{BASE}/players/{p['id']}.html" for p in players]
     open("sitemap.xml", "w").write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(f"<url><loc>{u}</loc></url>\n" for u in urls) + "</urlset>\n")
     print("Sukurta puslapių:", len(players))
+
+    import build_widget; build_widget.run()      # data/widget.json valdikliams
