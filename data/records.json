@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "newest": "2026-12-12",
  "players": {
   "motiejus-krivas": {
@@ -200,7 +200,7 @@
    "new": []
   },
   "arturas-butajevas": {
-   "gp": 4,
+   "gp": 5,
    "records": {
     "pts": {
      "v": 4,
@@ -285,7 +285,7 @@
    ]
   },
   "liutauras-lelevicius": {
-   "gp": 9,
+   "gp": 10,
    "records": {
     "pts": {
      "v": 21,
@@ -303,17 +303,17 @@
     },
     "ast": {
      "v": 2,
-     "date": "2026-11-23",
-     "eid": "401918076",
-     "opp": "Ole Miss Rebels",
-     "home": true
+     "date": "2026-12-12",
+     "eid": "401918079",
+     "opp": "TCU Horned Frogs",
+     "home": false
     },
     "stl": {
      "v": 1,
-     "date": "2026-12-06",
-     "eid": "401918078",
-     "opp": "Le Moyne Dolphins",
-     "home": true
+     "date": "2026-12-12",
+     "eid": "401918079",
+     "opp": "TCU Horned Frogs",
+     "home": false
     },
     "blk": {
      "v": 1,
@@ -635,6 +635,34 @@
     "p20": 3,
     "s3": 1
    },
+   "new": []
+  },
+  "dovydas-buika": {
+   "gp": 1,
+   "records": {
+    "reb": {
+     "v": 1,
+     "date": "2026-12-12",
+     "eid": "401920162",
+     "opp": "Cal State Fullerton Titans",
+     "home": true
+    },
+    "ast": {
+     "v": 1,
+     "date": "2026-12-12",
+     "eid": "401920162",
+     "opp": "Cal State Fullerton Titans",
+     "home": true
+    },
+    "blk": {
+     "v": 1,
+     "date": "2026-12-12",
+     "eid": "401920162",
+     "opp": "Cal State Fullerton Titans",
+     "home": true
+    }
+   },
+   "counts": {},
    "new": []
   },
   "emilis-butkus": {
@@ -1092,7 +1120,7 @@
    "new": []
   },
   "mantas-juzenas": {
-   "gp": 12,
+   "gp": 13,
    "records": {
     "pts": {
      "v": 32,
@@ -1103,10 +1131,10 @@
     },
     "reb": {
      "v": 11,
-     "date": "2026-11-04",
-     "eid": "401917512",
-     "opp": "North Dakota State Bison",
-     "home": true
+     "date": "2026-12-12",
+     "eid": "401917568",
+     "opp": "New Mexico Lobos",
+     "home": false
     },
     "ast": {
      "v": 7,
@@ -1138,8 +1166,8 @@
     }
    },
    "counts": {
-    "dd": 3,
-    "p20": 6,
+    "dd": 4,
+    "p20": 7,
     "p30": 1,
     "t3": 8,
     "ft": 2
@@ -1283,7 +1311,7 @@
    "new": []
   },
   "gantas-krizanauskas": {
-   "gp": 6,
+   "gp": 7,
    "records": {
     "pts": {
      "v": 13,
@@ -1472,7 +1500,7 @@
    "new": []
   },
   "rytis-petraitis": {
-   "gp": 6,
+   "gp": 7,
    "records": {
     "pts": {
      "v": 6,
@@ -1490,9 +1518,9 @@
     },
     "ast": {
      "v": 1,
-     "date": "2026-11-29",
-     "eid": "401924898",
-     "opp": "Utah State Aggies",
+     "date": "2026-12-12",
+     "eid": "401917568",
+     "opp": "Saint Mary's Gaels",
      "home": true
     },
     "stl": {
@@ -1504,9 +1532,9 @@
     },
     "blk": {
      "v": 1,
-     "date": "2026-11-29",
-     "eid": "401924898",
-     "opp": "Utah State Aggies",
+     "date": "2026-12-12",
+     "eid": "401917568",
+     "opp": "Saint Mary's Gaels",
      "home": true
     }
    },
@@ -1795,7 +1823,7 @@
    "new": []
   },
   "matas-vokietaitis": {
-   "gp": 10,
+   "gp": 11,
    "records": {
     "pts": {
      "v": 29,
@@ -1812,18 +1840,18 @@
      "home": false
     },
     "ast": {
-     "v": 2,
-     "date": "2026-11-27",
-     "eid": "401921718",
-     "opp": "Saint Mary's Gaels",
-     "home": false
+     "v": 4,
+     "date": "2026-12-12",
+     "eid": "401906872",
+     "opp": "Miami Hurricanes",
+     "home": true
     },
     "stl": {
-     "v": 1,
-     "date": "2026-12-01",
-     "eid": "401906870",
-     "opp": "Louisville Cardinals",
-     "home": false
+     "v": 2,
+     "date": "2026-12-12",
+     "eid": "401906872",
+     "opp": "Miami Hurricanes",
+     "home": true
     },
     "blk": {
      "v": 2,

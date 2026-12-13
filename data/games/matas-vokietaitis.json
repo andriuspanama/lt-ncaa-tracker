@@ -218,5 +218,27 @@
   "tpa": 0,
   "ftm": 11,
   "fta": 16
+ },
+ {
+  "event_id": "401906872",
+  "date": "2026-12-12",
+  "opponent": "Miami Hurricanes",
+  "home": true,
+  "result": "W",
+  "score": "85-80",
+  "min": 34,
+  "pts": 15,
+  "reb": 8,
+  "ast": 4,
+  "stl": 2,
+  "blk": 0,
+  "to": 4,
+  "pf": 3,
+  "fgm": 5,
+  "fga": 8,
+  "tpm": 0,
+  "tpa": 0,
+  "ftm": 5,
+  "fta": 8
  }
 ]

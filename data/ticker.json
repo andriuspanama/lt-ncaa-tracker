@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "items": [
   {
    "id": "motiejus-krivas",
@@ -32,6 +32,22 @@
    "stl": 2,
    "blk": 0,
    "gs": 25.5
+  },
+  {
+   "id": "mantas-juzenas",
+   "name": "Mantas Juzėnas",
+   "team": "Saint Mary's",
+   "date": "2026-12-12",
+   "opp": "New Mexico Lobos",
+   "home": false,
+   "res": "L",
+   "score": "91-92",
+   "pts": 25,
+   "reb": 11,
+   "ast": 3,
+   "stl": 1,
+   "blk": 0,
+   "gs": 20.9
   },
   {
    "id": "kajus-kublickas",
@@ -98,6 +114,22 @@
    "gs": 14.6
   },
   {
+   "id": "matas-vokietaitis",
+   "name": "Matas Vokietaitis",
+   "team": "Texas",
+   "date": "2026-12-12",
+   "opp": "Miami Hurricanes",
+   "home": true,
+   "res": "W",
+   "score": "85-80",
+   "pts": 15,
+   "reb": 8,
+   "ast": 4,
+   "stl": 2,
+   "blk": 0,
+   "gs": 13.8
+  },
+  {
    "id": "nedas-raupelis",
    "name": "Nedas Raupelis",
    "team": "Rhode Island",
@@ -128,38 +160,6 @@
    "stl": 0,
    "blk": 0,
    "gs": 8.6
-  },
-  {
-   "id": "paulius-narvilas",
-   "name": "Paulius Narvilas",
-   "team": "VMI Keydets",
-   "date": "2026-12-10",
-   "opp": "Bluefield Ramblin' Rams",
-   "home": true,
-   "res": "W",
-   "score": "89-46",
-   "pts": 4,
-   "reb": 13,
-   "ast": 0,
-   "stl": 0,
-   "blk": 0,
-   "gs": 7.3
-  },
-  {
-   "id": "dominykas-daubaris",
-   "name": "Dominykas Daubaris",
-   "team": "California",
-   "date": "2026-12-10",
-   "opp": "SE Louisiana Lions",
-   "home": true,
-   "res": "W",
-   "score": "77-62",
-   "pts": 4,
-   "reb": 1,
-   "ast": 1,
-   "stl": 1,
-   "blk": 2,
-   "gs": 6.6
   }
  ]
 }

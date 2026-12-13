@@ -4526,9 +4526,9 @@
   "team": "BYU",
   "opponent": "Cal State Fullerton Titans",
   "home": true,
-  "state": "in",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "98",
+  "against": "57",
   "opp_rank": null
  },
  {
@@ -4537,9 +4537,9 @@
   "team": "Clemson Tigers",
   "opponent": "TCU Horned Frogs",
   "home": false,
-  "state": "in",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "53",
+  "against": "69",
   "opp_rank": null
  },
  {
@@ -4548,9 +4548,9 @@
   "team": "Kansas City",
   "opponent": "Southeast Missouri State Redhawks",
   "home": false,
-  "state": "in",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "66",
+  "against": "67",
   "opp_rank": null
  },
  {
@@ -4559,9 +4559,9 @@
   "team": "Portland State",
   "opponent": "George Fox Bruins",
   "home": true,
-  "state": "in",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "104",
+  "against": "53",
   "opp_rank": null
  },
  {
@@ -4570,9 +4570,9 @@
   "team": "Utah Valley",
   "opponent": "Pacific Tigers",
   "home": false,
-  "state": "in",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "57",
+  "against": "77",
   "opp_rank": null
  },
  {
@@ -4581,9 +4581,9 @@
   "team": "Texas",
   "opponent": "Miami Hurricanes",
   "home": true,
-  "state": "in",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "85",
+  "against": "80",
   "opp_rank": 16
  },
  {
@@ -4592,9 +4592,9 @@
   "team": "FIU",
   "opponent": "Xavier Musketeers",
   "home": false,
-  "state": "in",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "73",
+  "against": "92",
   "opp_rank": null
  },
  {
@@ -4603,9 +4603,9 @@
   "team": "New Mexico",
   "opponent": "Saint Mary's Gaels",
   "home": true,
-  "state": "pre",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "92",
+  "against": "91",
   "opp_rank": null
  },
  {
@@ -4614,9 +4614,9 @@
   "team": "Saint Mary's",
   "opponent": "New Mexico Lobos",
   "home": false,
-  "state": "pre",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "91",
+  "against": "92",
   "opp_rank": null
  },
  {

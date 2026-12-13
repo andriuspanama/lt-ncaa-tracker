@@ -196,5 +196,27 @@
   "tpa": 6,
   "ftm": 0,
   "fta": 0
+ },
+ {
+  "event_id": "401918079",
+  "date": "2026-12-12",
+  "opponent": "TCU Horned Frogs",
+  "home": false,
+  "result": "L",
+  "score": "53-69",
+  "min": 26,
+  "pts": 4,
+  "reb": 4,
+  "ast": 2,
+  "stl": 1,
+  "blk": 0,
+  "to": 0,
+  "pf": 2,
+  "fgm": 1,
+  "fga": 7,
+  "tpm": 1,
+  "tpa": 7,
+  "ftm": 1,
+  "fta": 2
  }
 ]

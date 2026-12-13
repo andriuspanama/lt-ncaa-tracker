@@ -902,7 +902,61 @@
     "title": "Fullerton vs. Cal Game Highlights |  2025-26 ACC Men’s Basketball",
     "ch": "ACC Digital Network"
    }
+  },
+  "401920313": {
+   "hl": {
+    "kind": "yt",
+    "id": "mc8zG9Wwosw",
+    "title": "Florida vs. Georgia Tech Game Highlights | 2026-27 ACC Men's Basketball",
+    "ch": "ACC Digital Network"
+   }
+  },
+  "401909746": {
+   "hl": {
+    "kind": "espn",
+    "title": "Tennessee Tech Golden Eagles vs. Arizona Wildcats: Game Highlight",
+    "thumb": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1212/5c564e1b-f043-4ed1-9339-33590a1c5d66/5c564e1b-f043-4ed1-9339-33590a1c5d66.jpg",
+    "src": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1212/5c564e1b-f043-4ed1-9339-33590a1c5d66/5c564e1b-f043-4ed1-9339-33590a1c5d66.mp4",
+    "link": "https://www.espn.com/video/clip/_/id/50764006/game-highlight",
+    "dur": 73
+   }
+  },
+  "401920757": {
+   "hl": {
+    "kind": "espn",
+    "title": "Youngstown State Penguins vs. South Carolina Gamecocks: Game Highlights",
+    "thumb": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1212/6bcd31f4-b263-4b9e-bd4b-7048ca5a4ad6/6bcd31f4-b263-4b9e-bd4b-7048ca5a4ad6.jpg",
+    "src": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1212/6bcd31f4-b263-4b9e-bd4b-7048ca5a4ad6/6bcd31f4-b263-4b9e-bd4b-7048ca5a4ad6.mp4",
+    "link": "https://www.espn.com/video/clip/_/id/50764606/game-highlights",
+    "dur": 82
+   }
+  },
+  "401918079": {
+   "hl": {
+    "kind": "yt",
+    "id": "YqmWe-ZrN8w",
+    "title": "TCU vs. Clemson Game Highlights | 2023-24 Men's Basketball",
+    "ch": "ACC Digital Network"
+   }
+  },
+  "401906872": {
+   "hl": {
+    "kind": "yt",
+    "id": "K41j454am_A",
+    "title": "Miami vs. Texas Game Highlights | 2026-27 ACC Men's Basketball",
+    "ch": "ACC Digital Network",
+    "pub": "2026-12-13T01:32:20+00:00"
+   }
+  },
+  "401925091": {
+   "hl": {
+    "kind": "yt",
+    "id": "1mAYBsUhlFw",
+    "title": "MBB Game Highlights vs Stephen F. Austin 12.12.26",
+    "ch": "Louisiana Tech Athletics",
+    "auto": true
+   }
   }
  },
- "updated": "2026-12-12T23:11:49+00:00"
+ "updated": "2026-12-13T08:42:39+00:00"
 }

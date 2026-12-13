@@ -233,8 +233,8 @@
   ],
   "401909746": [
    {
-    "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1212/5c564e1b-f043-4ed1-9339-33590a1c5d66/5c564e1b-f043-4ed1-9339-33590a1c5d66.jpg",
-    "caption": "Tennessee Tech Golden Eagles vs. Arizona Wildcats: Game Highlight Tennessee Tech Golden Eagles vs. Arizona Wildcats: Game Highlight",
+    "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1212/6a3903deb87b4aa791bbd352afd2b2c91123/6a3903deb87b4aa791bbd352afd2b2c91123.jpg",
+    "caption": "Caleb Holt goes off for 40 points in Arizona's big win Caleb Holt goes off for 40 points in Arizona's big win",
     "credit": null,
     "w": 576,
     "h": 324,
@@ -537,26 +537,32 @@
   "401928813": "2026-12-12",
   "401925918": "2026-12-12",
   "401906871": "2026-12-12",
-  "401925090": "2026-12-12",
-  "401926736": "2026-12-12",
-  "401911044": "2026-12-12",
-  "401917564": "2026-12-12",
-  "401920346": "2026-12-12",
-  "401926205": "2026-12-12",
-  "401918060": "2026-12-12",
-  "401909778": "2026-12-12",
-  "401925928": "2026-12-12",
-  "401909746": "2026-12-12",
-  "401911048": "2026-12-12",
-  "401925101": "2026-12-12",
-  "401922227": "2026-12-12",
-  "401919011": "2026-12-12",
-  "401921091": "2026-12-12",
-  "401911050": "2026-12-12",
-  "401920918": "2026-12-12",
-  "401918061": "2026-12-12",
-  "401925091": "2026-12-12",
-  "401920757": "2026-12-12"
+  "401925090": "2026-12-13",
+  "401926736": "2026-12-13",
+  "401911044": "2026-12-13",
+  "401917564": "2026-12-13",
+  "401920346": "2026-12-13",
+  "401926205": "2026-12-13",
+  "401918060": "2026-12-13",
+  "401909778": "2026-12-13",
+  "401925928": "2026-12-13",
+  "401909746": "2026-12-13",
+  "401911048": "2026-12-13",
+  "401925101": "2026-12-13",
+  "401922227": "2026-12-13",
+  "401919011": "2026-12-13",
+  "401921091": "2026-12-13",
+  "401911050": "2026-12-13",
+  "401920918": "2026-12-13",
+  "401918061": "2026-12-13",
+  "401925091": "2026-12-13",
+  "401920757": "2026-12-13",
+  "401920313": "2026-12-13",
+  "401918079": "2026-12-13",
+  "401920162": "2026-12-13",
+  "401917568": "2026-12-13",
+  "401925919": "2026-12-13",
+  "401906872": "2026-12-13"
  },
  "videos": {
   "401920692": [
@@ -965,6 +971,16 @@
     "thumb": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1211/f97bf626-6114-4963-8037-b7f7a2f4e8dd/f97bf626-6114-4963-8037-b7f7a2f4e8dd.jpg",
     "src": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1211/f97bf626-6114-4963-8037-b7f7a2f4e8dd/f97bf626-6114-4963-8037-b7f7a2f4e8dd.mp4",
     "link": "https://www.espn.com/video/clip/_/id/50748399/dominykas-daubaris-rocks-rim-powerful-flush"
+   }
+  ],
+  "401906872": [
+   {
+    "player": "matas-vokietaitis",
+    "headline": "Matas Vokietaitis somehow gets the and-1 to fall",
+    "duration": 18,
+    "thumb": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1212/37f846f4-1981-48d4-a2e8-0cc5c978674a/37f846f4-1981-48d4-a2e8-0cc5c978674a.jpg",
+    "src": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1212/37f846f4-1981-48d4-a2e8-0cc5c978674a/37f846f4-1981-48d4-a2e8-0cc5c978674a.mp4",
+    "link": "https://www.espn.com/video/clip/_/id/50764673/matas-vokietaitis-somehow-gets-1-fall"
    }
   ]
  },
