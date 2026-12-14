@@ -35,8 +35,8 @@ android {
         applicationId 'lt.ncaa.tracker'
         minSdk 21
         targetSdk 34
-        versionCode (System.getenv('VER_CODE') ?: '1') as int
-        versionName '1.' + (System.getenv('VER_CODE') ?: '0')
+        versionCode = Integer.parseInt(System.getenv('VER_CODE') ?: '1')
+        versionName = '1.' + (System.getenv('VER_CODE') ?: '0')
     }
 
     buildTypes {
