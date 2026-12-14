@@ -26,6 +26,37 @@ def row(p, g):
             "photo": f"https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/{p['espn_id']}.png" if p.get("espn_id") else "",
             "url": f"{BASE}/players/{p['id']}.html"}
 
+def short_name(n):
+    w = n.split()
+    return (w[0][0] + ". " + w[-1]) if len(w) > 1 else n
+
+def games_of_day(rows, day, locs):
+    """Dienos rungtynės (kiekvienos – vienas įrašas) su lietuvių statistika, geriausios pirmos."""
+    by = {}
+    for gsv, p, g in rows:
+        if g["date"] != day: continue
+        e = by.setdefault(g["event_id"], {"gs": -99, "g": g, "p": p, "pl": []})
+        e["gs"] = max(e["gs"], gsv)
+        e["pl"].append((gsv, short_name(p["name"]), g))
+    out = []
+    for e in sorted(by.values(), key=lambda x: -x["gs"]):
+        g, p = e["g"], e["p"]
+        pl = [f"{n} {x['pts']}/{x['reb']}/{x['ast']}" for _, n, x in sorted(e["pl"], key=lambda t: -t[0])]
+        out.append({"team": locs(p["team"]), "opp": locs(g["opponent"]), "home": bool(g.get("home")), "result": g.get("result", ""),
+                    "score": score(g), "players": pl})
+    return out
+
+def make_locs():
+    try: T = json.load(open("data/conferences.json", encoding="utf-8"))["teams"]
+    except Exception: T = {}
+    names = {k: v.get("location") for k, v in T.items() if v.get("location")}
+    vals = set(names.values())
+    def locs(n):
+        if n in names: return names[n]
+        w = n.split(); cut = " ".join(w[:-1])
+        return cut if cut in vals else n
+    return locs
+
 def run():
     players = json.load(open("data/players.json", encoding="utf-8"))["players"]
     rows = []
@@ -38,7 +69,7 @@ def run():
     today = sorted((r for r in rows if r[2]["date"] == day), key=lambda r: -r[0])
     best = row(today[0][1], today[0][2])
     out = {"updated": dt.datetime.now(dt.timezone.utc).isoformat(timespec="minutes"), "title": "Vakaro žaidėjas", **best,
-           "top3": [row(p, g) for _, p, g in today[:3]], "site": BASE + "/index.html"}
+           "top3": [row(p, g) for _, p, g in today[:3]], "games": games_of_day(rows, day, make_locs()), "site": BASE + "/index.html"}
     json.dump(out, open("data/widget.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print("widget.json:", best["name"], best["line"])
 

@@ -16,9 +16,9 @@ h1{font-size:22px;line-height:1.1;margin:3px 0 2px;font-weight:800}
 .l b{display:block;font:800 30px/1 "Barlow Condensed",Impact,sans-serif;font-variant-numeric:tabular-nums}
 .l i{font-style:normal;font-size:10.5px;color:var(--mu)}
 .t{display:inline-block;margin-top:8px;font-size:10px;font-weight:800;letter-spacing:.08em;color:#1a0c00;background:var(--ac);border-radius:6px;padding:2px 7px}
-.r{position:absolute;right:12px;top:10px;font-size:11px;color:var(--mu)}
+.g{width:min(100%,460px);margin-top:10px;display:grid;gap:6px}.g div{font-size:13px;padding:8px 12px;border-radius:12px;background:#ffffff0d;border:1px solid #ffffff12}.g b{display:inline-block;width:16px}.g .W{color:#3ddc97}.g .L{color:#ff6b6b}.g i{display:block;font-style:normal;font-size:11px;color:var(--mu);margin-left:16px}
 </style></head><body>
-<a class="w" id="w" href="index.html"><div class="k">Kraunama…</div></a>
+<a class="w" id="w" href="index.html"><div class="k">Kraunama…</div></a><div class="g" id="g"></div>
 <script>
 const e=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 async function load(){
@@ -30,6 +30,7 @@ async function load(){
       <div class="m">${e(d.team)} · ${e(d.vs)} · ${e(d.result)} ${e(d.score)}</div>
       <div class="l"><div><b>${d.pts}</b><i>tšk.</i></div><div><b>${d.reb}</b><i>atk.</i></div><div><b>${d.ast}</b><i>perd.</i></div></div>
       ${d.tag?`<span class="t">${e(d.tag)}</span>`:''}</div>`;
+    document.getElementById('g').innerHTML=(d.games||[]).map(g=>`<div><b class="${e(g.result)}">${e(g.result)}</b>${e(g.team)} ${e(g.score)} ${g.home?'vs':'@'} ${e(g.opp)}<i>${e((g.players||[]).join(' · '))}</i></div>`).join('');
   }catch(x){document.getElementById('w').innerHTML='<div class="k">Nepavyko įkelti</div>'}
 }
 load();setInterval(load,30*60*1000);
