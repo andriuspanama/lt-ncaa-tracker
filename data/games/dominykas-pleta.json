@@ -218,5 +218,27 @@
   "tpa": 0,
   "ftm": 1,
   "fta": 2
+ },
+ {
+  "event_id": "401909779",
+  "date": "2026-12-13",
+  "opponent": "North Carolina Central Eagles",
+  "home": true,
+  "result": "W",
+  "score": "93-42",
+  "min": 16,
+  "pts": 12,
+  "reb": 10,
+  "ast": 0,
+  "stl": 1,
+  "blk": 0,
+  "to": 2,
+  "pf": 2,
+  "fgm": 4,
+  "fga": 6,
+  "tpm": 0,
+  "tpa": 0,
+  "ftm": 4,
+  "fta": 5
  }
 ]

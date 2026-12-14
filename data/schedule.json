@@ -4625,9 +4625,9 @@
   "team": "Lipscomb",
   "opponent": "Eastern Kentucky Colonels",
   "home": false,
-  "state": "in",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "103",
+  "against": "105",
   "opp_rank": null
  },
  {
@@ -4636,9 +4636,9 @@
   "team": "UT Arlington",
   "opponent": "Arkansas Razorbacks",
   "home": false,
-  "state": "in",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "71",
+  "against": "101",
   "opp_rank": null
  },
  {
@@ -4647,9 +4647,9 @@
   "team": "Iowa State",
   "opponent": "North Carolina Central Eagles",
   "home": true,
-  "state": "pre",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "93",
+  "against": "42",
   "opp_rank": null
  },
  {

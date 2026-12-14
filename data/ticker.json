@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "items": [
   {
    "id": "motiejus-krivas",
@@ -130,36 +130,36 @@
    "gs": 13.8
   },
   {
-   "id": "nedas-raupelis",
-   "name": "Nedas Raupelis",
-   "team": "Rhode Island",
-   "date": "2026-12-12",
-   "opp": "Tulane Green Wave",
+   "id": "titas-sargiunas",
+   "name": "Titas Sargiūnas",
+   "team": "Lipscomb",
+   "date": "2026-12-13",
+   "opp": "Eastern Kentucky Colonels",
    "home": false,
    "res": "L",
-   "score": "65-79",
-   "pts": 4,
-   "reb": 12,
-   "ast": 1,
-   "stl": 0,
-   "blk": 2,
-   "gs": 9.2
-  },
-  {
-   "id": "gediminas-alisas",
-   "name": "Gediminas Alisas",
-   "team": "Stephen F. Austin",
-   "date": "2026-12-12",
-   "opp": "Louisiana Tech Bulldogs",
-   "home": false,
-   "res": "L",
-   "score": "61-64",
-   "pts": 12,
-   "reb": 3,
-   "ast": 2,
+   "score": "103-105",
+   "pts": 20,
+   "reb": 6,
+   "ast": 3,
    "stl": 0,
    "blk": 0,
-   "gs": 8.6
+   "gs": 12.4
+  },
+  {
+   "id": "dominykas-pleta",
+   "name": "Dominykas Pleta",
+   "team": "Iowa State",
+   "date": "2026-12-13",
+   "opp": "North Carolina Central Eagles",
+   "home": true,
+   "res": "W",
+   "score": "93-42",
+   "pts": 12,
+   "reb": 10,
+   "ast": 0,
+   "stl": 1,
+   "blk": 0,
+   "gs": 12.2
   }
  ]
 }

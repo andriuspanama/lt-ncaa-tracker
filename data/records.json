@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-13",
- "newest": "2026-12-12",
+ "updated": "2026-12-14",
+ "newest": "2026-12-13",
  "players": {
   "motiejus-krivas": {
    "gp": 11,
@@ -1542,7 +1542,7 @@
    "new": []
   },
   "dominykas-pleta": {
-   "gp": 10,
+   "gp": 11,
    "records": {
     "pts": {
      "v": 15,
@@ -1553,9 +1553,9 @@
     },
     "reb": {
      "v": 10,
-     "date": "2026-11-24",
-     "eid": "401909775",
-     "opp": "San Diego State Aztecs",
+     "date": "2026-12-13",
+     "eid": "401909779",
+     "opp": "North Carolina Central Eagles",
      "home": true
     },
     "ast": {
@@ -1581,19 +1581,20 @@
     }
    },
    "counts": {
+    "dd": 1,
     "s3": 1
    },
    "new": []
   },
   "titas-sargiunas": {
-   "gp": 12,
+   "gp": 13,
    "records": {
     "pts": {
-     "v": 17,
-     "date": "2026-11-10",
-     "eid": "401920704",
-     "opp": "Belmont Bruins",
-     "home": true
+     "v": 20,
+     "date": "2026-12-13",
+     "eid": "401920712",
+     "opp": "Eastern Kentucky Colonels",
+     "home": false
     },
     "reb": {
      "v": 9,
@@ -1625,22 +1626,23 @@
     },
     "tpm": {
      "v": 3,
-     "date": "2026-12-02",
-     "eid": "401920710",
-     "opp": "UNC Asheville Bulldogs",
-     "home": true
+     "date": "2026-12-13",
+     "eid": "401920712",
+     "opp": "Eastern Kentucky Colonels",
+     "home": false
     }
    },
    "counts": {
-    "t3": 3
+    "p20": 1,
+    "t3": 4
    },
    "new": [
     {
-     "stat": "reb",
-     "v": 9,
-     "prev": 6,
-     "date": "2026-12-05",
-     "opp": "Rhodes Lynx"
+     "stat": "pts",
+     "v": 20,
+     "prev": 17,
+     "date": "2026-12-13",
+     "opp": "Eastern Kentucky Colonels"
     }
    ]
   },
