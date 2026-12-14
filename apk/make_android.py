@@ -147,7 +147,68 @@ FILES["app/src/main/res/drawable/ic_launcher.xml"] = r'''<?xml version="1.0" enc
 </vector>
 '''
 
-FILES["app/src/main/res/layout/widget.xml"] = r'''<?xml version="1.0" encoding="utf-8"?>
+def _layout():
+    rows = ""
+    for i in range(10):
+        rows += f"""
+        <LinearLayout
+            android:id="@+id/r{i}"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="5dp"
+            android:orientation="vertical"
+            android:visibility="gone">
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+                <TextView
+                    android:id="@+id/r{i}_res"
+                    android:layout_width="16dp"
+                    android:layout_height="wrap_content"
+                    android:textSize="12sp"
+                    android:textStyle="bold" />
+                <TextView
+                    android:id="@+id/r{i}_main"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:ellipsize="end"
+                    android:maxLines="1"
+                    android:textColor="#F4EFE6"
+                    android:textSize="12sp" />
+            </LinearLayout>
+            <TextView
+                android:id="@+id/r{i}_pl"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="16dp"
+                android:ellipsize="end"
+                android:maxLines="1"
+                android:textColor="#9AA3B5"
+                android:textSize="10sp" />
+        </LinearLayout>"""
+    stat = lambda i, label: f"""
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginRight="16dp"
+                android:orientation="vertical">
+                <TextView
+                    android:id="@+id/{i}"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textColor="#F4EFE6"
+                    android:textSize="26sp"
+                    android:textStyle="bold" />
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="{label}"
+                    android:textColor="#9AA3B5"
+                    android:textSize="10sp" />
+            </LinearLayout>"""
+    return f"""<?xml version="1.0" encoding="utf-8"?>
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:id="@+id/root"
     android:layout_width="match_parent"
@@ -157,133 +218,102 @@ FILES["app/src/main/res/layout/widget.xml"] = r'''<?xml version="1.0" encoding="
     android:orientation="horizontal"
     android:padding="14dp">
 
-    <ImageView
-        android:id="@+id/photo"
-        android:layout_width="84dp"
-        android:layout_height="100dp"
-        android:layout_marginRight="12dp"
-        android:scaleType="centerCrop" />
-
     <LinearLayout
+        android:id="@+id/left"
         android:layout_width="0dp"
         android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <ImageView
+            android:id="@+id/photo"
+            android:layout_width="84dp"
+            android:layout_height="100dp"
+            android:layout_marginRight="12dp"
+            android:scaleType="centerCrop" />
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/kicker"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:maxLines="1"
+                android:text="KRAUNAMA…"
+                android:textColor="#FF8A2A"
+                android:textSize="10sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/name"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:ellipsize="end"
+                android:maxLines="1"
+                android:textColor="#F4EFE6"
+                android:textSize="20sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/meta"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:ellipsize="end"
+                android:maxLines="2"
+                android:textColor="#9AA3B5"
+                android:textSize="12sp" />
+
+            <LinearLayout
+                android:id="@+id/stats"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:orientation="horizontal">{stat("pts", "tšk.")}{stat("reb", "atk.")}{stat("ast", "perd.")}
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/tag"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:background="@drawable/tag_bg"
+                android:paddingLeft="7dp"
+                android:paddingRight="7dp"
+                android:paddingTop="2dp"
+                android:paddingBottom="2dp"
+                android:textColor="#1A0C00"
+                android:textSize="10sp"
+                android:textStyle="bold"
+                android:visibility="gone" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/right"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="16dp"
         android:layout_weight="1"
         android:orientation="vertical">
 
         <TextView
-            android:id="@+id/kicker"
+            android:id="@+id/rhead"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:maxLines="1"
-            android:text="KRAUNAMA…"
             android:textColor="#FF8A2A"
             android:textSize="10sp"
-            android:textStyle="bold" />
-
-        <TextView
-            android:id="@+id/name"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:ellipsize="end"
-            android:maxLines="1"
-            android:textColor="#F4EFE6"
-            android:textSize="20sp"
-            android:textStyle="bold" />
-
-        <TextView
-            android:id="@+id/meta"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:ellipsize="end"
-            android:maxLines="2"
-            android:textColor="#9AA3B5"
-            android:textSize="12sp" />
-
-        <LinearLayout
-            android:id="@+id/stats"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="6dp"
-            android:orientation="horizontal">
-
-            <LinearLayout
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:layout_marginRight="16dp"
-                android:orientation="vertical">
-                <TextView
-                    android:id="@+id/pts"
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:textColor="#F4EFE6"
-                    android:textSize="26sp"
-                    android:textStyle="bold" />
-                <TextView
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:text="tšk."
-                    android:textColor="#9AA3B5"
-                    android:textSize="10sp" />
-            </LinearLayout>
-
-            <LinearLayout
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:layout_marginRight="16dp"
-                android:orientation="vertical">
-                <TextView
-                    android:id="@+id/reb"
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:textColor="#F4EFE6"
-                    android:textSize="26sp"
-                    android:textStyle="bold" />
-                <TextView
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:text="atk."
-                    android:textColor="#9AA3B5"
-                    android:textSize="10sp" />
-            </LinearLayout>
-
-            <LinearLayout
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:layout_marginRight="16dp"
-                android:orientation="vertical">
-                <TextView
-                    android:id="@+id/ast"
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:textColor="#F4EFE6"
-                    android:textSize="26sp"
-                    android:textStyle="bold" />
-                <TextView
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:text="perd."
-                    android:textColor="#9AA3B5"
-                    android:textSize="10sp" />
-            </LinearLayout>
-        </LinearLayout>
-
-        <TextView
-            android:id="@+id/tag"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="4dp"
-            android:background="@drawable/tag_bg"
-            android:paddingLeft="7dp"
-            android:paddingRight="7dp"
-            android:paddingTop="2dp"
-            android:paddingBottom="2dp"
-            android:textColor="#1A0C00"
-            android:textSize="10sp"
-            android:textStyle="bold"
-            android:visibility="gone" />
+            android:textStyle="bold" />{rows}
     </LinearLayout>
 </LinearLayout>
-'''
+"""
+
+FILES["app/src/main/res/layout/widget.xml"] = _layout()
 
 FILES["app/src/main/java/lt/ncaa/tracker/WidgetProvider.java"] = r'''package lt.ncaa.tracker;
 
@@ -295,12 +325,14 @@ import android.content.Intent;
 import android.content.SharedPreferences;
 import android.graphics.Bitmap;
 import android.graphics.BitmapFactory;
+import android.graphics.Color;
 import android.net.Uri;
 import android.os.Build;
 import android.os.Bundle;
 import android.view.View;
 import android.widget.RemoteViews;
 
+import org.json.JSONArray;
 import org.json.JSONObject;
 
 import java.io.ByteArrayOutputStream;
@@ -309,11 +341,13 @@ import java.net.HttpURLConnection;
 import java.net.URL;
 import java.util.Locale;
 
-/** Vakaro žaidėjo valdiklis: ima data/widget.json iš GitHub Pages ir piešia RemoteViews. */
+/** Vakaro žaidėjas + vakaro rezultatai. Rodo tiek rezultatų, kiek telpa pagal valdiklio dydį. */
 public class WidgetProvider extends AppWidgetProvider {
 
     static final String BASE = "https://andriuspanama.github.io/lt-ncaa-tracker/";
     static final String JSON_URL = BASE + "data/widget.json";
+    static final int ROWS = 10;
+    static final int ROW_DP = 36;      // vienos rezultato eilutės aukštis (dp)
 
     @Override
     public void onUpdate(final Context context, final AppWidgetManager manager, final int[] ids) {
@@ -361,12 +395,20 @@ public class WidgetProvider extends AppWidgetProvider {
             }
         }
         for (int id : ids) {
-            m.updateAppWidget(id, build(c, o, photo));
+            Bundle opt = m.getAppWidgetOptions(id);
+            int w = opt == null ? 0 : opt.getInt(AppWidgetManager.OPTION_APPWIDGET_MIN_WIDTH, 0);
+            int h = opt == null ? 0 : opt.getInt(AppWidgetManager.OPTION_APPWIDGET_MIN_HEIGHT, 0);
+            m.updateAppWidget(id, build(c, o, photo, w, h));
         }
     }
 
-    static RemoteViews build(Context c, JSONObject o, Bitmap photo) {
+    static int idOf(Context c, String name) {
+        return c.getResources().getIdentifier(name, "id", c.getPackageName());
+    }
+
+    static RemoteViews build(Context c, JSONObject o, Bitmap photo, int wdp, int hdp) {
         RemoteViews v = new RemoteViews(c.getPackageName(), R.layout.widget);
+        v.setViewVisibility(R.id.right, View.GONE);
         if (o == null) {
             v.setTextViewText(R.id.kicker, "NEPAVYKO ĮKELTI");
             v.setTextViewText(R.id.name, "LT NCAA");
@@ -398,6 +440,45 @@ public class WidgetProvider extends AppWidgetProvider {
         } else {
             v.setViewVisibility(R.id.photo, View.GONE);
         }
+
+        // --- rezultatai: tiek eilučių, kiek telpa ---
+        JSONArray games = o.optJSONArray("games");
+        int total = games == null ? 0 : games.length();
+        int fit = hdp > 0 ? (hdp - 28 - 22) / ROW_DP : 4;
+        int n = Math.max(0, Math.min(Math.min(fit, ROWS), total));
+        boolean wide = wdp == 0 || wdp >= 300;
+        if (wide && n > 0) {
+            v.setViewVisibility(R.id.right, View.VISIBLE);
+            v.setTextViewText(R.id.rhead, ("Rezultatai · " + o.optString("date_lt")
+                    + (total > n ? " · +" + (total - n) : "")).toUpperCase(new Locale("lt")));
+            for (int i = 0; i < ROWS; i++) {
+                int row = idOf(c, "r" + i);
+                if (i >= n) {
+                    v.setViewVisibility(row, View.GONE);
+                    continue;
+                }
+                JSONObject g = games.optJSONObject(i);
+                if (g == null) {
+                    v.setViewVisibility(row, View.GONE);
+                    continue;
+                }
+                boolean win = "W".equals(g.optString("result"));
+                int res = idOf(c, "r" + i + "_res");
+                v.setViewVisibility(row, View.VISIBLE);
+                v.setTextViewText(res, win ? "W" : "L");
+                v.setTextColor(res, Color.parseColor(win ? "#3DDC97" : "#FF6B6B"));
+                v.setTextViewText(idOf(c, "r" + i + "_main"), g.optString("team") + " " + g.optString("score") + " "
+                        + (g.optBoolean("home") ? "vs " : "@ ") + g.optString("opp"));
+                JSONArray pl = g.optJSONArray("players");
+                StringBuilder sb = new StringBuilder();
+                for (int k = 0; pl != null && k < pl.length(); k++) {
+                    if (k > 0) sb.append(" · ");
+                    sb.append(pl.optString(k));
+                }
+                v.setTextViewText(idOf(c, "r" + i + "_pl"), sb.toString());
+            }
+        }
+
         String url = o.optString("url");
         v.setOnClickPendingIntent(R.id.root, open(c, url.length() > 0 ? url : BASE + "index.html"));
         return v;
