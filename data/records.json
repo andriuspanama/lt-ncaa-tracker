@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-14",
- "newest": "2026-12-13",
+ "updated": "2026-12-15",
+ "newest": "2026-12-14",
  "players": {
   "motiejus-krivas": {
    "gp": 11,
@@ -388,7 +388,7 @@
    "new": []
   },
   "armandas-bancevicius": {
-   "gp": 10,
+   "gp": 11,
    "records": {
     "pts": {
      "v": 9,
@@ -413,9 +413,9 @@
     },
     "stl": {
      "v": 2,
-     "date": "2026-11-15",
-     "eid": "401926733",
-     "opp": "Ecclesia Royals",
+     "date": "2026-12-14",
+     "eid": "401926737",
+     "opp": "Northwestern State Demons",
      "home": true
     },
     "blk": {
@@ -494,27 +494,27 @@
    "new": []
   },
   "gabrielius-bubnys": {
-   "gp": 9,
+   "gp": 10,
    "records": {
     "pts": {
-     "v": 10,
-     "date": "2026-11-15",
-     "eid": "401926733",
-     "opp": "Ecclesia Royals",
+     "v": 20,
+     "date": "2026-12-14",
+     "eid": "401926737",
+     "opp": "Northwestern State Demons",
      "home": true
     },
     "reb": {
      "v": 4,
-     "date": "2026-12-09",
-     "eid": "401926736",
-     "opp": "North Alabama Lions",
-     "home": false
+     "date": "2026-12-14",
+     "eid": "401926737",
+     "opp": "Northwestern State Demons",
+     "home": true
     },
     "ast": {
      "v": 1,
-     "date": "2026-11-15",
-     "eid": "401926733",
-     "opp": "Ecclesia Royals",
+     "date": "2026-12-14",
+     "eid": "401926737",
+     "opp": "Northwestern State Demons",
      "home": true
     },
     "stl": {
@@ -525,15 +525,33 @@
      "home": true
     },
     "tpm": {
-     "v": 2,
-     "date": "2026-11-15",
-     "eid": "401926733",
-     "opp": "Ecclesia Royals",
+     "v": 3,
+     "date": "2026-12-14",
+     "eid": "401926737",
+     "opp": "Northwestern State Demons",
      "home": true
     }
    },
-   "counts": {},
-   "new": []
+   "counts": {
+    "p20": 1,
+    "t3": 1
+   },
+   "new": [
+    {
+     "stat": "pts",
+     "v": 20,
+     "prev": 10,
+     "date": "2026-12-14",
+     "opp": "Northwestern State Demons"
+    },
+    {
+     "stat": "tpm",
+     "v": 3,
+     "prev": 2,
+     "date": "2026-12-14",
+     "opp": "Northwestern State Demons"
+    }
+   ]
   },
   "matas-buteliauskas": {
    "gp": 10,
@@ -1728,7 +1746,7 @@
    "new": []
   },
   "nikas-stuknys": {
-   "gp": 12,
+   "gp": 13,
    "records": {
     "pts": {
      "v": 9,
@@ -1769,18 +1787,10 @@
    "counts": {
     "s3": 1
    },
-   "new": [
-    {
-     "stat": "stl",
-     "v": 3,
-     "prev": 2,
-     "date": "2026-12-09",
-     "opp": "North Alabama Lions"
-    }
-   ]
+   "new": []
   },
   "arminas-vilkas": {
-   "gp": 12,
+   "gp": 13,
    "records": {
     "pts": {
      "v": 20,
@@ -1812,10 +1822,10 @@
     },
     "blk": {
      "v": 2,
-     "date": "2026-11-02",
-     "eid": "401919001",
-     "opp": "Tulane Green Wave",
-     "home": false
+     "date": "2026-12-14",
+     "eid": "401926737",
+     "opp": "Northwestern State Demons",
+     "home": true
     }
    },
    "counts": {
