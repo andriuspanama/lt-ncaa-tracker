@@ -4669,9 +4669,9 @@
   "team": "California Baptist",
   "opponent": "UC Davis Aggies",
   "home": false,
-  "state": "in",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "53",
+  "against": "71",
   "opp_rank": null
  },
  {
@@ -4680,9 +4680,9 @@
   "team": "Arizona State Sun Devils",
   "opponent": "Oregon State Beavers",
   "home": false,
-  "state": "pre",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "81",
+  "against": "83",
   "opp_rank": null
  },
  {

@@ -2,6 +2,22 @@
  "updated": "2026-12-15",
  "items": [
   {
+   "id": "paulius-murauskas",
+   "name": "Paulius Murauskas",
+   "team": "Arizona State Sun Devils",
+   "date": "2026-12-14",
+   "opp": "Oregon State Beavers",
+   "home": false,
+   "res": "L",
+   "score": "81-83",
+   "pts": 25,
+   "reb": 8,
+   "ast": 6,
+   "stl": 1,
+   "blk": 0,
+   "gs": 18.1
+  },
+  {
    "id": "gabrielius-bubnys",
    "name": "Gabrielius Bubnys",
    "team": "UT Martin",
@@ -80,6 +96,22 @@
    "stl": 2,
    "blk": 1,
    "gs": 1.5
+  },
+  {
+   "id": "justas-stonkus",
+   "name": "Justas Stonkus",
+   "team": "California Baptist",
+   "date": "2026-12-14",
+   "opp": "UC Davis Aggies",
+   "home": false,
+   "res": "L",
+   "score": "53-71",
+   "pts": 0,
+   "reb": 0,
+   "ast": 0,
+   "stl": 0,
+   "blk": 0,
+   "gs": -7.0
   }
  ]
 }

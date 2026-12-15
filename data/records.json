@@ -109,7 +109,7 @@
    "new": []
   },
   "paulius-murauskas": {
-   "gp": 10,
+   "gp": 11,
    "records": {
     "pts": {
      "v": 33,
@@ -126,10 +126,10 @@
      "home": false
     },
     "ast": {
-     "v": 4,
-     "date": "2026-12-05",
-     "eid": "401906809",
-     "opp": "Oklahoma Sooners",
+     "v": 6,
+     "date": "2026-12-14",
+     "eid": "401921737",
+     "opp": "Oregon State Beavers",
      "home": false
     },
     "stl": {
@@ -156,13 +156,21 @@
    },
    "counts": {
     "dd": 4,
-    "p20": 10,
+    "p20": 11,
     "p30": 2,
     "t3": 2,
     "b3": 1,
     "ft": 2
    },
-   "new": []
+   "new": [
+    {
+     "stat": "ast",
+     "v": 6,
+     "prev": 4,
+     "date": "2026-12-14",
+     "opp": "Oregon State Beavers"
+    }
+   ]
   },
   "jokubas-rudaitis": {
    "gp": 4,
@@ -1700,7 +1708,7 @@
    "new": []
   },
   "justas-stonkus": {
-   "gp": 10,
+   "gp": 11,
    "records": {
     "pts": {
      "v": 22,
