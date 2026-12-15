@@ -46,6 +46,37 @@ def games_of_day(rows, day, locs):
                     "score": score(g), "players": pl})
     return out
 
+MON_S = ["saus.", "vas.", "kov.", "bal.", "geg.", "birž.", "liep.", "rugp.", "rugs.", "spal.", "lapkr.", "gruod."]
+
+def team_color(team):
+    try: T = json.load(open("data/conferences.json", encoding="utf-8"))["teams"]
+    except Exception: return ""
+    c = (T.get(team) or {}).get("color") or ""
+    return c if len(c) == 6 else ""
+
+def upcoming(players, locs, limit=3):
+    """Artimiausios rungtynės su lietuviais (Lietuvos laiku)."""
+    try:
+        from zoneinfo import ZoneInfo
+        tz = ZoneInfo("Europe/Vilnius")
+    except Exception: tz = dt.timezone.utc
+    try: sched = json.load(open("data/schedule.json", encoding="utf-8"))
+    except Exception: return []
+    now = dt.datetime.now(dt.timezone.utc); by = {}
+    for g in sched:
+        if g.get("state") != "pre": continue
+        try: t = dt.datetime.strptime(g["date"], "%Y-%m-%dT%H:%MZ").replace(tzinfo=dt.timezone.utc)
+        except Exception: continue
+        if t < now: continue
+        e = by.setdefault(g["event_id"], {"t": t, "g": g, "pl": []})
+        e["pl"] += [short_name(p["name"]) for p in players if p["team"] == g["team"]]
+    out = []
+    for e in sorted(by.values(), key=lambda x: x["t"])[:limit]:
+        g, lt = e["g"], e["t"].astimezone(tz)
+        out.append({"team": locs(g["team"]), "opp": locs(g["opponent"]), "home": bool(g.get("home")),
+                    "when": f"{MON_S[lt.month - 1]} {lt.day} d. {lt:%H:%M}", "players": e["pl"]})
+    return out
+
 def make_locs():
     try: T = json.load(open("data/conferences.json", encoding="utf-8"))["teams"]
     except Exception: T = {}
@@ -69,7 +100,7 @@ def run():
     today = sorted((r for r in rows if r[2]["date"] == day), key=lambda r: -r[0])
     best = row(today[0][1], today[0][2])
     out = {"updated": dt.datetime.now(dt.timezone.utc).isoformat(timespec="minutes"), "title": "Vakaro žaidėjas", **best,
-           "top3": [row(p, g) for _, p, g in today[:3]], "games": games_of_day(rows, day, make_locs()), "site": BASE + "/index.html"}
+           "top3": [row(p, g) for _, p, g in today[:3]], "games": games_of_day(rows, day, make_locs()), "upcoming": upcoming(players, make_locs()), "color": team_color(best["team"]), "site": BASE + "/index.html"}
     json.dump(out, open("data/widget.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print("widget.json:", best["name"], best["line"])
 

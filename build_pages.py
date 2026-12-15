@@ -39,4 +39,7 @@ if __name__ == "__main__":
     open("sitemap.xml", "w").write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(f"<url><loc>{u}</loc></url>\n" for u in urls) + "</urlset>\n")
     print("Sukurta puslapių:", len(players))
 
-    import build_widget; build_widget.run()      # data/widget.json valdikliams
+    try:
+        import build_widget; build_widget.run()      # data/widget.json valdikliui (kiekvieną kartą šviežias)
+    except Exception as ex:
+        print("Valdiklio duomenų klaida:", str(ex)[:80])
