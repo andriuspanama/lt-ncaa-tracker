@@ -4724,9 +4724,9 @@
   "team": "BYU",
   "opponent": "Weber State Wildcats",
   "home": true,
-  "state": "in",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "106",
+  "against": "57",
   "opp_rank": null
  },
  {
@@ -4735,9 +4735,9 @@
   "team": "Clemson Tigers",
   "opponent": "South Carolina Gamecocks",
   "home": false,
-  "state": "in",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "66",
+  "against": "57",
   "opp_rank": null
  },
  {
@@ -4746,9 +4746,9 @@
   "team": "Mercer",
   "opponent": "New Mexico Lobos",
   "home": false,
-  "state": "in",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "77",
+  "against": "92",
   "opp_rank": null
  },
  {
@@ -4757,9 +4757,9 @@
   "team": "New Mexico",
   "opponent": "Mercer Bears",
   "home": true,
-  "state": "in",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "92",
+  "against": "77",
   "opp_rank": null
  },
  {
@@ -4768,9 +4768,9 @@
   "team": "South Carolina",
   "opponent": "Clemson Tigers",
   "home": true,
-  "state": "in",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "57",
+  "against": "66",
   "opp_rank": null
  },
  {

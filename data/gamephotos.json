@@ -252,6 +252,17 @@
     "link": "http://www.espn.com/ncb/recap?gameId=401918061",
     "player": "nojus-indrusaitis"
    }
+  ],
+  "401918080": [
+   {
+    "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1216/3090f4a5-6f20-46cc-946c-170dad907ee1/3090f4a5-6f20-46cc-946c-170dad907ee1.jpg",
+    "caption": "Clemson Tigers vs. South Carolina Gamecocks: Game Highlights Clemson Tigers vs. South Carolina Gamecocks: Game Highlights",
+    "credit": null,
+    "w": 576,
+    "h": 324,
+    "link": "http://www.espn.com/ncb/recap?gameId=401918080",
+    "player": "liutauras-lelevicius"
+   }
   ]
  },
  "checked": {
@@ -568,7 +579,10 @@
   "401926737": "2026-12-16",
   "401921737": "2026-12-16",
   "401911527": "2026-12-16",
-  "401926110": "2026-12-16"
+  "401926110": "2026-12-16",
+  "401918080": "2026-12-16",
+  "401921744": "2026-12-16",
+  "401924900": "2026-12-16"
  },
  "videos": {
   "401920692": [
@@ -1223,6 +1237,13 @@
     "player": "augustinas-kiudulas",
     "headline": "Western Michigan defeats Toledo 75-66",
     "link": "http://www.espn.com/ncb/recap?gameId=401911050"
+   }
+  ],
+  "401918080": [
+   {
+    "player": "liutauras-lelevicius",
+    "headline": "Clemson beats South Carolina 66-57 behind Liutauras Lelevicius' 20 points",
+    "link": "http://www.espn.com/ncb/recap?gameId=401918080"
    }
   ]
  }

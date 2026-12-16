@@ -293,7 +293,7 @@
    ]
   },
   "liutauras-lelevicius": {
-   "gp": 10,
+   "gp": 11,
    "records": {
     "pts": {
      "v": 21,
@@ -310,25 +310,25 @@
      "home": false
     },
     "ast": {
-     "v": 2,
-     "date": "2026-12-12",
-     "eid": "401918079",
-     "opp": "TCU Horned Frogs",
+     "v": 3,
+     "date": "2026-12-15",
+     "eid": "401918080",
+     "opp": "South Carolina Gamecocks",
      "home": false
     },
     "stl": {
      "v": 1,
-     "date": "2026-12-12",
-     "eid": "401918079",
-     "opp": "TCU Horned Frogs",
+     "date": "2026-12-15",
+     "eid": "401918080",
+     "opp": "South Carolina Gamecocks",
      "home": false
     },
     "blk": {
      "v": 1,
-     "date": "2026-12-06",
-     "eid": "401918078",
-     "opp": "Le Moyne Dolphins",
-     "home": true
+     "date": "2026-12-15",
+     "eid": "401918080",
+     "opp": "South Carolina Gamecocks",
+     "home": false
     },
     "tpm": {
      "v": 5,
@@ -340,7 +340,7 @@
    },
    "counts": {
     "dd": 1,
-    "p20": 1,
+    "p20": 2,
     "t3": 1,
     "ft": 1
    },
@@ -448,7 +448,7 @@
    "new": []
   },
   "alex-bieliauskas": {
-   "gp": 10,
+   "gp": 11,
    "records": {
     "pts": {
      "v": 25,
@@ -664,20 +664,27 @@
    "new": []
   },
   "dovydas-buika": {
-   "gp": 1,
+   "gp": 2,
    "records": {
+    "pts": {
+     "v": 3,
+     "date": "2026-12-15",
+     "eid": "401921744",
+     "opp": "Weber State Wildcats",
+     "home": true
+    },
     "reb": {
-     "v": 1,
-     "date": "2026-12-12",
-     "eid": "401920162",
-     "opp": "Cal State Fullerton Titans",
+     "v": 3,
+     "date": "2026-12-15",
+     "eid": "401921744",
+     "opp": "Weber State Wildcats",
      "home": true
     },
     "ast": {
      "v": 1,
-     "date": "2026-12-12",
-     "eid": "401920162",
-     "opp": "Cal State Fullerton Titans",
+     "date": "2026-12-15",
+     "eid": "401921744",
+     "opp": "Weber State Wildcats",
      "home": true
     },
     "blk": {
@@ -685,6 +692,13 @@
      "date": "2026-12-12",
      "eid": "401920162",
      "opp": "Cal State Fullerton Titans",
+     "home": true
+    },
+    "tpm": {
+     "v": 1,
+     "date": "2026-12-15",
+     "eid": "401921744",
+     "opp": "Weber State Wildcats",
      "home": true
     }
    },
@@ -1484,7 +1498,7 @@
    "new": []
   },
   "petras-padegimas": {
-   "gp": 11,
+   "gp": 12,
    "records": {
     "pts": {
      "v": 4,
@@ -1502,9 +1516,9 @@
     },
     "ast": {
      "v": 1,
-     "date": "2026-12-08",
-     "eid": "401921736",
-     "opp": "Arizona State Sun Devils",
+     "date": "2026-12-15",
+     "eid": "401924900",
+     "opp": "New Mexico Lobos",
      "home": false
     },
     "stl": {
@@ -1526,46 +1540,70 @@
    "new": []
   },
   "rytis-petraitis": {
-   "gp": 7,
+   "gp": 8,
    "records": {
     "pts": {
-     "v": 6,
-     "date": "2026-11-25",
-     "eid": "401924897",
-     "opp": "Mississippi Valley State Delta Devils",
+     "v": 19,
+     "date": "2026-12-15",
+     "eid": "401924900",
+     "opp": "Mercer Bears",
      "home": true
     },
     "reb": {
-     "v": 8,
-     "date": "2026-11-25",
-     "eid": "401924897",
-     "opp": "Mississippi Valley State Delta Devils",
+     "v": 9,
+     "date": "2026-12-15",
+     "eid": "401924900",
+     "opp": "Mercer Bears",
      "home": true
     },
     "ast": {
-     "v": 1,
-     "date": "2026-12-12",
-     "eid": "401917568",
-     "opp": "Saint Mary's Gaels",
+     "v": 4,
+     "date": "2026-12-15",
+     "eid": "401924900",
+     "opp": "Mercer Bears",
      "home": true
     },
     "stl": {
-     "v": 2,
-     "date": "2026-12-05",
-     "eid": "401924899",
-     "opp": "New Mexico State Aggies",
+     "v": 3,
+     "date": "2026-12-15",
+     "eid": "401924900",
+     "opp": "Mercer Bears",
      "home": true
     },
     "blk": {
      "v": 1,
-     "date": "2026-12-12",
-     "eid": "401917568",
-     "opp": "Saint Mary's Gaels",
+     "date": "2026-12-15",
+     "eid": "401924900",
+     "opp": "Mercer Bears",
      "home": true
     }
    },
-   "counts": {},
-   "new": []
+   "counts": {
+    "s3": 1
+   },
+   "new": [
+    {
+     "stat": "pts",
+     "v": 19,
+     "prev": 6,
+     "date": "2026-12-15",
+     "opp": "Mercer Bears"
+    },
+    {
+     "stat": "reb",
+     "v": 9,
+     "prev": 8,
+     "date": "2026-12-15",
+     "opp": "Mercer Bears"
+    },
+    {
+     "stat": "stl",
+     "v": 3,
+     "prev": 2,
+     "date": "2026-12-15",
+     "opp": "Mercer Bears"
+    }
+   ]
   },
   "dominykas-pleta": {
    "gp": 11,

@@ -2,6 +2,38 @@
  "updated": "2026-12-16",
  "items": [
   {
+   "id": "rytis-petraitis",
+   "name": "Rytis Petraitis",
+   "team": "New Mexico",
+   "date": "2026-12-15",
+   "opp": "Mercer Bears",
+   "home": true,
+   "res": "W",
+   "score": "92-77",
+   "pts": 19,
+   "reb": 9,
+   "ast": 4,
+   "stl": 3,
+   "blk": 1,
+   "gs": 26.5
+  },
+  {
+   "id": "liutauras-lelevicius",
+   "name": "Liutauras Lelevičius",
+   "team": "Clemson Tigers",
+   "date": "2026-12-15",
+   "opp": "South Carolina Gamecocks",
+   "home": false,
+   "res": "W",
+   "score": "66-57",
+   "pts": 20,
+   "reb": 7,
+   "ast": 3,
+   "stl": 1,
+   "blk": 1,
+   "gs": 20.8
+  },
+  {
    "id": "paulius-murauskas",
    "name": "Paulius Murauskas",
    "team": "Arizona State Sun Devils",
@@ -80,6 +112,22 @@
    "stl": 2,
    "blk": 1,
    "gs": 1.5
+  },
+  {
+   "id": "alex-bieliauskas",
+   "name": "Alex Bieliauskas",
+   "team": "South Carolina",
+   "date": "2026-12-15",
+   "opp": "Clemson Tigers",
+   "home": true,
+   "res": "L",
+   "score": "57-66",
+   "pts": 0,
+   "reb": 3,
+   "ast": 0,
+   "stl": 0,
+   "blk": 0,
+   "gs": -3.8
   },
   {
    "id": "justas-stonkus",
