@@ -39,10 +39,20 @@ android {
         versionName = '1.' + (System.getenv('VER_CODE') ?: '0')
     }
 
+    signingConfigs {
+        release {                                    // visada tas pats raktas – naujas APK atsinaujina ant seno
+            storeFile file('release.p12')
+            storePassword 'ltncaa123'
+            keyAlias 'ltncaa'
+            keyPassword 'ltncaa123'
+            storeType 'pkcs12'
+        }
+    }
+
     buildTypes {
         release {
             minifyEnabled false
-            signingConfig signingConfigs.debug   // paprastas parašas: APK įdiegiamas be raktų
+            signingConfig signingConfigs.release
         }
     }
 
@@ -310,7 +320,7 @@ def _layout():
                     android:textColor="#9AA3B5"
                     android:textSize="11sp" />
 
-                <View
+                <ImageView
                     android:id="@+id/accent"
                     android:layout_width="40dp"
                     android:layout_height="3dp"
@@ -736,10 +746,53 @@ public class MainActivity extends Activity {
 }
 '''
 
+# Parašo raktas (PKCS12). Jis viešas repozitorijoje – skirtas tik tam, kad kiekvienas APK būtų pasirašytas tuo pačiu raktu.
+KEYSTORE_B64 = (
+    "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"
+    "HKfRAgInEA=="
+)
+
 if __name__ == "__main__":
     for path, text in FILES.items():
         full = os.path.join("apk", "android", path)
         os.makedirs(os.path.dirname(full), exist_ok=True)
         with open(full, "w", encoding="utf-8", newline="\n") as f:
             f.write(text)
+    import base64
+    with open(os.path.join("apk", "android", "app", "release.p12"), "wb") as f:
+        f.write(base64.b64decode(KEYSTORE_B64))
     print("Android projektas sukurtas:", len(FILES), "failai")
