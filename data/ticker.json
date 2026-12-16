@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "items": [
   {
    "id": "paulius-murauskas",
@@ -34,38 +34,6 @@
    "gs": 17.6
   },
   {
-   "id": "titas-sargiunas",
-   "name": "Titas Sargiūnas",
-   "team": "Lipscomb",
-   "date": "2026-12-13",
-   "opp": "Eastern Kentucky Colonels",
-   "home": false,
-   "res": "L",
-   "score": "103-105",
-   "pts": 20,
-   "reb": 6,
-   "ast": 3,
-   "stl": 0,
-   "blk": 0,
-   "gs": 12.4
-  },
-  {
-   "id": "dominykas-pleta",
-   "name": "Dominykas Pleta",
-   "team": "Iowa State",
-   "date": "2026-12-13",
-   "opp": "North Carolina Central Eagles",
-   "home": true,
-   "res": "W",
-   "score": "93-42",
-   "pts": 12,
-   "reb": 10,
-   "ast": 0,
-   "stl": 1,
-   "blk": 0,
-   "gs": 12.2
-  },
-  {
    "id": "arminas-vilkas",
    "name": "Arminas Vilkas",
    "team": "UT Martin",
@@ -80,6 +48,22 @@
    "stl": 0,
    "blk": 2,
    "gs": 5.7
+  },
+  {
+   "id": "gabrielius-jokubauskas",
+   "name": "Gabrielius Jokubauskas",
+   "team": "Northern Kentucky",
+   "date": "2026-12-15",
+   "opp": "East Tennessee State Buccaneers",
+   "home": false,
+   "res": "L",
+   "score": "66-84",
+   "pts": 5,
+   "reb": 2,
+   "ast": 2,
+   "stl": 0,
+   "blk": 1,
+   "gs": 3.0
   },
   {
    "id": "armandas-bancevicius",

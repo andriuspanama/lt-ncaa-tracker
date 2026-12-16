@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-15",
- "newest": "2026-12-14",
+ "updated": "2026-12-16",
+ "newest": "2026-12-15",
  "players": {
   "motiejus-krivas": {
    "gp": 11,
@@ -1095,7 +1095,7 @@
    "new": []
   },
   "gabrielius-jokubauskas": {
-   "gp": 11,
+   "gp": 12,
    "records": {
     "pts": {
      "v": 10,
@@ -1113,10 +1113,10 @@
     },
     "ast": {
      "v": 2,
-     "date": "2026-12-11",
-     "eid": "401925928",
-     "opp": "South Carolina State Bulldogs",
-     "home": true
+     "date": "2026-12-15",
+     "eid": "401926110",
+     "opp": "East Tennessee State Buccaneers",
+     "home": false
     },
     "stl": {
      "v": 1,

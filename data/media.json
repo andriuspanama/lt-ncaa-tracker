@@ -916,6 +916,12 @@
     "id": "4TdDid6ZqM0",
     "title": "Fullerton vs. Cal Game Highlights |  2025-26 ACC Men’s Basketball",
     "ch": "ACC Digital Network"
+   },
+   "full": {
+    "kind": "yt",
+    "id": "A5YndcTMomo",
+    "title": "UC Riverside vs. Cal Full Game Replay | 2026-27 ACC Men's Basketball",
+    "ch": "ACC Digital Network"
    }
   },
   "401920313": {
@@ -998,7 +1004,17 @@
     "ch": "Iowa State Men's Basketball",
     "auto": true
    }
+  },
+  "401926110": {
+   "hl": {
+    "kind": "espn",
+    "title": "Northern Kentucky Norse vs. East Tennessee State Buccaneers: Game Highlights",
+    "thumb": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1216/dfe5ac0d-625c-4a31-9893-1845d323661f/dfe5ac0d-625c-4a31-9893-1845d323661f.jpg",
+    "src": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1216/dfe5ac0d-625c-4a31-9893-1845d323661f/dfe5ac0d-625c-4a31-9893-1845d323661f.mp4",
+    "link": "https://www.espn.com/video/clip/_/id/50794296/game-highlights",
+    "dur": 84
+   }
   }
  },
- "updated": "2026-12-15T14:05:17+00:00"
+ "updated": "2026-12-16T02:37:22+00:00"
 }

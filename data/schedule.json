@@ -4691,9 +4691,9 @@
   "team": "UT Arlington",
   "opponent": "LeTourneau Yellow Jackets",
   "home": true,
-  "state": "pre",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "102",
+  "against": "60",
   "opp_rank": null
  },
  {
@@ -4702,9 +4702,9 @@
   "team": "Campbell",
   "opponent": "Duke Blue Devils",
   "home": false,
-  "state": "pre",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "69",
+  "against": "80",
   "opp_rank": 6
  },
  {
@@ -4713,9 +4713,9 @@
   "team": "Northern Kentucky",
   "opponent": "East Tennessee State Buccaneers",
   "home": false,
-  "state": "pre",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "66",
+  "against": "84",
   "opp_rank": null
  },
  {
@@ -4724,7 +4724,7 @@
   "team": "BYU",
   "opponent": "Weber State Wildcats",
   "home": true,
-  "state": "pre",
+  "state": "in",
   "for": null,
   "against": null,
   "opp_rank": null
@@ -4735,7 +4735,7 @@
   "team": "Clemson Tigers",
   "opponent": "South Carolina Gamecocks",
   "home": false,
-  "state": "pre",
+  "state": "in",
   "for": null,
   "against": null,
   "opp_rank": null
@@ -4746,7 +4746,7 @@
   "team": "Mercer",
   "opponent": "New Mexico Lobos",
   "home": false,
-  "state": "pre",
+  "state": "in",
   "for": null,
   "against": null,
   "opp_rank": null
@@ -4757,7 +4757,7 @@
   "team": "New Mexico",
   "opponent": "Mercer Bears",
   "home": true,
-  "state": "pre",
+  "state": "in",
   "for": null,
   "against": null,
   "opp_rank": null
@@ -4768,7 +4768,7 @@
   "team": "South Carolina",
   "opponent": "Clemson Tigers",
   "home": true,
-  "state": "pre",
+  "state": "in",
   "for": null,
   "against": null,
   "opp_rank": null
@@ -5281,7 +5281,7 @@
  },
  {
   "event_id": "401917583",
-  "date": "2026-12-21T22:00Z",
+  "date": "2026-12-21T22:30Z",
   "team": "Boise State",
   "opponent": "Santa Clara Broncos",
   "home": true,
@@ -5790,6 +5790,17 @@
   "date": "2026-12-30T02:00Z",
   "team": "Boise State",
   "opponent": "Lamar Cardinals",
+  "home": true,
+  "state": "pre",
+  "for": null,
+  "against": null,
+  "opp_rank": null
+ },
+ {
+  "event_id": "401944365",
+  "date": "2026-12-30T02:00Z",
+  "team": "New Mexico",
+  "opponent": "Northern New Mexico Eagles",
   "home": true,
   "state": "pre",
   "for": null,
