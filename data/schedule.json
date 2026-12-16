@@ -9878,17 +9878,6 @@
   "opp_rank": 3
  },
  {
-  "event_id": "401911365",
-  "date": "2027-02-06T05:00Z",
-  "team": "New Mexico",
-  "opponent": "Grand Canyon Lopes",
-  "home": false,
-  "state": "pre",
-  "for": null,
-  "against": null,
-  "opp_rank": null
- },
- {
   "event_id": "401918182",
   "date": "2027-02-06T17:00Z",
   "team": "California",
@@ -10080,6 +10069,17 @@
   "date": "2027-02-06T23:00Z",
   "team": "FIU",
   "opponent": "Liberty Flames",
+  "home": false,
+  "state": "pre",
+  "for": null,
+  "against": null,
+  "opp_rank": null
+ },
+ {
+  "event_id": "401911365",
+  "date": "2027-02-06T23:30Z",
+  "team": "New Mexico",
+  "opponent": "Grand Canyon Lopes",
   "home": false,
   "state": "pre",
   "for": null,
