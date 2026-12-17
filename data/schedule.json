@@ -4779,7 +4779,7 @@
   "team": "Buffalo",
   "opponent": "Akron Zips",
   "home": true,
-  "state": "pre",
+  "state": "in",
   "for": null,
   "against": null,
   "opp_rank": null
@@ -4790,7 +4790,7 @@
   "team": "Dartmouth Big Green",
   "opponent": "Temple Owls",
   "home": false,
-  "state": "pre",
+  "state": "in",
   "for": null,
   "against": null,
   "opp_rank": null
@@ -4801,7 +4801,7 @@
   "team": "UT Martin",
   "opponent": "Penn State Nittany Lions",
   "home": false,
-  "state": "pre",
+  "state": "in",
   "for": null,
   "against": null,
   "opp_rank": null
@@ -4812,7 +4812,7 @@
   "team": "FIU",
   "opponent": "UCF Knights",
   "home": false,
-  "state": "pre",
+  "state": "in",
   "for": null,
   "against": null,
   "opp_rank": null
@@ -4823,7 +4823,7 @@
   "team": "Georgia State",
   "opponent": "James Madison Dukes",
   "home": false,
-  "state": "pre",
+  "state": "in",
   "for": null,
   "against": null,
   "opp_rank": null
@@ -4834,7 +4834,7 @@
   "team": "Longwood",
   "opponent": "Elon Phoenix",
   "home": false,
-  "state": "pre",
+  "state": "in",
   "for": null,
   "against": null,
   "opp_rank": null
@@ -4845,7 +4845,7 @@
   "team": "Wright State Raiders",
   "opponent": "Stetson Hatters",
   "home": true,
-  "state": "pre",
+  "state": "in",
   "for": null,
   "against": null,
   "opp_rank": null
@@ -4856,9 +4856,9 @@
   "team": "Lipscomb",
   "opponent": "Western Kentucky Hilltoppers",
   "home": false,
-  "state": "pre",
-  "for": null,
-  "against": null,
+  "state": "in",
+  "for": "36",
+  "against": "51",
   "opp_rank": null
  },
  {

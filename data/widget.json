@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T19:02+00:00",
+ "updated": "2026-12-17T01:33+00:00",
  "title": "Vakaro žaidėjas",
  "id": "rytis-petraitis",
  "name": "Rytis Petraitis",
@@ -139,33 +139,32 @@
  ],
  "upcoming": [
   {
-   "team": "Buffalo",
-   "opp": "Akron",
+   "team": "Boise State",
+   "opp": "Utah Valley",
    "home": true,
-   "when": "gruod. 17 d. 01:30",
+   "when": "gruod. 17 d. 04:00",
    "players": [
-    "M. Buteliauskas"
+    "D. Butka",
+    "M. Babraitis"
    ]
   },
   {
-   "team": "Dartmouth",
-   "opp": "Temple Owls",
-   "home": false,
-   "when": "gruod. 17 d. 01:30",
+   "team": "Texas",
+   "opp": "Memphis Tigers",
+   "home": true,
+   "when": "gruod. 17 d. 04:00",
    "players": [
-    "E. Valauskas"
+    "M. Laurenčikas",
+    "M. Vokietaitis"
    ]
   },
   {
-   "team": "UT Martin",
-   "opp": "Penn State",
-   "home": false,
-   "when": "gruod. 17 d. 01:30",
+   "team": "Houston Christian",
+   "opp": "Nicholls",
+   "home": true,
+   "when": "gruod. 18 d. 03:30",
    "players": [
-    "A. Bancevičius",
-    "G. Bubnys",
-    "N. Stuknys",
-    "A. Vilkas"
+    "K. Keinys"
    ]
   }
  ],
