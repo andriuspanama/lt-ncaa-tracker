@@ -218,5 +218,27 @@
   "tpa": 6,
   "ftm": 0,
   "fta": 0
+ },
+ {
+  "event_id": "401911053",
+  "date": "2026-12-16",
+  "opponent": "Akron Zips",
+  "home": true,
+  "result": "L",
+  "score": "73-85",
+  "min": 20,
+  "pts": 5,
+  "reb": 1,
+  "ast": 0,
+  "stl": 1,
+  "blk": 0,
+  "to": 0,
+  "pf": 1,
+  "fgm": 1,
+  "fga": 4,
+  "tpm": 1,
+  "tpa": 4,
+  "ftm": 2,
+  "fta": 2
  }
 ]

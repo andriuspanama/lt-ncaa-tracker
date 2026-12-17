@@ -174,5 +174,27 @@
   "tpa": 8,
   "ftm": 0,
   "fta": 2
+ },
+ {
+  "event_id": "401920242",
+  "date": "2026-12-16",
+  "opponent": "Temple Owls",
+  "home": false,
+  "result": "L",
+  "score": "66-81",
+  "min": 14,
+  "pts": 8,
+  "reb": 3,
+  "ast": 1,
+  "stl": 1,
+  "blk": 0,
+  "to": 4,
+  "pf": 0,
+  "fgm": 1,
+  "fga": 3,
+  "tpm": 1,
+  "tpa": 2,
+  "ftm": 5,
+  "fta": 5
  }
 ]

@@ -4779,9 +4779,9 @@
   "team": "Buffalo",
   "opponent": "Akron Zips",
   "home": true,
-  "state": "in",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "73",
+  "against": "85",
   "opp_rank": null
  },
  {
@@ -4790,9 +4790,9 @@
   "team": "Dartmouth Big Green",
   "opponent": "Temple Owls",
   "home": false,
-  "state": "in",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "66",
+  "against": "81",
   "opp_rank": null
  },
  {
@@ -4801,9 +4801,9 @@
   "team": "UT Martin",
   "opponent": "Penn State Nittany Lions",
   "home": false,
-  "state": "in",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "67",
+  "against": "85",
   "opp_rank": null
  },
  {
@@ -4812,9 +4812,9 @@
   "team": "FIU",
   "opponent": "UCF Knights",
   "home": false,
-  "state": "in",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "85",
+  "against": "76",
   "opp_rank": null
  },
  {
@@ -4823,9 +4823,9 @@
   "team": "Georgia State",
   "opponent": "James Madison Dukes",
   "home": false,
-  "state": "in",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "66",
+  "against": "71",
   "opp_rank": null
  },
  {
@@ -4834,9 +4834,9 @@
   "team": "Longwood",
   "opponent": "Elon Phoenix",
   "home": false,
-  "state": "in",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "85",
+  "against": "90",
   "opp_rank": null
  },
  {
@@ -4845,9 +4845,9 @@
   "team": "Wright State Raiders",
   "opponent": "Stetson Hatters",
   "home": true,
-  "state": "in",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "94",
+  "against": "79",
   "opp_rank": null
  },
  {
@@ -4856,9 +4856,9 @@
   "team": "Lipscomb",
   "opponent": "Western Kentucky Hilltoppers",
   "home": false,
-  "state": "in",
-  "for": "36",
-  "against": "51",
+  "state": "post",
+  "for": "81",
+  "against": "97",
   "opp_rank": null
  },
  {
@@ -4867,20 +4867,9 @@
   "team": "Boise State",
   "opponent": "Utah Valley Wolverines",
   "home": true,
-  "state": "pre",
-  "for": null,
-  "against": null,
-  "opp_rank": null
- },
- {
-  "event_id": "401906873",
-  "date": "2026-12-17T02:00Z",
-  "team": "Texas",
-  "opponent": "Memphis Tigers",
-  "home": true,
-  "state": "pre",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "87",
+  "against": "53",
   "opp_rank": null
  },
  {
@@ -4889,9 +4878,20 @@
   "team": "Utah Valley",
   "opponent": "Boise State Broncos",
   "home": false,
-  "state": "pre",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "53",
+  "against": "87",
+  "opp_rank": null
+ },
+ {
+  "event_id": "401906873",
+  "date": "2026-12-17T02:10Z",
+  "team": "Texas",
+  "opponent": "Memphis Tigers",
+  "home": true,
+  "state": "post",
+  "for": "88",
+  "against": "76",
   "opp_rank": null
  },
  {

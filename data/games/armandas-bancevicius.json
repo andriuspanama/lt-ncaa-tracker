@@ -240,5 +240,27 @@
   "tpa": 1,
   "ftm": 0,
   "fta": 0
+ },
+ {
+  "event_id": "401917180",
+  "date": "2026-12-16",
+  "opponent": "Penn State Nittany Lions",
+  "home": false,
+  "result": "L",
+  "score": "67-85",
+  "min": 14,
+  "pts": 1,
+  "reb": 1,
+  "ast": 0,
+  "stl": 0,
+  "blk": 0,
+  "to": 2,
+  "pf": 0,
+  "fgm": 0,
+  "fga": 2,
+  "tpm": 0,
+  "tpa": 2,
+  "ftm": 1,
+  "fta": 2
  }
 ]

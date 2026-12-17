@@ -240,5 +240,27 @@
   "tpa": 1,
   "ftm": 1,
   "fta": 2
+ },
+ {
+  "event_id": "401920437",
+  "date": "2026-12-16",
+  "opponent": "Utah Valley Wolverines",
+  "home": true,
+  "result": "W",
+  "score": "87-53",
+  "min": 27,
+  "pts": 19,
+  "reb": 7,
+  "ast": 1,
+  "stl": 0,
+  "blk": 0,
+  "to": 1,
+  "pf": 3,
+  "fgm": 8,
+  "fga": 12,
+  "tpm": 0,
+  "tpa": 0,
+  "ftm": 3,
+  "fta": 6
  }
 ]

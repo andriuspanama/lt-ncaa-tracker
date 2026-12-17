@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-17",
- "newest": "2026-12-15",
+ "newest": "2026-12-16",
  "players": {
   "motiejus-krivas": {
    "gp": 11,
@@ -382,8 +382,22 @@
    "new": []
   },
   "modestas-babraitis": {
-   "gp": 3,
+   "gp": 4,
    "records": {
+    "pts": {
+     "v": 2,
+     "date": "2026-12-16",
+     "eid": "401920437",
+     "opp": "Boise State Broncos",
+     "home": false
+    },
+    "reb": {
+     "v": 1,
+     "date": "2026-12-16",
+     "eid": "401920437",
+     "opp": "Boise State Broncos",
+     "home": false
+    },
     "stl": {
      "v": 2,
      "date": "2026-12-05",
@@ -396,7 +410,7 @@
    "new": []
   },
   "armandas-bancevicius": {
-   "gp": 11,
+   "gp": 12,
    "records": {
     "pts": {
      "v": 9,
@@ -502,7 +516,7 @@
    "new": []
   },
   "gabrielius-bubnys": {
-   "gp": 10,
+   "gp": 11,
    "records": {
     "pts": {
      "v": 20,
@@ -520,17 +534,17 @@
     },
     "ast": {
      "v": 1,
-     "date": "2026-12-14",
-     "eid": "401926737",
-     "opp": "Northwestern State Demons",
-     "home": true
+     "date": "2026-12-16",
+     "eid": "401917180",
+     "opp": "Penn State Nittany Lions",
+     "home": false
     },
     "stl": {
      "v": 2,
-     "date": "2026-11-23",
-     "eid": "401921210",
-     "opp": "Temple Owls",
-     "home": true
+     "date": "2026-12-16",
+     "eid": "401917180",
+     "opp": "Penn State Nittany Lions",
+     "home": false
     },
     "tpm": {
      "v": 3,
@@ -544,25 +558,10 @@
     "p20": 1,
     "t3": 1
    },
-   "new": [
-    {
-     "stat": "pts",
-     "v": 20,
-     "prev": 10,
-     "date": "2026-12-14",
-     "opp": "Northwestern State Demons"
-    },
-    {
-     "stat": "tpm",
-     "v": 3,
-     "prev": 2,
-     "date": "2026-12-14",
-     "opp": "Northwestern State Demons"
-    }
-   ]
+   "new": []
   },
   "matas-buteliauskas": {
-   "gp": 10,
+   "gp": 11,
    "records": {
     "pts": {
      "v": 14,
@@ -611,7 +610,7 @@
    "new": []
   },
   "dovydas-butka": {
-   "gp": 11,
+   "gp": 12,
    "records": {
     "pts": {
      "v": 22,
@@ -1651,7 +1650,7 @@
    "new": []
   },
   "titas-sargiunas": {
-   "gp": 13,
+   "gp": 14,
    "records": {
     "pts": {
      "v": 20,
@@ -1700,15 +1699,7 @@
     "p20": 1,
     "t3": 4
    },
-   "new": [
-    {
-     "stat": "pts",
-     "v": 20,
-     "prev": 17,
-     "date": "2026-12-13",
-     "opp": "Eastern Kentucky Colonels"
-    }
-   ]
+   "new": []
   },
   "jonas-sirtautas": {
    "gp": 7,
@@ -1792,7 +1783,7 @@
    "new": []
   },
   "nikas-stuknys": {
-   "gp": 13,
+   "gp": 14,
    "records": {
     "pts": {
      "v": 9,
@@ -1836,7 +1827,7 @@
    "new": []
   },
   "arminas-vilkas": {
-   "gp": 13,
+   "gp": 14,
    "records": {
     "pts": {
      "v": 20,
@@ -1846,10 +1837,10 @@
      "home": true
     },
     "reb": {
-     "v": 12,
-     "date": "2026-12-02",
-     "eid": "401926735",
-     "opp": "Eastern Kentucky Colonels",
+     "v": 13,
+     "date": "2026-12-16",
+     "eid": "401917180",
+     "opp": "Penn State Nittany Lions",
      "home": false
     },
     "ast": {
@@ -1878,10 +1869,18 @@
     "dd": 1,
     "p20": 1
    },
-   "new": []
+   "new": [
+    {
+     "stat": "reb",
+     "v": 13,
+     "prev": 12,
+     "date": "2026-12-16",
+     "opp": "Penn State Nittany Lions"
+    }
+   ]
   },
   "matas-vokietaitis": {
-   "gp": 11,
+   "gp": 12,
    "records": {
     "pts": {
      "v": 29,
@@ -1905,10 +1904,10 @@
      "home": true
     },
     "stl": {
-     "v": 2,
-     "date": "2026-12-12",
-     "eid": "401906872",
-     "opp": "Miami Hurricanes",
+     "v": 3,
+     "date": "2026-12-16",
+     "eid": "401906873",
+     "opp": "Memphis Tigers",
      "home": true
     },
     "blk": {
@@ -1920,13 +1919,22 @@
     }
    },
    "counts": {
-    "dd": 6,
-    "p20": 5
+    "dd": 7,
+    "p20": 6,
+    "s3": 1
    },
-   "new": []
+   "new": [
+    {
+     "stat": "stl",
+     "v": 3,
+     "prev": 2,
+     "date": "2026-12-16",
+     "opp": "Memphis Tigers"
+    }
+   ]
   },
   "dominic-pangonis": {
-   "gp": 4,
+   "gp": 5,
    "records": {
     "pts": {
      "v": 30,
@@ -2017,7 +2025,7 @@
    "new": []
   },
   "ernas-valauskas": {
-   "gp": 8,
+   "gp": 9,
    "records": {
     "pts": {
      "v": 24,

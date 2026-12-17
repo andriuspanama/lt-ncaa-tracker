@@ -284,5 +284,27 @@
   "tpa": 9,
   "ftm": 1,
   "fta": 4
+ },
+ {
+  "event_id": "401920713",
+  "date": "2026-12-16",
+  "opponent": "Western Kentucky Hilltoppers",
+  "home": false,
+  "result": "L",
+  "score": "81-97",
+  "min": 27,
+  "pts": 12,
+  "reb": 5,
+  "ast": 0,
+  "stl": 0,
+  "blk": 0,
+  "to": 1,
+  "pf": 4,
+  "fgm": 4,
+  "fga": 9,
+  "tpm": 2,
+  "tpa": 5,
+  "ftm": 2,
+  "fta": 2
  }
 ]

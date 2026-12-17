@@ -1023,7 +1023,45 @@
     "ch": "ACC Digital Network",
     "pub": "2026-12-16T04:26:23+00:00"
    }
+  },
+  "401922243": {
+   "hl": {
+    "kind": "espn",
+    "title": "Stetson Hatters vs. Wright State Raiders: Game Highlights",
+    "thumb": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1217/54497b4a-c0e5-48b3-b880-f603ac71f602/54497b4a-c0e5-48b3-b880-f603ac71f602.jpg",
+    "src": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1217/54497b4a-c0e5-48b3-b880-f603ac71f602/54497b4a-c0e5-48b3-b880-f603ac71f602.mp4",
+    "link": "https://www.espn.com/video/clip/_/id/50804813/game-highlights",
+    "dur": 82
+   }
+  },
+  "401920437": {
+   "full": {
+    "kind": "yt",
+    "id": "yem1BBnjwNc",
+    "title": "MEN'S BASKETBALL: Boise State vs. Utah Valley | December 16, 2026",
+    "ch": "Pac-12",
+    "pub": "2026-12-17T04:05:42+00:00"
+   }
+  },
+  "401906873": {
+   "hl": {
+    "kind": "espn",
+    "title": "Memphis Tigers vs. Texas Longhorns: Game Highlights",
+    "thumb": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1217/0cee319c-af97-40ad-a463-974521823427/0cee319c-af97-40ad-a463-974521823427.jpg",
+    "src": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1217/0cee319c-af97-40ad-a463-974521823427/0cee319c-af97-40ad-a463-974521823427.mp4",
+    "link": "https://www.espn.com/video/clip/_/id/50806506/game-highlights",
+    "dur": 68
+   }
+  },
+  "401920713": {
+   "hl": {
+    "kind": "yt",
+    "id": "oqSnQA3Txok",
+    "title": "Lipscomb vs Western Kentucky Hilltoppers - Game Highlights - 12/16/2026",
+    "ch": "Conference USA",
+    "auto": true
+   }
   }
  },
- "updated": "2026-12-17T01:27:17+00:00"
+ "updated": "2026-12-17T05:14:30+00:00"
 }

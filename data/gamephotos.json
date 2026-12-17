@@ -263,6 +263,17 @@
     "link": "http://www.espn.com/ncb/recap?gameId=401918080",
     "player": "liutauras-lelevicius"
    }
+  ],
+  "401906873": [
+   {
+    "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1217/4c43c344-45b8-4c13-96bb-45f09a509f9e/4c43c344-45b8-4c13-96bb-45f09a509f9e.jpg",
+    "caption": "Memphis Tigers vs. Texas Longhorns: Game Highlights Memphis Tigers vs. Texas Longhorns: Game Highlights",
+    "credit": null,
+    "w": 576,
+    "h": 324,
+    "link": "http://www.espn.com/ncb/recap?gameId=401906873",
+    "player": "matas-vokietaitis"
+   }
   ]
  },
  "checked": {
@@ -582,7 +593,14 @@
   "401926110": "2026-12-17",
   "401918080": "2026-12-17",
   "401921744": "2026-12-17",
-  "401924900": "2026-12-17"
+  "401924900": "2026-12-17",
+  "401920437": "2026-12-17",
+  "401917180": "2026-12-17",
+  "401911053": "2026-12-17",
+  "401920713": "2026-12-17",
+  "401906873": "2026-12-17",
+  "401922243": "2026-12-17",
+  "401920242": "2026-12-17"
  },
  "videos": {
   "401920692": [
@@ -1012,6 +1030,16 @@
     "src": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1215/e28b57d3-e7d5-4136-8e5a-b7e3745b2f00/e28b57d3-e7d5-4136-8e5a-b7e3745b2f00.mp4",
     "link": "https://www.espn.com/video/clip/_/id/50784282/gabrielius-bubnys-1-bucket"
    }
+  ],
+  "401906873": [
+   {
+    "player": "matas-vokietaitis",
+    "headline": "Matas Vokietaitis throws down powerful jam vs. Memphis Tigers",
+    "duration": 16,
+    "thumb": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1217/ed8b5e69-b0ec-475d-b44f-a21c783d30ed/ed8b5e69-b0ec-475d-b44f-a21c783d30ed.jpg",
+    "src": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1217/ed8b5e69-b0ec-475d-b44f-a21c783d30ed/ed8b5e69-b0ec-475d-b44f-a21c783d30ed.mp4",
+    "link": "https://www.espn.com/video/clip/_/id/50805703/matas-vokietaitis-throws-powerful-jam-vs-memphis-tigers"
+   }
   ]
  },
  "news": {
@@ -1244,6 +1272,20 @@
     "player": "liutauras-lelevicius",
     "headline": "Clemson beats South Carolina 66-57 behind Liutauras Lelevicius' 20 points",
     "link": "http://www.espn.com/ncb/recap?gameId=401918080"
+   }
+  ],
+  "401920437": [
+   {
+    "player": "dovydas-butka",
+    "headline": "Boise State defeats Utah Valley 87-53",
+    "link": "http://www.espn.com/ncb/recap?gameId=401920437"
+   }
+  ],
+  "401906873": [
+   {
+    "player": "matas-vokietaitis",
+    "headline": "Vokietaitis has 27 points and 13 rebounds as No. 2 Texas beats Memphis 88-76",
+    "link": "http://www.espn.com/ncb/recap?gameId=401906873"
    }
   ]
  }
