@@ -1,171 +1,61 @@
 {
- "updated": "2026-12-18T01:34+00:00",
+ "updated": "2026-12-18T08:31+00:00",
  "title": "Vakaro žaidėjas",
- "id": "matas-vokietaitis",
- "name": "Matas Vokietaitis",
- "team": "Texas",
- "opponent": "Memphis Tigers",
+ "id": "kris-keinys",
+ "name": "Kris Keinys",
+ "team": "Houston Christian Huskies",
+ "opponent": "Nicholls Colonels",
  "home": true,
- "vs": "prieš Memphis Tigers",
+ "vs": "prieš Nicholls Colonels",
  "result": "W",
- "score": "88–76",
- "pts": 27,
- "reb": 13,
+ "score": "85–61",
+ "pts": 2,
+ "reb": 0,
  "ast": 0,
- "stl": 3,
- "blk": 1,
- "min": 30,
- "fg": "8/14",
- "line": "27 tšk. · 13 atk. · 0 perd.",
- "tag": "DOUBLE-DOUBLE",
- "date": "2026-12-16",
- "date_lt": "gruodžio 16 d.",
- "photo": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5239838.png",
- "url": "https://andriuspanama.github.io/lt-ncaa-tracker/players/matas-vokietaitis.html",
+ "stl": 0,
+ "blk": 0,
+ "min": 6,
+ "fg": "1/2",
+ "line": "2 tšk. · 0 atk. · 0 perd.",
+ "tag": "",
+ "date": "2026-12-17",
+ "date_lt": "gruodžio 17 d.",
+ "photo": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5174796.png",
+ "url": "https://andriuspanama.github.io/lt-ncaa-tracker/players/kris-keinys.html",
  "top3": [
   {
-   "id": "matas-vokietaitis",
-   "name": "Matas Vokietaitis",
-   "team": "Texas",
-   "opponent": "Memphis Tigers",
+   "id": "kris-keinys",
+   "name": "Kris Keinys",
+   "team": "Houston Christian Huskies",
+   "opponent": "Nicholls Colonels",
    "home": true,
-   "vs": "prieš Memphis Tigers",
+   "vs": "prieš Nicholls Colonels",
    "result": "W",
-   "score": "88–76",
-   "pts": 27,
-   "reb": 13,
-   "ast": 0,
-   "stl": 3,
-   "blk": 1,
-   "min": 30,
-   "fg": "8/14",
-   "line": "27 tšk. · 13 atk. · 0 perd.",
-   "tag": "DOUBLE-DOUBLE",
-   "date": "2026-12-16",
-   "date_lt": "gruodžio 16 d.",
-   "photo": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5239838.png",
-   "url": "https://andriuspanama.github.io/lt-ncaa-tracker/players/matas-vokietaitis.html"
-  },
-  {
-   "id": "dovydas-butka",
-   "name": "Dovydas Butka",
-   "team": "Boise State",
-   "opponent": "Utah Valley Wolverines",
-   "home": true,
-   "vs": "prieš Utah Valley Wolverines",
-   "result": "W",
-   "score": "87–53",
-   "pts": 19,
-   "reb": 7,
-   "ast": 1,
-   "stl": 0,
-   "blk": 0,
-   "min": 27,
-   "fg": "8/12",
-   "line": "19 tšk. · 7 atk. · 1 perd.",
-   "tag": "",
-   "date": "2026-12-16",
-   "date_lt": "gruodžio 16 d.",
-   "photo": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5240935.png",
-   "url": "https://andriuspanama.github.io/lt-ncaa-tracker/players/dovydas-butka.html"
-  },
-  {
-   "id": "titas-sargiunas",
-   "name": "Titas Sargiūnas",
-   "team": "Lipscomb",
-   "opponent": "Western Kentucky Hilltoppers",
-   "home": false,
-   "vs": "@ Western Kentucky Hilltoppers",
-   "result": "L",
-   "score": "81–97",
-   "pts": 12,
-   "reb": 5,
+   "score": "85–61",
+   "pts": 2,
+   "reb": 0,
    "ast": 0,
    "stl": 0,
    "blk": 0,
-   "min": 27,
-   "fg": "4/9",
-   "line": "12 tšk. · 5 atk. · 0 perd.",
+   "min": 6,
+   "fg": "1/2",
+   "line": "2 tšk. · 0 atk. · 0 perd.",
    "tag": "",
-   "date": "2026-12-16",
-   "date_lt": "gruodžio 16 d.",
-   "photo": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5175660.png",
-   "url": "https://andriuspanama.github.io/lt-ncaa-tracker/players/titas-sargiunas.html"
+   "date": "2026-12-17",
+   "date_lt": "gruodžio 17 d.",
+   "photo": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5174796.png",
+   "url": "https://andriuspanama.github.io/lt-ncaa-tracker/players/kris-keinys.html"
   }
  ],
  "games": [
   {
-   "team": "Texas",
-   "opp": "Memphis Tigers",
+   "team": "Houston Christian",
+   "opp": "Nicholls",
    "home": true,
    "result": "W",
-   "score": "88–76",
+   "score": "85–61",
    "players": [
-    "M. Vokietaitis 27/13/0"
-   ]
-  },
-  {
-   "team": "Utah Valley",
-   "opp": "Boise State",
-   "home": false,
-   "result": "L",
-   "score": "53–87",
-   "players": [
-    "D. Butka 19/7/1",
-    "M. Babraitis 2/1/0"
-   ]
-  },
-  {
-   "team": "Lipscomb",
-   "opp": "Western Kentucky",
-   "home": false,
-   "result": "L",
-   "score": "81–97",
-   "players": [
-    "T. Sargiūnas 12/5/0"
-   ]
-  },
-  {
-   "team": "Wright State",
-   "opp": "Stetson",
-   "home": true,
-   "result": "W",
-   "score": "94–79",
-   "players": [
-    "D. Pangonis 7/3/1"
-   ]
-  },
-  {
-   "team": "UT Martin",
-   "opp": "Penn State",
-   "home": false,
-   "result": "L",
-   "score": "67–85",
-   "players": [
-    "A. Vilkas 8/13/0",
-    "N. Stuknys 4/0/5",
-    "G. Bubnys 2/2/1",
-    "A. Bancevičius 1/1/0"
-   ]
-  },
-  {
-   "team": "Dartmouth",
-   "opp": "Temple Owls",
-   "home": false,
-   "result": "L",
-   "score": "66–81",
-   "players": [
-    "E. Valauskas 8/3/1"
-   ]
-  },
-  {
-   "team": "Buffalo",
-   "opp": "Akron",
-   "home": true,
-   "result": "L",
-   "score": "73–85",
-   "players": [
-    "M. Buteliauskas 5/1/0"
+    "K. Keinys 2/0/0"
    ]
   }
  ],
@@ -198,6 +88,6 @@
    ]
   }
  ],
- "color": "af5c37",
+ "color": "00539c",
  "site": "https://andriuspanama.github.io/lt-ncaa-tracker/index.html"
 }

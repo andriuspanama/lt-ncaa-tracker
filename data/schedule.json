@@ -4900,9 +4900,9 @@
   "team": "Houston Christian Huskies",
   "opponent": "Nicholls Colonels",
   "home": true,
-  "state": "pre",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "85",
+  "against": "61",
   "opp_rank": null
  },
  {
@@ -4983,6 +4983,17 @@
   "opp_rank": null
  },
  {
+  "event_id": "401919741",
+  "date": "2026-12-19T17:00Z",
+  "team": "South Dakota",
+  "opponent": "Chicago State Cougars",
+  "home": true,
+  "state": "pre",
+  "for": null,
+  "against": null,
+  "opp_rank": null
+ },
+ {
   "event_id": "401920068",
   "date": "2026-12-19T18:00Z",
   "team": "Rhode Island",
@@ -5021,17 +5032,6 @@
   "team": "Mercer",
   "opponent": "Chattanooga Mocs",
   "home": false,
-  "state": "pre",
-  "for": null,
-  "against": null,
-  "opp_rank": null
- },
- {
-  "event_id": "401919741",
-  "date": "2026-12-19T19:00Z",
-  "team": "South Dakota",
-  "opponent": "Chicago State Cougars",
-  "home": true,
   "state": "pre",
   "for": null,
   "against": null,

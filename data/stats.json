@@ -367,6 +367,25 @@
     "fg_pct": 33.3,
     "tp_pct": 50.0,
     "ft_pct": 100.0
+   },
+   "kris-keinys": {
+    "gp": 1,
+    "min": 6,
+    "pts": 2,
+    "reb": 0,
+    "ast": 0,
+    "stl": 0,
+    "blk": 0,
+    "to": 0,
+    "fgm": 1,
+    "fga": 2,
+    "tpm": 0,
+    "tpa": 1,
+    "ftm": 0,
+    "fta": 0,
+    "fg_pct": 50.0,
+    "tp_pct": 0.0,
+    "ft_pct": null
    }
   },
   "month": {
@@ -1150,21 +1169,21 @@
     "ft_pct": 100.0
    },
    "kris-keinys": {
-    "gp": 2,
-    "min": 32,
-    "pts": 4,
+    "gp": 3,
+    "min": 38,
+    "pts": 6,
     "reb": 1,
     "ast": 0,
     "stl": 0,
     "blk": 0,
     "to": 1,
-    "fgm": 2,
-    "fga": 6,
+    "fgm": 3,
+    "fga": 8,
     "tpm": 0,
-    "tpa": 2,
+    "tpa": 3,
     "ftm": 0,
     "fta": 0,
-    "fg_pct": 33.3,
+    "fg_pct": 37.5,
     "tp_pct": 0.0,
     "ft_pct": null
    }
@@ -2026,22 +2045,22 @@
     "ft_pct": 78.3
    },
    "kris-keinys": {
-    "gp": 9,
-    "min": 175,
-    "pts": 62,
+    "gp": 10,
+    "min": 181,
+    "pts": 64,
     "reb": 27,
     "ast": 18,
     "stl": 3,
     "blk": 2,
     "to": 3,
-    "fgm": 25,
-    "fga": 46,
+    "fgm": 26,
+    "fga": 48,
     "tpm": 4,
-    "tpa": 12,
+    "tpa": 13,
     "ftm": 8,
     "fta": 13,
-    "fg_pct": 54.3,
-    "tp_pct": 33.3,
+    "fg_pct": 54.2,
+    "tp_pct": 30.8,
     "ft_pct": 61.5
    }
   }

@@ -3,7 +3,7 @@
  "min_games": 10,
  "window": 5,
  "max_gp": 15,
- "eligible": 28,
+ "eligible": 29,
  "players": {
   "motiejus-krivas": {
    "gp": 11,
@@ -1225,6 +1225,49 @@
     17,
     15,
     27
+   ]
+  },
+  "kris-keinys": {
+   "gp": 10,
+   "season": {
+    "ppg": 6.4,
+    "mpg": 18.1,
+    "rpg": 2.7,
+    "apg": 1.8,
+    "imp": 6.1,
+    "fga": 4.8
+   },
+   "last5": {
+    "ppg": 5.8,
+    "mpg": 16.2,
+    "rpg": 1.0,
+    "apg": 1.0,
+    "imp": 4.4,
+    "fga": 4.0
+   },
+   "prev": {
+    "ppg": 7.0,
+    "mpg": 20.0,
+    "rpg": 4.4,
+    "apg": 2.6,
+    "imp": 7.8,
+    "fga": 5.6
+   },
+   "d_imp": -1.7,
+   "d_ppg": -0.6,
+   "d_mpg": -1.9,
+   "tags": [],
+   "spark": [
+    6,
+    6,
+    8,
+    11,
+    4,
+    12,
+    11,
+    2,
+    2,
+    2
    ]
   }
  },
