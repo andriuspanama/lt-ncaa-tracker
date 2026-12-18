@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T22:15+00:00",
+ "updated": "2026-12-18T01:34+00:00",
  "title": "Vakaro žaidėjas",
  "id": "matas-vokietaitis",
  "name": "Matas Vokietaitis",
@@ -171,15 +171,6 @@
  ],
  "upcoming": [
   {
-   "team": "Houston Christian",
-   "opp": "Nicholls",
-   "home": true,
-   "when": "gruod. 18 d. 03:30",
-   "players": [
-    "K. Keinys"
-   ]
-  },
-  {
    "team": "Florida",
    "opp": "Grand Canyon",
    "home": true,
@@ -195,6 +186,15 @@
    "when": "gruod. 19 d. 02:00",
    "players": [
     "E. Butkus"
+   ]
+  },
+  {
+   "team": "Georgia State",
+   "opp": "Pittsburgh",
+   "home": false,
+   "when": "gruod. 19 d. 02:00",
+   "players": [
+    "J. Sirtautas"
    ]
   }
  ],
