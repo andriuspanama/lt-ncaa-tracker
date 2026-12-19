@@ -4955,9 +4955,9 @@
   "team": "Iowa State",
   "opponent": "Missouri State Bears",
   "home": true,
-  "state": "in",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "69",
+  "against": "55",
   "opp_rank": null
  },
  {
@@ -4966,9 +4966,9 @@
   "team": "New Mexico",
   "opponent": "UC Irvine Anteaters",
   "home": false,
-  "state": "pre",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "79",
+  "against": "88",
   "opp_rank": null
  },
  {
@@ -4977,9 +4977,9 @@
   "team": "Saint Mary's",
   "opponent": "Iona Gaels",
   "home": true,
-  "state": "pre",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "83",
+  "against": "75",
   "opp_rank": null
  },
  {

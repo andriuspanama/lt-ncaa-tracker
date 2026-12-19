@@ -18,6 +18,22 @@
    "gs": 28.0
   },
   {
+   "id": "mantas-juzenas",
+   "name": "Mantas Juzėnas",
+   "team": "Saint Mary's",
+   "date": "2026-12-18",
+   "opp": "Iona Gaels",
+   "home": true,
+   "res": "W",
+   "score": "83-75",
+   "pts": 16,
+   "reb": 6,
+   "ast": 10,
+   "stl": 2,
+   "blk": 0,
+   "gs": 17.9
+  },
+  {
    "id": "dovydas-butka",
    "name": "Dovydas Butka",
    "team": "Boise State",
@@ -98,6 +114,22 @@
    "gs": 5.5
   },
   {
+   "id": "rytis-petraitis",
+   "name": "Rytis Petraitis",
+   "team": "New Mexico",
+   "date": "2026-12-18",
+   "opp": "UC Irvine Anteaters",
+   "home": false,
+   "res": "L",
+   "score": "79-88",
+   "pts": 5,
+   "reb": 5,
+   "ast": 3,
+   "stl": 2,
+   "blk": 1,
+   "gs": 4.8
+  },
+  {
    "id": "nikas-stuknys",
    "name": "Nikas Stuknys",
    "team": "UT Martin",
@@ -128,38 +160,6 @@
    "stl": 1,
    "blk": 0,
    "gs": 3.7
-  },
-  {
-   "id": "augustinas-kiudulas",
-   "name": "Augustinas Kiudulas",
-   "team": "Western Michigan",
-   "date": "2026-12-18",
-   "opp": "Great Lakes Christian Crusaders",
-   "home": true,
-   "res": "W",
-   "score": "94-50",
-   "pts": 9,
-   "reb": 3,
-   "ast": 2,
-   "stl": 0,
-   "blk": 0,
-   "gs": 3.1
-  },
-  {
-   "id": "gabrielius-bubnys",
-   "name": "Gabrielius Bubnys",
-   "team": "UT Martin",
-   "date": "2026-12-16",
-   "opp": "Penn State Nittany Lions",
-   "home": false,
-   "res": "L",
-   "score": "67-85",
-   "pts": 2,
-   "reb": 2,
-   "ast": 1,
-   "stl": 2,
-   "blk": 0,
-   "gs": 1.9
   }
  ]
 }

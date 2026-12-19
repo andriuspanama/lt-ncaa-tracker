@@ -284,5 +284,27 @@
   "tpa": 7,
   "ftm": 5,
   "fta": 6
+ },
+ {
+  "event_id": "401917577",
+  "date": "2026-12-18",
+  "opponent": "Iona Gaels",
+  "home": true,
+  "result": "W",
+  "score": "83-75",
+  "min": 40,
+  "pts": 16,
+  "reb": 6,
+  "ast": 10,
+  "stl": 2,
+  "blk": 0,
+  "to": 1,
+  "pf": 3,
+  "fgm": 4,
+  "fga": 13,
+  "tpm": 1,
+  "tpa": 8,
+  "ftm": 7,
+  "fta": 8
  }
 ]

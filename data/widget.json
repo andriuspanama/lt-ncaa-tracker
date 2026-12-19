@@ -1,28 +1,74 @@
 {
- "updated": "2026-12-19T02:53+00:00",
+ "updated": "2026-12-19T08:05+00:00",
  "title": "Vakaro žaidėjas",
- "id": "augustinas-kiudulas",
- "name": "Augustinas Kiudulas",
- "team": "Western Michigan",
- "opponent": "Great Lakes Christian Crusaders",
+ "id": "mantas-juzenas",
+ "name": "Mantas Juzėnas",
+ "team": "Saint Mary's",
+ "opponent": "Iona Gaels",
  "home": true,
- "vs": "prieš Great Lakes Christian Crusaders",
+ "vs": "prieš Iona Gaels",
  "result": "W",
- "score": "94–50",
- "pts": 9,
- "reb": 3,
- "ast": 2,
- "stl": 0,
+ "score": "83–75",
+ "pts": 16,
+ "reb": 6,
+ "ast": 10,
+ "stl": 2,
  "blk": 0,
- "min": 17,
- "fg": "3/8",
- "line": "9 tšk. · 3 atk. · 2 perd.",
- "tag": "",
+ "min": 40,
+ "fg": "4/13",
+ "line": "16 tšk. · 6 atk. · 10 perd.",
+ "tag": "DOUBLE-DOUBLE",
  "date": "2026-12-18",
  "date_lt": "gruodžio 18 d.",
- "photo": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5176346.png",
- "url": "https://andriuspanama.github.io/lt-ncaa-tracker/players/augustinas-kiudulas.html",
+ "photo": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5313030.png",
+ "url": "https://andriuspanama.github.io/lt-ncaa-tracker/players/mantas-juzenas.html",
  "top3": [
+  {
+   "id": "mantas-juzenas",
+   "name": "Mantas Juzėnas",
+   "team": "Saint Mary's",
+   "opponent": "Iona Gaels",
+   "home": true,
+   "vs": "prieš Iona Gaels",
+   "result": "W",
+   "score": "83–75",
+   "pts": 16,
+   "reb": 6,
+   "ast": 10,
+   "stl": 2,
+   "blk": 0,
+   "min": 40,
+   "fg": "4/13",
+   "line": "16 tšk. · 6 atk. · 10 perd.",
+   "tag": "DOUBLE-DOUBLE",
+   "date": "2026-12-18",
+   "date_lt": "gruodžio 18 d.",
+   "photo": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5313030.png",
+   "url": "https://andriuspanama.github.io/lt-ncaa-tracker/players/mantas-juzenas.html"
+  },
+  {
+   "id": "rytis-petraitis",
+   "name": "Rytis Petraitis",
+   "team": "New Mexico",
+   "opponent": "UC Irvine Anteaters",
+   "home": false,
+   "vs": "@ UC Irvine Anteaters",
+   "result": "L",
+   "score": "79–88",
+   "pts": 5,
+   "reb": 5,
+   "ast": 3,
+   "stl": 2,
+   "blk": 1,
+   "min": 19,
+   "fg": "2/7",
+   "line": "5 tšk. · 5 atk. · 3 perd.",
+   "tag": "",
+   "date": "2026-12-18",
+   "date_lt": "gruodžio 18 d.",
+   "photo": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5113388.png",
+   "url": "https://andriuspanama.github.io/lt-ncaa-tracker/players/rytis-petraitis.html"
+  },
   {
    "id": "augustinas-kiudulas",
    "name": "Augustinas Kiudulas",
@@ -49,6 +95,26 @@
  ],
  "games": [
   {
+   "team": "Saint Mary's",
+   "opp": "Iona",
+   "home": true,
+   "result": "W",
+   "score": "83–75",
+   "players": [
+    "M. Juzėnas 16/6/10"
+   ]
+  },
+  {
+   "team": "New Mexico",
+   "opp": "UC Irvine",
+   "home": false,
+   "result": "L",
+   "score": "79–88",
+   "players": [
+    "R. Petraitis 5/5/3"
+   ]
+  },
+  {
    "team": "Western Michigan",
    "opp": "Great Lakes Christian Crusaders",
    "home": true,
@@ -61,24 +127,6 @@
  ],
  "upcoming": [
   {
-   "team": "New Mexico",
-   "opp": "UC Irvine",
-   "home": false,
-   "when": "gruod. 19 d. 05:00",
-   "players": [
-    "R. Petraitis"
-   ]
-  },
-  {
-   "team": "Saint Mary's",
-   "opp": "Iona",
-   "home": true,
-   "when": "gruod. 19 d. 05:00",
-   "players": [
-    "M. Juzėnas"
-   ]
-  },
-  {
    "team": "South Dakota",
    "opp": "Chicago State",
    "home": true,
@@ -87,8 +135,27 @@
     "V. Buzelis",
     "K. Kublickas"
    ]
+  },
+  {
+   "team": "Rhode Island",
+   "opp": "Northeastern",
+   "home": false,
+   "when": "gruod. 19 d. 20:00",
+   "players": [
+    "N. Raupelis",
+    "M. Deniušas"
+   ]
+  },
+  {
+   "team": "South Carolina",
+   "opp": "Maryland",
+   "home": false,
+   "when": "gruod. 19 d. 20:00",
+   "players": [
+    "A. Bieliauskas"
+   ]
   }
  ],
- "color": "532e1f",
+ "color": "d80024",
  "site": "https://andriuspanama.github.io/lt-ncaa-tracker/index.html"
 }

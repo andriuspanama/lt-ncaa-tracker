@@ -1151,7 +1151,7 @@
    "new": []
   },
   "mantas-juzenas": {
-   "gp": 13,
+   "gp": 14,
    "records": {
     "pts": {
      "v": 32,
@@ -1168,17 +1168,17 @@
      "home": false
     },
     "ast": {
-     "v": 7,
-     "date": "2026-11-04",
-     "eid": "401917512",
-     "opp": "North Dakota State Bison",
+     "v": 10,
+     "date": "2026-12-18",
+     "eid": "401917577",
+     "opp": "Iona Gaels",
      "home": true
     },
     "stl": {
      "v": 2,
-     "date": "2026-11-20",
-     "eid": "401911252",
-     "opp": "Saint Louis Billikens",
+     "date": "2026-12-18",
+     "eid": "401917577",
+     "opp": "Iona Gaels",
      "home": true
     },
     "blk": {
@@ -1197,13 +1197,21 @@
     }
    },
    "counts": {
-    "dd": 4,
+    "dd": 5,
     "p20": 7,
     "p30": 1,
     "t3": 8,
     "ft": 2
    },
-   "new": []
+   "new": [
+    {
+     "stat": "ast",
+     "v": 10,
+     "prev": 7,
+     "date": "2026-12-18",
+     "opp": "Iona Gaels"
+    }
+   ]
   },
   "domas-kauzonas": {
    "gp": 6,
@@ -1523,7 +1531,7 @@
    "new": []
   },
   "rytis-petraitis": {
-   "gp": 8,
+   "gp": 9,
    "records": {
     "pts": {
      "v": 19,
@@ -1555,38 +1563,16 @@
     },
     "blk": {
      "v": 1,
-     "date": "2026-12-15",
-     "eid": "401924900",
-     "opp": "Mercer Bears",
-     "home": true
+     "date": "2026-12-18",
+     "eid": "401929626",
+     "opp": "UC Irvine Anteaters",
+     "home": false
     }
    },
    "counts": {
     "s3": 1
    },
-   "new": [
-    {
-     "stat": "pts",
-     "v": 19,
-     "prev": 6,
-     "date": "2026-12-15",
-     "opp": "Mercer Bears"
-    },
-    {
-     "stat": "reb",
-     "v": 9,
-     "prev": 8,
-     "date": "2026-12-15",
-     "opp": "Mercer Bears"
-    },
-    {
-     "stat": "stl",
-     "v": 3,
-     "prev": 2,
-     "date": "2026-12-15",
-     "opp": "Mercer Bears"
-    }
-   ]
+   "new": []
   },
   "dominykas-pleta": {
    "gp": 11,

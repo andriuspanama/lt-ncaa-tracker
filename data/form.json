@@ -789,37 +789,36 @@
    ]
   },
   "mantas-juzenas": {
-   "gp": 13,
+   "gp": 14,
    "season": {
-    "ppg": 18.5,
-    "mpg": 35.5,
-    "rpg": 7.5,
-    "apg": 2.7,
-    "imp": 15.3,
+    "ppg": 18.4,
+    "mpg": 35.8,
+    "rpg": 7.4,
+    "apg": 3.2,
+    "imp": 15.5,
     "fga": 13.2
    },
    "last5": {
-    "ppg": 15.8,
-    "mpg": 35.8,
-    "rpg": 5.2,
-    "apg": 1.8,
-    "imp": 11.4,
-    "fga": 12.6
+    "ppg": 17.4,
+    "mpg": 37.2,
+    "rpg": 6.2,
+    "apg": 3.4,
+    "imp": 14.2,
+    "fga": 13.2
    },
    "prev": {
-    "ppg": 20.2,
-    "mpg": 35.2,
-    "rpg": 9.0,
-    "apg": 3.2,
-    "imp": 17.7,
-    "fga": 13.6
+    "ppg": 18.9,
+    "mpg": 35.0,
+    "rpg": 8.1,
+    "apg": 3.1,
+    "imp": 16.2,
+    "fga": 13.2
    },
-   "d_imp": -3.9,
-   "d_ppg": -2.7,
-   "d_mpg": 0.3,
+   "d_imp": -1.2,
+   "d_ppg": -1.0,
+   "d_mpg": 1.4,
    "tags": [],
    "spark": [
-    14,
     32,
     25,
     20,
@@ -828,7 +827,8 @@
     26,
     18,
     2,
-    25
+    25,
+    16
    ]
   },
   "augustinas-kiudulas": {
@@ -1279,7 +1279,6 @@
  ],
  "cold": [
   "vince-buzelis",
-  "mantas-juzenas",
   "liutauras-lelevicius",
   "kajus-kublickas"
  ],

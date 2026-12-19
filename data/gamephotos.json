@@ -602,7 +602,9 @@
   "401922243": "2026-12-19",
   "401920242": "2026-12-19",
   "401924957": "2026-12-19",
-  "401928851": "2026-12-19"
+  "401928851": "2026-12-19",
+  "401917577": "2026-12-19",
+  "401929626": "2026-12-19"
  },
  "videos": {
   "401920692": [
@@ -1041,6 +1043,16 @@
     "thumb": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1217/ed8b5e69-b0ec-475d-b44f-a21c783d30ed/ed8b5e69-b0ec-475d-b44f-a21c783d30ed.jpg",
     "src": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1217/ed8b5e69-b0ec-475d-b44f-a21c783d30ed/ed8b5e69-b0ec-475d-b44f-a21c783d30ed.mp4",
     "link": "https://www.espn.com/video/clip/_/id/50805703/matas-vokietaitis-throws-powerful-jam-vs-memphis-tigers"
+   }
+  ],
+  "401929626": [
+   {
+    "player": "rytis-petraitis",
+    "headline": "Rytis Petraitis somehow gets the and-1 to fall",
+    "duration": 17,
+    "thumb": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1219/75eef066-83e8-4801-a389-436fd1fe2883/75eef066-83e8-4801-a389-436fd1fe2883.jpg",
+    "src": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1219/75eef066-83e8-4801-a389-436fd1fe2883/75eef066-83e8-4801-a389-436fd1fe2883.mp4",
+    "link": "https://www.espn.com/video/clip/_/id/50823414/rytis-petraitis-somehow-gets-1-fall"
    }
   ]
  },
