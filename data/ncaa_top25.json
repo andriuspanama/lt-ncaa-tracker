@@ -6,7 +6,7 @@
     "cat": "ppg",
     "label": "Taškai per rungtynes",
     "value": 26.272728,
-    "rank": 4
+    "rank": 3
    }
   ]
  },
@@ -17,12 +17,12 @@
     35.0
    ],
    [
-    "Jake Hall",
-    26.8
-   ],
-   [
     "Dior Johnson",
     26.416666
+   ],
+   [
+    "Paulius Murauskas",
+    26.272728
    ]
   ],
   "rpg": [
@@ -32,7 +32,7 @@
    ],
    [
     "Demetrius Lilley",
-    14.727273
+    14.75
    ],
    [
     "Patrick Wessler",
