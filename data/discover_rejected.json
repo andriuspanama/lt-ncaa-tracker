@@ -15,7 +15,7 @@
   "id": "InVMkSLz_Ao"
  },
  "ECM SPORTS NETWORK ": {
-  "n": 15,
+  "n": 16,
   "pvz": "Providence Friars vs Arizona Wildcats | November 24, 2026 | College Basketball S",
   "id": "gH8wdrLbOVs"
  },
@@ -55,7 +55,7 @@
   "id": "uu7HtbDK2wY"
  },
  "Get Some MACtion": {
-  "n": 106,
+  "n": 111,
   "pvz": "MAC MBB: Western Michigan Highlights vs. Buffalo | 12.2.26",
   "id": "WOAp5G3ouxA"
  },
@@ -90,7 +90,7 @@
   "id": "mX-xR-raFvQ"
  },
  "Rontype": {
-  "n": 37,
+  "n": 38,
   "pvz": "Basketball 26-27 #3 Florida vs Vermont 12/6/26",
   "id": "f-FwFFivDF8"
  },
@@ -125,8 +125,13 @@
   "id": "DIuQD_rLsYk"
  },
  "WHIP Sports Radio": {
-  "n": 10,
+  "n": 11,
   "pvz": "Temple vs Dartmouth Men's Basketball : 12/16/2026",
   "id": "JaxQ7U6iiuE"
+ },
+ "WMUC Sports 1": {
+  "n": 1,
+  "pvz": "Men's Basketball | Maryland vs South Carolina | 12-19-26",
+  "id": "YJut1WIbJ-8"
  }
 }

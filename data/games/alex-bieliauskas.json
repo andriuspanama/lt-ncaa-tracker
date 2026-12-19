@@ -240,5 +240,27 @@
   "tpa": 1,
   "ftm": 0,
   "fta": 0
+ },
+ {
+  "event_id": "401916301",
+  "date": "2026-12-19",
+  "opponent": "Maryland Terrapins",
+  "home": false,
+  "result": "W",
+  "score": "75-66",
+  "min": 33,
+  "pts": 10,
+  "reb": 11,
+  "ast": 1,
+  "stl": 1,
+  "blk": 0,
+  "to": 0,
+  "pf": 3,
+  "fgm": 3,
+  "fga": 9,
+  "tpm": 1,
+  "tpa": 4,
+  "ftm": 3,
+  "fta": 3
  }
 ]

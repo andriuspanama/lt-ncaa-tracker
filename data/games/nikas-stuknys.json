@@ -306,5 +306,27 @@
   "tpa": 0,
   "ftm": 0,
   "fta": 2
+ },
+ {
+  "event_id": "401926738",
+  "date": "2026-12-19",
+  "opponent": "Champion Christian Tigers",
+  "home": true,
+  "result": "W",
+  "score": "125-35",
+  "min": 18,
+  "pts": 9,
+  "reb": 4,
+  "ast": 4,
+  "stl": 1,
+  "blk": 0,
+  "to": 1,
+  "pf": 1,
+  "fgm": 4,
+  "fga": 5,
+  "tpm": 1,
+  "tpa": 1,
+  "ftm": 0,
+  "fta": 0
  }
 ]

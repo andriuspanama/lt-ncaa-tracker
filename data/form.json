@@ -2,8 +2,8 @@
  "updated": "2026-12-19",
  "min_games": 10,
  "window": 5,
- "max_gp": 15,
- "eligible": 29,
+ "max_gp": 16,
+ "eligible": 30,
  "players": {
   "motiejus-krivas": {
    "gp": 11,
@@ -226,37 +226,38 @@
    ]
   },
   "armandas-bancevicius": {
-   "gp": 12,
+   "gp": 13,
    "season": {
-    "ppg": 4.8,
-    "mpg": 17.8,
-    "rpg": 2.7,
-    "apg": 1.3,
-    "imp": 3.9,
-    "fga": 4.1
+    "ppg": 6.0,
+    "mpg": 18.0,
+    "rpg": 3.2,
+    "apg": 1.2,
+    "imp": 5.0,
+    "fga": 5.0
    },
    "last5": {
-    "ppg": 4.4,
-    "mpg": 16.0,
-    "rpg": 2.8,
+    "ppg": 7.0,
+    "mpg": 17.4,
+    "rpg": 4.0,
     "apg": 0.6,
-    "imp": 3.8,
-    "fga": 3.2
+    "imp": 6.3,
+    "fga": 5.6
    },
    "prev": {
-    "ppg": 5.1,
-    "mpg": 19.0,
+    "ppg": 5.4,
+    "mpg": 18.4,
     "rpg": 2.6,
-    "apg": 1.9,
+    "apg": 1.6,
     "imp": 4.1,
-    "fga": 4.7
+    "fga": 4.6
    },
-   "d_imp": -0.1,
-   "d_ppg": -0.4,
-   "d_mpg": -1.8,
-   "tags": [],
+   "d_imp": 1.3,
+   "d_ppg": 1.0,
+   "d_mpg": -0.6,
+   "tags": [
+    "best"
+   ],
    "spark": [
-    0,
     9,
     7,
     5,
@@ -265,41 +266,41 @@
     5,
     9,
     0,
-    1
+    1,
+    20
    ]
   },
   "alex-bieliauskas": {
-   "gp": 11,
+   "gp": 12,
    "season": {
-    "ppg": 12.5,
-    "mpg": 25.6,
-    "rpg": 6.5,
+    "ppg": 12.2,
+    "mpg": 26.2,
+    "rpg": 6.9,
     "apg": 1.2,
     "imp": 10.7,
-    "fga": 7.4
+    "fga": 7.5
    },
    "last5": {
-    "ppg": 11.8,
-    "mpg": 26.2,
-    "rpg": 7.6,
+    "ppg": 8.8,
+    "mpg": 26.4,
+    "rpg": 7.2,
     "apg": 1.2,
-    "imp": 10.3,
+    "imp": 7.3,
     "fga": 7.4
    },
    "prev": {
-    "ppg": 13.0,
-    "mpg": 25.2,
-    "rpg": 5.7,
-    "apg": 1.2,
-    "imp": 11.0,
-    "fga": 7.3
+    "ppg": 14.7,
+    "mpg": 26.1,
+    "rpg": 6.7,
+    "apg": 1.1,
+    "imp": 13.1,
+    "fga": 7.6
    },
-   "d_imp": -0.4,
-   "d_ppg": -0.7,
-   "d_mpg": 0.6,
+   "d_imp": -3.4,
+   "d_ppg": -3.4,
+   "d_mpg": 0.1,
    "tags": [],
    "spark": [
-    8,
     11,
     23,
     8,
@@ -308,41 +309,44 @@
     13,
     6,
     15,
-    0
+    0,
+    10
    ]
   },
   "gabrielius-bubnys": {
-   "gp": 11,
+   "gp": 12,
    "season": {
-    "ppg": 5.5,
-    "mpg": 15.6,
-    "rpg": 1.9,
-    "apg": 0.3,
-    "imp": 4.5,
-    "fga": 3.5
+    "ppg": 6.3,
+    "mpg": 16.4,
+    "rpg": 2.0,
+    "apg": 0.4,
+    "imp": 5.0,
+    "fga": 4.1
    },
    "last5": {
-    "ppg": 5.0,
-    "mpg": 18.4,
-    "rpg": 2.6,
-    "apg": 0.4,
-    "imp": 3.8,
-    "fga": 3.2
+    "ppg": 7.8,
+    "mpg": 21.0,
+    "rpg": 3.2,
+    "apg": 0.8,
+    "imp": 6.0,
+    "fga": 4.6
    },
    "prev": {
-    "ppg": 5.8,
-    "mpg": 13.3,
-    "rpg": 1.3,
-    "apg": 0.2,
-    "imp": 5.1,
-    "fga": 3.8
+    "ppg": 5.3,
+    "mpg": 13.1,
+    "rpg": 1.1,
+    "apg": 0.1,
+    "imp": 4.2,
+    "fga": 3.7
    },
-   "d_imp": -0.7,
-   "d_ppg": -0.5,
-   "d_mpg": 2.8,
-   "tags": [],
+   "d_imp": 1.1,
+   "d_ppg": 1.5,
+   "d_mpg": 4.6,
+   "tags": [
+    "best",
+    "minutes_up"
+   ],
    "spark": [
-    10,
     3,
     1,
     2,
@@ -351,43 +355,43 @@
     0,
     1,
     20,
-    2
+    2,
+    16
    ]
   },
   "matas-buteliauskas": {
-   "gp": 11,
+   "gp": 12,
    "season": {
-    "ppg": 4.7,
-    "mpg": 13.0,
-    "rpg": 2.3,
-    "apg": 0.3,
-    "imp": 3.7,
-    "fga": 4.1
+    "ppg": 4.3,
+    "mpg": 12.5,
+    "rpg": 2.1,
+    "apg": 0.2,
+    "imp": 3.4,
+    "fga": 3.8
    },
    "last5": {
     "ppg": 3.2,
-    "mpg": 16.4,
-    "rpg": 1.8,
+    "mpg": 17.4,
+    "rpg": 1.6,
     "apg": 0.4,
-    "imp": 2.0,
+    "imp": 1.9,
     "fga": 3.6
    },
    "prev": {
-    "ppg": 6.0,
-    "mpg": 10.2,
-    "rpg": 2.7,
-    "apg": 0.2,
-    "imp": 5.2,
-    "fga": 4.5
+    "ppg": 5.1,
+    "mpg": 9.0,
+    "rpg": 2.4,
+    "apg": 0.1,
+    "imp": 4.5,
+    "fga": 3.9
    },
-   "d_imp": -1.8,
-   "d_ppg": -1.5,
-   "d_mpg": 3.4,
+   "d_imp": -1.5,
+   "d_ppg": -1.1,
+   "d_mpg": 4.9,
    "tags": [
     "minutes_up"
    ],
    "spark": [
-    3,
     14,
     3,
     0,
@@ -396,7 +400,8 @@
     0,
     3,
     8,
-    5
+    5,
+    0
    ]
   },
   "dovydas-butka": {
@@ -443,37 +448,36 @@
    ]
   },
   "vince-buzelis": {
-   "gp": 15,
+   "gp": 16,
    "season": {
     "ppg": 13.5,
-    "mpg": 26.5,
-    "rpg": 5.7,
-    "apg": 1.9,
-    "imp": 11.3,
+    "mpg": 26.9,
+    "rpg": 5.8,
+    "apg": 1.8,
+    "imp": 11.2,
     "fga": 9.1
    },
    "last5": {
-    "ppg": 11.2,
-    "mpg": 26.8,
-    "rpg": 5.6,
-    "apg": 1.6,
-    "imp": 6.9,
-    "fga": 10.6
+    "ppg": 10.2,
+    "mpg": 26.6,
+    "rpg": 5.4,
+    "apg": 1.4,
+    "imp": 6.5,
+    "fga": 9.4
    },
    "prev": {
-    "ppg": 14.7,
-    "mpg": 26.4,
-    "rpg": 5.8,
-    "apg": 2.1,
-    "imp": 13.5,
-    "fga": 8.4
+    "ppg": 15.0,
+    "mpg": 27.1,
+    "rpg": 5.9,
+    "apg": 2.0,
+    "imp": 13.3,
+    "fga": 9.0
    },
-   "d_imp": -4.4,
-   "d_ppg": -2.3,
-   "d_mpg": 0.3,
+   "d_imp": -4.7,
+   "d_ppg": -3.3,
+   "d_mpg": -0.3,
    "tags": [],
    "spark": [
-    17,
     9,
     17,
     14,
@@ -482,7 +486,8 @@
     17,
     7,
     10,
-    4
+    4,
+    13
    ]
   },
   "nedas-cholevinskas": {
@@ -875,39 +880,36 @@
    ]
   },
   "kajus-kublickas": {
-   "gp": 14,
+   "gp": 15,
    "season": {
-    "ppg": 10.1,
-    "mpg": 22.1,
+    "ppg": 9.7,
+    "mpg": 22.7,
     "rpg": 2.4,
-    "apg": 2.4,
+    "apg": 2.7,
     "imp": 7.3,
-    "fga": 5.4
+    "fga": 5.3
    },
    "last5": {
-    "ppg": 7.0,
-    "mpg": 16.0,
-    "rpg": 2.6,
-    "apg": 1.4,
-    "imp": 5.2,
-    "fga": 4.2
+    "ppg": 7.2,
+    "mpg": 20.8,
+    "rpg": 2.4,
+    "apg": 2.8,
+    "imp": 6.0,
+    "fga": 4.8
    },
    "prev": {
-    "ppg": 11.9,
-    "mpg": 25.6,
-    "rpg": 2.3,
-    "apg": 2.9,
-    "imp": 8.5,
-    "fga": 6.1
+    "ppg": 10.9,
+    "mpg": 23.6,
+    "rpg": 2.4,
+    "apg": 2.6,
+    "imp": 7.9,
+    "fga": 5.6
    },
-   "d_imp": -2.1,
-   "d_ppg": -3.1,
-   "d_mpg": -6.1,
-   "tags": [
-    "role_down"
-   ],
+   "d_imp": -1.3,
+   "d_ppg": -2.5,
+   "d_mpg": -1.9,
+   "tags": [],
    "spark": [
-    12,
     13,
     15,
     10,
@@ -916,7 +918,8 @@
     4,
     7,
     2,
-    20
+    20,
+    3
    ]
   },
   "petras-padegimas": {
@@ -1095,37 +1098,36 @@
    ]
   },
   "nikas-stuknys": {
-   "gp": 14,
+   "gp": 15,
    "season": {
-    "ppg": 3.5,
+    "ppg": 3.9,
     "mpg": 18.0,
-    "rpg": 2.7,
-    "apg": 3.4,
-    "imp": 4.5,
-    "fga": 2.6
-   },
-   "last5": {
-    "ppg": 2.4,
-    "mpg": 18.0,
-    "rpg": 2.4,
-    "apg": 3.2,
-    "imp": 3.0,
-    "fga": 2.4
-   },
-   "prev": {
-    "ppg": 4.1,
-    "mpg": 18.0,
-    "rpg": 2.9,
-    "apg": 3.6,
-    "imp": 5.4,
+    "rpg": 2.8,
+    "apg": 3.5,
+    "imp": 5.0,
     "fga": 2.7
    },
-   "d_imp": -1.5,
-   "d_ppg": -1.1,
+   "last5": {
+    "ppg": 4.2,
+    "mpg": 18.0,
+    "rpg": 2.8,
+    "apg": 3.6,
+    "imp": 5.2,
+    "fga": 3.4
+   },
+   "prev": {
+    "ppg": 3.7,
+    "mpg": 18.0,
+    "rpg": 2.8,
+    "apg": 3.4,
+    "imp": 4.9,
+    "fga": 2.4
+   },
+   "d_imp": 0.2,
+   "d_ppg": 0.3,
    "d_mpg": 0.0,
    "tags": [],
    "spark": [
-    5,
     4,
     0,
     7,
@@ -1134,41 +1136,41 @@
     8,
     0,
     0,
-    4
+    4,
+    9
    ]
   },
   "arminas-vilkas": {
-   "gp": 14,
+   "gp": 15,
    "season": {
-    "ppg": 7.6,
-    "mpg": 22.5,
-    "rpg": 5.9,
+    "ppg": 8.2,
+    "mpg": 21.9,
+    "rpg": 6.0,
     "apg": 0.4,
-    "imp": 6.5,
-    "fga": 5.0
+    "imp": 7.1,
+    "fga": 5.4
    },
    "last5": {
-    "ppg": 7.4,
-    "mpg": 23.0,
-    "rpg": 7.2,
+    "ppg": 8.4,
+    "mpg": 19.4,
+    "rpg": 6.4,
     "apg": 0.4,
-    "imp": 6.5,
-    "fga": 5.2
+    "imp": 7.2,
+    "fga": 5.6
    },
    "prev": {
-    "ppg": 7.8,
-    "mpg": 22.2,
-    "rpg": 5.1,
-    "apg": 0.3,
-    "imp": 6.4,
-    "fga": 4.9
+    "ppg": 8.1,
+    "mpg": 23.2,
+    "rpg": 5.8,
+    "apg": 0.4,
+    "imp": 7.0,
+    "fga": 5.3
    },
-   "d_imp": 0.0,
-   "d_ppg": -0.2,
-   "d_mpg": 0.5,
+   "d_imp": 0.1,
+   "d_ppg": 0.2,
+   "d_mpg": -2.5,
    "tags": [],
    "spark": [
-    16,
     2,
     10,
     20,
@@ -1177,7 +1179,8 @@
     9,
     3,
     6,
-    8
+    8,
+    16
    ]
   },
   "matas-vokietaitis": {
@@ -1225,6 +1228,49 @@
     17,
     15,
     27
+   ]
+  },
+  "mykolas-ivanauskas": {
+   "gp": 10,
+   "season": {
+    "ppg": 6.2,
+    "mpg": 16.5,
+    "rpg": 3.6,
+    "apg": 0.3,
+    "imp": 5.0,
+    "fga": 4.2
+   },
+   "last5": {
+    "ppg": 6.2,
+    "mpg": 17.4,
+    "rpg": 4.2,
+    "apg": 0.4,
+    "imp": 5.0,
+    "fga": 4.6
+   },
+   "prev": {
+    "ppg": 6.2,
+    "mpg": 15.6,
+    "rpg": 3.0,
+    "apg": 0.2,
+    "imp": 4.9,
+    "fga": 3.8
+   },
+   "d_imp": 0.0,
+   "d_ppg": 0.0,
+   "d_mpg": 0.9,
+   "tags": [],
+   "spark": [
+    12,
+    4,
+    6,
+    6,
+    3,
+    5,
+    10,
+    12,
+    0,
+    4
    ]
   },
   "kris-keinys": {
@@ -1279,8 +1325,8 @@
  ],
  "cold": [
   "vince-buzelis",
-  "liutauras-lelevicius",
-  "kajus-kublickas"
+  "alex-bieliauskas",
+  "liutauras-lelevicius"
  ],
  "tags": {
   "progress": [
@@ -1291,14 +1337,15 @@
   ],
   "best": [
    "motiejus-krivas",
-   "matas-vokietaitis"
+   "matas-vokietaitis",
+   "armandas-bancevicius",
+   "gabrielius-bubnys"
   ],
-  "role_down": [
-   "kajus-kublickas"
-  ],
+  "role_down": [],
   "minutes_up": [
    "matas-vokietaitis",
    "titas-sargiunas",
+   "gabrielius-bubnys",
    "regimantas-ciunys",
    "matas-buteliauskas"
   ]

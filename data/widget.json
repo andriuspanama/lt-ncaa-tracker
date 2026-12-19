@@ -1,159 +1,214 @@
 {
- "updated": "2026-12-19T18:38+00:00",
+ "updated": "2026-12-19T23:02+00:00",
  "title": "Vakaro žaidėjas",
- "id": "mantas-juzenas",
- "name": "Mantas Juzėnas",
- "team": "Saint Mary's",
- "opponent": "Iona Gaels",
+ "id": "armandas-bancevicius",
+ "name": "Armandas Bancevičius",
+ "team": "UT Martin",
+ "opponent": "Champion Christian Tigers",
  "home": true,
- "vs": "prieš Iona Gaels",
+ "vs": "prieš Champion Christian Tigers",
  "result": "W",
- "score": "83–75",
- "pts": 16,
- "reb": 6,
- "ast": 10,
- "stl": 2,
+ "score": "125–35",
+ "pts": 20,
+ "reb": 9,
+ "ast": 0,
+ "stl": 1,
  "blk": 0,
- "min": 40,
- "fg": "4/13",
- "line": "16 tšk. · 6 atk. · 10 perd.",
- "tag": "DOUBLE-DOUBLE",
- "date": "2026-12-18",
- "date_lt": "gruodžio 18 d.",
- "photo": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5313030.png",
- "url": "https://andriuspanama.github.io/lt-ncaa-tracker/players/mantas-juzenas.html",
+ "min": 21,
+ "fg": "8/16",
+ "line": "20 tšk. · 9 atk. · 0 perd.",
+ "tag": "",
+ "date": "2026-12-19",
+ "date_lt": "gruodžio 19 d.",
+ "photo": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5462455.png",
+ "url": "https://andriuspanama.github.io/lt-ncaa-tracker/players/armandas-bancevicius.html",
  "top3": [
   {
-   "id": "mantas-juzenas",
-   "name": "Mantas Juzėnas",
-   "team": "Saint Mary's",
-   "opponent": "Iona Gaels",
+   "id": "armandas-bancevicius",
+   "name": "Armandas Bancevičius",
+   "team": "UT Martin",
+   "opponent": "Champion Christian Tigers",
    "home": true,
-   "vs": "prieš Iona Gaels",
+   "vs": "prieš Champion Christian Tigers",
    "result": "W",
-   "score": "83–75",
-   "pts": 16,
-   "reb": 6,
-   "ast": 10,
-   "stl": 2,
+   "score": "125–35",
+   "pts": 20,
+   "reb": 9,
+   "ast": 0,
+   "stl": 1,
    "blk": 0,
-   "min": 40,
-   "fg": "4/13",
-   "line": "16 tšk. · 6 atk. · 10 perd.",
-   "tag": "DOUBLE-DOUBLE",
-   "date": "2026-12-18",
-   "date_lt": "gruodžio 18 d.",
-   "photo": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5313030.png",
-   "url": "https://andriuspanama.github.io/lt-ncaa-tracker/players/mantas-juzenas.html"
-  },
-  {
-   "id": "rytis-petraitis",
-   "name": "Rytis Petraitis",
-   "team": "New Mexico",
-   "opponent": "UC Irvine Anteaters",
-   "home": false,
-   "vs": "@ UC Irvine Anteaters",
-   "result": "L",
-   "score": "79–88",
-   "pts": 5,
-   "reb": 5,
-   "ast": 3,
-   "stl": 2,
-   "blk": 1,
-   "min": 19,
-   "fg": "2/7",
-   "line": "5 tšk. · 5 atk. · 3 perd.",
+   "min": 21,
+   "fg": "8/16",
+   "line": "20 tšk. · 9 atk. · 0 perd.",
    "tag": "",
-   "date": "2026-12-18",
-   "date_lt": "gruodžio 18 d.",
-   "photo": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5113388.png",
-   "url": "https://andriuspanama.github.io/lt-ncaa-tracker/players/rytis-petraitis.html"
+   "date": "2026-12-19",
+   "date_lt": "gruodžio 19 d.",
+   "photo": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5462455.png",
+   "url": "https://andriuspanama.github.io/lt-ncaa-tracker/players/armandas-bancevicius.html"
   },
   {
-   "id": "augustinas-kiudulas",
-   "name": "Augustinas Kiudulas",
-   "team": "Western Michigan",
-   "opponent": "Great Lakes Christian Crusaders",
+   "id": "arminas-vilkas",
+   "name": "Arminas Vilkas",
+   "team": "UT Martin",
+   "opponent": "Champion Christian Tigers",
    "home": true,
-   "vs": "prieš Great Lakes Christian Crusaders",
+   "vs": "prieš Champion Christian Tigers",
    "result": "W",
-   "score": "94–50",
-   "pts": 9,
-   "reb": 3,
-   "ast": 2,
+   "score": "125–35",
+   "pts": 16,
+   "reb": 8,
+   "ast": 1,
    "stl": 0,
    "blk": 0,
-   "min": 17,
-   "fg": "3/8",
-   "line": "9 tšk. · 3 atk. · 2 perd.",
+   "min": 14,
+   "fg": "8/11",
+   "line": "16 tšk. · 8 atk. · 1 perd.",
    "tag": "",
-   "date": "2026-12-18",
-   "date_lt": "gruodžio 18 d.",
-   "photo": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5176346.png",
-   "url": "https://andriuspanama.github.io/lt-ncaa-tracker/players/augustinas-kiudulas.html"
+   "date": "2026-12-19",
+   "date_lt": "gruodžio 19 d.",
+   "photo": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5462462.png",
+   "url": "https://andriuspanama.github.io/lt-ncaa-tracker/players/arminas-vilkas.html"
+  },
+  {
+   "id": "dominic-pangonis",
+   "name": "Dominic Pangonis",
+   "team": "Wright State Raiders",
+   "opponent": "Temple Owls",
+   "home": false,
+   "vs": "@ Temple Owls",
+   "result": "L",
+   "score": "78–85",
+   "pts": 19,
+   "reb": 6,
+   "ast": 1,
+   "stl": 0,
+   "blk": 0,
+   "min": 31,
+   "fg": "5/9",
+   "line": "19 tšk. · 6 atk. · 1 perd.",
+   "tag": "",
+   "date": "2026-12-19",
+   "date_lt": "gruodžio 19 d.",
+   "photo": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5243109.png",
+   "url": "https://andriuspanama.github.io/lt-ncaa-tracker/players/dominic-pangonis.html"
   }
  ],
  "games": [
   {
-   "team": "Saint Mary's",
-   "opp": "Iona",
+   "team": "UT Martin",
+   "opp": "Champion Christian Tigers",
    "home": true,
    "result": "W",
-   "score": "83–75",
+   "score": "125–35",
    "players": [
-    "M. Juzėnas 16/6/10"
-   ]
-  },
-  {
-   "team": "New Mexico",
-   "opp": "UC Irvine",
-   "home": false,
-   "result": "L",
-   "score": "79–88",
-   "players": [
-    "R. Petraitis 5/5/3"
-   ]
-  },
-  {
-   "team": "Western Michigan",
-   "opp": "Great Lakes Christian Crusaders",
-   "home": true,
-   "result": "W",
-   "score": "94–50",
-   "players": [
-    "A. Kiudulas 9/3/2"
-   ]
-  }
- ],
- "upcoming": [
-  {
-   "team": "Buffalo",
-   "opp": "Ohio",
-   "home": false,
-   "when": "gruod. 19 d. 21:00",
-   "players": [
-    "M. Buteliauskas"
-   ]
-  },
-  {
-   "team": "Mercer",
-   "opp": "Chattanooga",
-   "home": false,
-   "when": "gruod. 19 d. 21:00",
-   "players": [
-    "P. Padegimas"
+    "A. Bancevičius 20/9/0",
+    "A. Vilkas 16/8/1",
+    "N. Stuknys 9/4/4",
+    "G. Bubnys 16/3/2"
    ]
   },
   {
    "team": "Wright State",
    "opp": "Temple Owls",
    "home": false,
-   "when": "gruod. 19 d. 21:00",
+   "result": "L",
+   "score": "78–85",
    "players": [
-    "D. Pangonis"
+    "D. Pangonis 19/6/1"
+   ]
+  },
+  {
+   "team": "South Carolina",
+   "opp": "Maryland",
+   "home": false,
+   "result": "W",
+   "score": "75–66",
+   "players": [
+    "A. Bieliauskas 10/11/1"
+   ]
+  },
+  {
+   "team": "South Dakota",
+   "opp": "Chicago State",
+   "home": true,
+   "result": "W",
+   "score": "71–53",
+   "players": [
+    "V. Buzelis 13/6/0",
+    "K. Kublickas 3/2/7"
+   ]
+  },
+  {
+   "team": "Kansas City",
+   "opp": "Lindenwood",
+   "home": true,
+   "result": "W",
+   "score": "80–75",
+   "players": [
+    "D. Jencius 7/2/0"
+   ]
+  },
+  {
+   "team": "Northern Illinois",
+   "opp": "Eastern Illinois",
+   "home": true,
+   "result": "W",
+   "score": "73–54",
+   "players": [
+    "M. Ivanauskas 4/3/0"
+   ]
+  },
+  {
+   "team": "Longwood",
+   "opp": "Morgan State",
+   "home": true,
+   "result": "W",
+   "score": "90–68",
+   "players": [
+    "D. Kauzonas 2/1/0"
+   ]
+  },
+  {
+   "team": "Buffalo",
+   "opp": "Ohio",
+   "home": false,
+   "result": "L",
+   "score": "73–79",
+   "players": [
+    "M. Buteliauskas 0/0/0"
    ]
   }
  ],
- "color": "d80024",
+ "upcoming": [
+  {
+   "team": "Arizona",
+   "opp": "Arkansas",
+   "home": true,
+   "when": "gruod. 20 d. 01:30",
+   "players": [
+    "M. Krivas",
+    "U. Jaruševičius"
+   ]
+  },
+  {
+   "team": "Clemson",
+   "opp": "Cincinnati",
+   "home": false,
+   "when": "gruod. 20 d. 04:00",
+   "players": [
+    "L. Lelevičius"
+   ]
+  },
+  {
+   "team": "BYU",
+   "opp": "San Diego State",
+   "home": false,
+   "when": "gruod. 20 d. 05:00",
+   "players": [
+    "D. Buika"
+   ]
+  }
+ ],
+ "color": "FF6700",
  "site": "https://andriuspanama.github.io/lt-ncaa-tracker/index.html"
 }

@@ -1080,7 +1080,36 @@
     "ch": "American Conference",
     "auto": true
    }
+  },
+  "401922052": {
+   "hl": {
+    "kind": "espn",
+    "title": "Morgan State Bears vs. Longwood Lancers: Game Highlights",
+    "thumb": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1219/bdef7e91-d22f-43bc-94a3-25dbbbb49ea5/bdef7e91-d22f-43bc-94a3-25dbbbb49ea5.jpg",
+    "src": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1219/bdef7e91-d22f-43bc-94a3-25dbbbb49ea5/bdef7e91-d22f-43bc-94a3-25dbbbb49ea5.mp4",
+    "link": "https://www.espn.com/video/clip/_/id/50830916/game-highlights",
+    "dur": 84
+   }
+  },
+  "401926738": {
+   "hl": {
+    "kind": "espn",
+    "title": "Champion Christian College Tigers vs. UT Martin Skyhawks: Game Highlights",
+    "thumb": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1219/394903f2-9c80-4e20-a16b-8fd27fa02688/394903f2-9c80-4e20-a16b-8fd27fa02688.jpg",
+    "src": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1219/394903f2-9c80-4e20-a16b-8fd27fa02688/394903f2-9c80-4e20-a16b-8fd27fa02688.mp4",
+    "link": "https://www.espn.com/video/clip/_/id/50830522/game-highlights",
+    "dur": 84
+   }
+  },
+  "401916301": {
+   "hl": {
+    "kind": "yt",
+    "id": "3XVDyUWtvas",
+    "title": "South Carolina at Maryland | Highlights | Big Ten Basketball | 12/19/2026",
+    "ch": "Big Ten Men's Basketball",
+    "auto": true
+   }
   }
  },
- "updated": "2026-12-19T18:32:29+00:00"
+ "updated": "2026-12-19T22:50:46+00:00"
 }

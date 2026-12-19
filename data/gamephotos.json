@@ -604,7 +604,15 @@
   "401924957": "2026-12-19",
   "401928851": "2026-12-19",
   "401917577": "2026-12-19",
-  "401929626": "2026-12-19"
+  "401929626": "2026-12-19",
+  "401926738": "2026-12-19",
+  "401916301": "2026-12-19",
+  "401911057": "2026-12-19",
+  "401919741": "2026-12-19",
+  "401921015": "2026-12-19",
+  "401922052": "2026-12-19",
+  "401925861": "2026-12-19",
+  "401920919": "2026-12-19"
  },
  "videos": {
   "401920692": [
@@ -1300,6 +1308,20 @@
     "player": "matas-vokietaitis",
     "headline": "Vokietaitis has 27 points and 13 rebounds as No. 2 Texas beats Memphis 88-76",
     "link": "http://www.espn.com/ncb/recap?gameId=401906873"
+   }
+  ],
+  "401926738": [
+   {
+    "player": "armandas-bancevicius",
+    "headline": "UT Martin defeats Champion Christian 125-35",
+    "link": "http://www.espn.com/ncb/recap?gameId=401926738"
+   }
+  ],
+  "401916301": [
+   {
+    "player": "alex-bieliauskas",
+    "headline": "Marcus Johnson's career-best 28 lifts South Carolina over Maryland 75-66",
+    "link": "http://www.espn.com/ncb/recap?gameId=401916301"
    }
   ]
  }

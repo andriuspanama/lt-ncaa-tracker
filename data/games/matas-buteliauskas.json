@@ -240,5 +240,27 @@
   "tpa": 4,
   "ftm": 2,
   "fta": 2
+ },
+ {
+  "event_id": "401911057",
+  "date": "2026-12-19",
+  "opponent": "Ohio Bobcats",
+  "home": false,
+  "result": "L",
+  "score": "73-79",
+  "min": 7,
+  "pts": 0,
+  "reb": 0,
+  "ast": 0,
+  "stl": 0,
+  "blk": 0,
+  "to": 0,
+  "pf": 0,
+  "fgm": 0,
+  "fga": 0,
+  "tpm": 0,
+  "tpa": 0,
+  "ftm": 0,
+  "fta": 0
  }
 ]

@@ -328,5 +328,27 @@
   "tpa": 0,
   "ftm": 0,
   "fta": 0
+ },
+ {
+  "event_id": "401919741",
+  "date": "2026-12-19",
+  "opponent": "Chicago State Cougars",
+  "home": true,
+  "result": "W",
+  "score": "71-53",
+  "min": 33,
+  "pts": 13,
+  "reb": 6,
+  "ast": 0,
+  "stl": 1,
+  "blk": 0,
+  "to": 2,
+  "pf": 2,
+  "fgm": 4,
+  "fga": 9,
+  "tpm": 3,
+  "tpa": 6,
+  "ftm": 2,
+  "fta": 2
  }
 ]

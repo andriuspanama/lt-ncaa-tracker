@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-19",
- "newest": "2026-12-18",
+ "newest": "2026-12-19",
  "players": {
   "motiejus-krivas": {
    "gp": 11,
@@ -402,20 +402,20 @@
    "new": []
   },
   "armandas-bancevicius": {
-   "gp": 12,
+   "gp": 13,
    "records": {
     "pts": {
-     "v": 9,
-     "date": "2026-12-09",
-     "eid": "401926736",
-     "opp": "North Alabama Lions",
-     "home": false
+     "v": 20,
+     "date": "2026-12-19",
+     "eid": "401926738",
+     "opp": "Champion Christian Tigers",
+     "home": true
     },
     "reb": {
-     "v": 6,
-     "date": "2026-11-28",
-     "eid": "401926734",
-     "opp": "Kentucky Christian Knights",
+     "v": 9,
+     "date": "2026-12-19",
+     "eid": "401926738",
+     "opp": "Champion Christian Tigers",
      "home": true
     },
     "ast": {
@@ -441,20 +441,36 @@
     },
     "tpm": {
      "v": 3,
-     "date": "2026-11-13",
-     "eid": "401926732",
+     "date": "2026-12-19",
+     "eid": "401926738",
      "opp": "Champion Christian Tigers",
      "home": true
     }
    },
    "counts": {
-    "t3": 1,
+    "p20": 1,
+    "t3": 2,
     "b3": 1
    },
-   "new": []
+   "new": [
+    {
+     "stat": "pts",
+     "v": 20,
+     "prev": 9,
+     "date": "2026-12-19",
+     "opp": "Champion Christian Tigers"
+    },
+    {
+     "stat": "reb",
+     "v": 9,
+     "prev": 6,
+     "date": "2026-12-19",
+     "opp": "Champion Christian Tigers"
+    }
+   ]
   },
   "alex-bieliauskas": {
-   "gp": 11,
+   "gp": 12,
    "records": {
     "pts": {
      "v": 25,
@@ -479,10 +495,10 @@
     },
     "stl": {
      "v": 1,
-     "date": "2026-12-12",
-     "eid": "401920757",
-     "opp": "Youngstown State Penguins",
-     "home": true
+     "date": "2026-12-19",
+     "eid": "401916301",
+     "opp": "Maryland Terrapins",
+     "home": false
     },
     "blk": {
      "v": 2,
@@ -500,7 +516,7 @@
     }
    },
    "counts": {
-    "dd": 3,
+    "dd": 4,
     "p20": 2,
     "t3": 3,
     "ft": 1
@@ -508,7 +524,7 @@
    "new": []
   },
   "gabrielius-bubnys": {
-   "gp": 11,
+   "gp": 12,
    "records": {
     "pts": {
      "v": 20,
@@ -525,11 +541,11 @@
      "home": true
     },
     "ast": {
-     "v": 1,
-     "date": "2026-12-16",
-     "eid": "401917180",
-     "opp": "Penn State Nittany Lions",
-     "home": false
+     "v": 2,
+     "date": "2026-12-19",
+     "eid": "401926738",
+     "opp": "Champion Christian Tigers",
+     "home": true
     },
     "stl": {
      "v": 2,
@@ -539,21 +555,29 @@
      "home": false
     },
     "tpm": {
-     "v": 3,
-     "date": "2026-12-14",
-     "eid": "401926737",
-     "opp": "Northwestern State Demons",
+     "v": 4,
+     "date": "2026-12-19",
+     "eid": "401926738",
+     "opp": "Champion Christian Tigers",
      "home": true
     }
    },
    "counts": {
     "p20": 1,
-    "t3": 1
+    "t3": 2
    },
-   "new": []
+   "new": [
+    {
+     "stat": "tpm",
+     "v": 4,
+     "prev": 3,
+     "date": "2026-12-19",
+     "opp": "Champion Christian Tigers"
+    }
+   ]
   },
   "matas-buteliauskas": {
-   "gp": 11,
+   "gp": 12,
    "records": {
     "pts": {
      "v": 14,
@@ -718,7 +742,7 @@
    "new": []
   },
   "vince-buzelis": {
-   "gp": 15,
+   "gp": 16,
    "records": {
     "pts": {
      "v": 26,
@@ -756,19 +780,28 @@
      "home": false
     },
     "tpm": {
-     "v": 1,
-     "date": "2026-12-05",
-     "eid": "401921067",
-     "opp": "San Francisco Dons",
-     "home": false
+     "v": 3,
+     "date": "2026-12-19",
+     "eid": "401919741",
+     "opp": "Chicago State Cougars",
+     "home": true
     }
    },
    "counts": {
     "dd": 2,
     "p20": 2,
+    "t3": 1,
     "s3": 1
    },
-   "new": []
+   "new": [
+    {
+     "stat": "tpm",
+     "v": 3,
+     "prev": 1,
+     "date": "2026-12-19",
+     "opp": "Chicago State Cougars"
+    }
+   ]
   },
   "nedas-cholevinskas": {
    "gp": 10,
@@ -1072,20 +1105,20 @@
    ]
   },
   "dovydas-jencius": {
-   "gp": 2,
+   "gp": 3,
    "records": {
     "pts": {
-     "v": 6,
-     "date": "2026-11-30",
-     "eid": "401921010",
-     "opp": "Peru State Bobcats",
+     "v": 7,
+     "date": "2026-12-19",
+     "eid": "401921015",
+     "opp": "Lindenwood Lions",
      "home": true
     },
     "reb": {
      "v": 2,
-     "date": "2026-11-30",
-     "eid": "401921010",
-     "opp": "Peru State Bobcats",
+     "date": "2026-12-19",
+     "eid": "401921015",
+     "opp": "Lindenwood Lions",
      "home": true
     },
     "ast": {
@@ -1094,6 +1127,13 @@
      "eid": "401909490",
      "opp": "Creighton Bluejays",
      "home": false
+    },
+    "stl": {
+     "v": 1,
+     "date": "2026-12-19",
+     "eid": "401921015",
+     "opp": "Lindenwood Lions",
+     "home": true
     }
    },
    "counts": {},
@@ -1214,13 +1254,13 @@
    ]
   },
   "domas-kauzonas": {
-   "gp": 6,
+   "gp": 7,
    "records": {
     "pts": {
      "v": 2,
-     "date": "2026-11-10",
-     "eid": "401922045",
-     "opp": "St. Mary's (MD) Seahawks",
+     "date": "2026-12-19",
+     "eid": "401922052",
+     "opp": "Morgan State Bears",
      "home": true
     },
     "reb": {
@@ -1386,7 +1426,7 @@
    "new": []
   },
   "kajus-kublickas": {
-   "gp": 14,
+   "gp": 15,
    "records": {
     "pts": {
      "v": 20,
@@ -1403,17 +1443,17 @@
      "home": true
     },
     "ast": {
-     "v": 6,
-     "date": "2026-11-13",
-     "eid": "401927363",
-     "opp": "Drake Bulldogs",
-     "home": false
+     "v": 7,
+     "date": "2026-12-19",
+     "eid": "401919741",
+     "opp": "Chicago State Cougars",
+     "home": true
     },
     "stl": {
      "v": 2,
-     "date": "2026-11-07",
-     "eid": "401920156",
-     "opp": "Cal State Fullerton Titans",
+     "date": "2026-12-19",
+     "eid": "401919741",
+     "opp": "Chicago State Cougars",
      "home": true
     },
     "blk": {
@@ -1438,11 +1478,11 @@
    },
    "new": [
     {
-     "stat": "pts",
-     "v": 20,
-     "prev": 16,
-     "date": "2026-12-12",
-     "opp": "North Florida Ospreys"
+     "stat": "ast",
+     "v": 7,
+     "prev": 6,
+     "date": "2026-12-19",
+     "opp": "Chicago State Cougars"
     }
    ]
   },
@@ -1753,12 +1793,12 @@
    "new": []
   },
   "nikas-stuknys": {
-   "gp": 14,
+   "gp": 15,
    "records": {
     "pts": {
      "v": 9,
-     "date": "2026-11-13",
-     "eid": "401926732",
+     "date": "2026-12-19",
+     "eid": "401926738",
      "opp": "Champion Christian Tigers",
      "home": true
     },
@@ -1785,9 +1825,9 @@
     },
     "tpm": {
      "v": 1,
-     "date": "2026-11-15",
-     "eid": "401926733",
-     "opp": "Ecclesia Royals",
+     "date": "2026-12-19",
+     "eid": "401926738",
+     "opp": "Champion Christian Tigers",
      "home": true
     }
    },
@@ -1797,7 +1837,7 @@
    "new": []
   },
   "arminas-vilkas": {
-   "gp": 14,
+   "gp": 15,
    "records": {
     "pts": {
      "v": 20,
@@ -1839,15 +1879,7 @@
     "dd": 1,
     "p20": 1
    },
-   "new": [
-    {
-     "stat": "reb",
-     "v": 13,
-     "prev": 12,
-     "date": "2026-12-16",
-     "opp": "Penn State Nittany Lions"
-    }
-   ]
+   "new": []
   },
   "matas-vokietaitis": {
    "gp": 12,
@@ -1904,7 +1936,7 @@
    ]
   },
   "dominic-pangonis": {
-   "gp": 5,
+   "gp": 6,
    "records": {
     "pts": {
      "v": 30,
@@ -1914,11 +1946,11 @@
      "home": true
     },
     "reb": {
-     "v": 4,
-     "date": "2026-11-06",
-     "eid": "401923260",
-     "opp": "Florida Atlantic Owls",
-     "home": true
+     "v": 6,
+     "date": "2026-12-19",
+     "eid": "401925861",
+     "opp": "Temple Owls",
+     "home": false
     },
     "ast": {
      "v": 4,
@@ -1951,7 +1983,7 @@
    "new": []
   },
   "mykolas-ivanauskas": {
-   "gp": 9,
+   "gp": 10,
    "records": {
     "pts": {
      "v": 12,

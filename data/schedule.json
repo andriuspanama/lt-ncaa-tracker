@@ -4988,9 +4988,9 @@
   "team": "South Dakota",
   "opponent": "Chicago State Cougars",
   "home": true,
-  "state": "in",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "71",
+  "against": "53",
   "opp_rank": null
  },
  {
@@ -4999,9 +4999,9 @@
   "team": "Rhode Island",
   "opponent": "Northeastern Huskies",
   "home": false,
-  "state": "in",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "87",
+  "against": "76",
   "opp_rank": null
  },
  {
@@ -5010,9 +5010,9 @@
   "team": "South Carolina",
   "opponent": "Maryland Terrapins",
   "home": false,
-  "state": "in",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "75",
+  "against": "66",
   "opp_rank": null
  },
  {
@@ -5021,9 +5021,9 @@
   "team": "Buffalo",
   "opponent": "Ohio Bobcats",
   "home": false,
-  "state": "pre",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "73",
+  "against": "79",
   "opp_rank": null
  },
  {
@@ -5032,9 +5032,9 @@
   "team": "Mercer",
   "opponent": "Chattanooga Mocs",
   "home": false,
-  "state": "pre",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "79",
+  "against": "73",
   "opp_rank": null
  },
  {
@@ -5043,9 +5043,9 @@
   "team": "Wright State Raiders",
   "opponent": "Temple Owls",
   "home": false,
-  "state": "pre",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "78",
+  "against": "85",
   "opp_rank": null
  },
  {
@@ -5054,9 +5054,9 @@
   "team": "Kansas City",
   "opponent": "Lindenwood Lions",
   "home": true,
-  "state": "pre",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "80",
+  "against": "75",
   "opp_rank": null
  },
  {
@@ -5065,9 +5065,9 @@
   "team": "Longwood",
   "opponent": "Morgan State Bears",
   "home": true,
-  "state": "pre",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "90",
+  "against": "68",
   "opp_rank": null
  },
  {
@@ -5076,9 +5076,9 @@
   "team": "Northern Illinois Huskies",
   "opponent": "Eastern Illinois Panthers",
   "home": true,
-  "state": "pre",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "73",
+  "against": "54",
   "opp_rank": null
  },
  {
@@ -5087,9 +5087,9 @@
   "team": "UT Martin",
   "opponent": "Champion Christian Tigers",
   "home": true,
-  "state": "pre",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "125",
+  "against": "35",
   "opp_rank": null
  },
  {
@@ -5098,7 +5098,7 @@
   "team": "Houston Christian Huskies",
   "opponent": "LSU New Orleans Privateers",
   "home": true,
-  "state": "pre",
+  "state": "in",
   "for": null,
   "against": null,
   "opp_rank": null
@@ -5109,7 +5109,7 @@
   "team": "Quinnipiac",
   "opponent": "UCLA Bruins",
   "home": false,
-  "state": "pre",
+  "state": "in",
   "for": null,
   "against": null,
   "opp_rank": 9
@@ -5120,7 +5120,7 @@
   "team": "Lipscomb",
   "opponent": "Southeast Missouri State Redhawks",
   "home": true,
-  "state": "pre",
+  "state": "in",
   "for": null,
   "against": null,
   "opp_rank": null
@@ -5131,7 +5131,7 @@
   "team": "Stephen F. Austin",
   "opponent": "UT Rio Grande Valley Vaqueros",
   "home": false,
-  "state": "pre",
+  "state": "in",
   "for": null,
   "against": null,
   "opp_rank": null
