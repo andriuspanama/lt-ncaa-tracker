@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T14:20+00:00",
+ "updated": "2026-12-19T18:38+00:00",
  "title": "Vakaro žaidėjas",
  "id": "mantas-juzenas",
  "name": "Mantas Juzėnas",
@@ -127,32 +127,30 @@
  ],
  "upcoming": [
   {
-   "team": "South Dakota",
-   "opp": "Chicago State",
-   "home": true,
-   "when": "gruod. 19 d. 19:00",
+   "team": "Buffalo",
+   "opp": "Ohio",
+   "home": false,
+   "when": "gruod. 19 d. 21:00",
    "players": [
-    "V. Buzelis",
-    "K. Kublickas"
+    "M. Buteliauskas"
    ]
   },
   {
-   "team": "Rhode Island",
-   "opp": "Northeastern",
+   "team": "Mercer",
+   "opp": "Chattanooga",
    "home": false,
-   "when": "gruod. 19 d. 20:00",
+   "when": "gruod. 19 d. 21:00",
    "players": [
-    "N. Raupelis",
-    "M. Deniušas"
+    "P. Padegimas"
    ]
   },
   {
-   "team": "South Carolina",
-   "opp": "Maryland",
+   "team": "Wright State",
+   "opp": "Temple Owls",
    "home": false,
-   "when": "gruod. 19 d. 20:00",
+   "when": "gruod. 19 d. 21:00",
    "players": [
-    "A. Bieliauskas"
+    "D. Pangonis"
    ]
   }
  ],

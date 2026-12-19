@@ -4988,7 +4988,7 @@
   "team": "South Dakota",
   "opponent": "Chicago State Cougars",
   "home": true,
-  "state": "pre",
+  "state": "in",
   "for": null,
   "against": null,
   "opp_rank": null
@@ -4999,7 +4999,7 @@
   "team": "Rhode Island",
   "opponent": "Northeastern Huskies",
   "home": false,
-  "state": "pre",
+  "state": "in",
   "for": null,
   "against": null,
   "opp_rank": null
@@ -5010,7 +5010,7 @@
   "team": "South Carolina",
   "opponent": "Maryland Terrapins",
   "home": false,
-  "state": "pre",
+  "state": "in",
   "for": null,
   "against": null,
   "opp_rank": null
