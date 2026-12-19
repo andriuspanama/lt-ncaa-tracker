@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-19",
- "newest": "2026-12-17",
+ "newest": "2026-12-18",
  "players": {
   "motiejus-krivas": {
    "gp": 11,
@@ -282,15 +282,7 @@
     }
    },
    "counts": {},
-   "new": [
-    {
-     "stat": "reb",
-     "v": 13,
-     "prev": 10,
-     "date": "2026-12-10",
-     "opp": "Bluefield Ramblin' Rams"
-    }
-   ]
+   "new": []
   },
   "liutauras-lelevicius": {
    "gp": 11,
@@ -1249,7 +1241,7 @@
    "new": []
   },
   "augustinas-kiudulas": {
-   "gp": 11,
+   "gp": 12,
    "records": {
     "pts": {
      "v": 18,
@@ -1297,15 +1289,7 @@
    "counts": {
     "t3": 2
    },
-   "new": [
-    {
-     "stat": "pts",
-     "v": 18,
-     "prev": 16,
-     "date": "2026-12-12",
-     "opp": "Toledo Rockets"
-    }
-   ]
+   "new": []
   },
   "mantas-kocanas": {
    "gp": 8,

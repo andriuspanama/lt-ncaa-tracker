@@ -240,5 +240,27 @@
   "tpa": 5,
   "ftm": 4,
   "fta": 4
+ },
+ {
+  "event_id": "401928851",
+  "date": "2026-12-18",
+  "opponent": "Great Lakes Christian Crusaders",
+  "home": true,
+  "result": "W",
+  "score": "94-50",
+  "min": 17,
+  "pts": 9,
+  "reb": 3,
+  "ast": 2,
+  "stl": 0,
+  "blk": 0,
+  "to": 2,
+  "pf": 2,
+  "fgm": 3,
+  "fga": 8,
+  "tpm": 0,
+  "tpa": 3,
+  "ftm": 3,
+  "fta": 7
  }
 ]

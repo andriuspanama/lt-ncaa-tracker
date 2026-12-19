@@ -1061,7 +1061,17 @@
     "ch": "Conference USA",
     "auto": true
    }
+  },
+  "401928851": {
+   "hl": {
+    "kind": "espn",
+    "title": "Great Lakes Christian Crusaders vs. Western Michigan Broncos: Game Highlights",
+    "thumb": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1219/6a4bdb3e-d9da-4238-8d80-a9e3f74a0c37/6a4bdb3e-d9da-4238-8d80-a9e3f74a0c37.jpg",
+    "src": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1219/6a4bdb3e-d9da-4238-8d80-a9e3f74a0c37/6a4bdb3e-d9da-4238-8d80-a9e3f74a0c37.mp4",
+    "link": "https://www.espn.com/video/clip/_/id/50822918/game-highlights",
+    "dur": 82
+   }
   }
  },
- "updated": "2026-12-19T01:24:12+00:00"
+ "updated": "2026-12-19T02:45:28+00:00"
 }

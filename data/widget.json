@@ -1,74 +1,65 @@
 {
- "updated": "2026-12-19T01:26+00:00",
+ "updated": "2026-12-19T02:53+00:00",
  "title": "Vakaro žaidėjas",
- "id": "kris-keinys",
- "name": "Kris Keinys",
- "team": "Houston Christian Huskies",
- "opponent": "Nicholls Colonels",
+ "id": "augustinas-kiudulas",
+ "name": "Augustinas Kiudulas",
+ "team": "Western Michigan",
+ "opponent": "Great Lakes Christian Crusaders",
  "home": true,
- "vs": "prieš Nicholls Colonels",
+ "vs": "prieš Great Lakes Christian Crusaders",
  "result": "W",
- "score": "85–61",
- "pts": 2,
- "reb": 0,
- "ast": 0,
+ "score": "94–50",
+ "pts": 9,
+ "reb": 3,
+ "ast": 2,
  "stl": 0,
  "blk": 0,
- "min": 6,
- "fg": "1/2",
- "line": "2 tšk. · 0 atk. · 0 perd.",
+ "min": 17,
+ "fg": "3/8",
+ "line": "9 tšk. · 3 atk. · 2 perd.",
  "tag": "",
- "date": "2026-12-17",
- "date_lt": "gruodžio 17 d.",
- "photo": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5174796.png",
- "url": "https://andriuspanama.github.io/lt-ncaa-tracker/players/kris-keinys.html",
+ "date": "2026-12-18",
+ "date_lt": "gruodžio 18 d.",
+ "photo": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5176346.png",
+ "url": "https://andriuspanama.github.io/lt-ncaa-tracker/players/augustinas-kiudulas.html",
  "top3": [
   {
-   "id": "kris-keinys",
-   "name": "Kris Keinys",
-   "team": "Houston Christian Huskies",
-   "opponent": "Nicholls Colonels",
+   "id": "augustinas-kiudulas",
+   "name": "Augustinas Kiudulas",
+   "team": "Western Michigan",
+   "opponent": "Great Lakes Christian Crusaders",
    "home": true,
-   "vs": "prieš Nicholls Colonels",
+   "vs": "prieš Great Lakes Christian Crusaders",
    "result": "W",
-   "score": "85–61",
-   "pts": 2,
-   "reb": 0,
-   "ast": 0,
+   "score": "94–50",
+   "pts": 9,
+   "reb": 3,
+   "ast": 2,
    "stl": 0,
    "blk": 0,
-   "min": 6,
-   "fg": "1/2",
-   "line": "2 tšk. · 0 atk. · 0 perd.",
+   "min": 17,
+   "fg": "3/8",
+   "line": "9 tšk. · 3 atk. · 2 perd.",
    "tag": "",
-   "date": "2026-12-17",
-   "date_lt": "gruodžio 17 d.",
-   "photo": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5174796.png",
-   "url": "https://andriuspanama.github.io/lt-ncaa-tracker/players/kris-keinys.html"
+   "date": "2026-12-18",
+   "date_lt": "gruodžio 18 d.",
+   "photo": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5176346.png",
+   "url": "https://andriuspanama.github.io/lt-ncaa-tracker/players/augustinas-kiudulas.html"
   }
  ],
  "games": [
   {
-   "team": "Houston Christian",
-   "opp": "Nicholls",
+   "team": "Western Michigan",
+   "opp": "Great Lakes Christian Crusaders",
    "home": true,
    "result": "W",
-   "score": "85–61",
+   "score": "94–50",
    "players": [
-    "K. Keinys 2/0/0"
+    "A. Kiudulas 9/3/2"
    ]
   }
  ],
  "upcoming": [
-  {
-   "team": "Iowa State",
-   "opp": "Missouri State",
-   "home": false,
-   "when": "gruod. 19 d. 04:30",
-   "players": [
-    "D. Pleta"
-   ]
-  },
   {
    "team": "New Mexico",
    "opp": "UC Irvine",
@@ -86,8 +77,18 @@
    "players": [
     "M. Juzėnas"
    ]
+  },
+  {
+   "team": "South Dakota",
+   "opp": "Chicago State",
+   "home": true,
+   "when": "gruod. 19 d. 19:00",
+   "players": [
+    "V. Buzelis",
+    "K. Kublickas"
+   ]
   }
  ],
- "color": "00539c",
+ "color": "532e1f",
  "site": "https://andriuspanama.github.io/lt-ncaa-tracker/index.html"
 }

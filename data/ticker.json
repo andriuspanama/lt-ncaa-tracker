@@ -18,38 +18,6 @@
    "gs": 28.0
   },
   {
-   "id": "rytis-petraitis",
-   "name": "Rytis Petraitis",
-   "team": "New Mexico",
-   "date": "2026-12-15",
-   "opp": "Mercer Bears",
-   "home": true,
-   "res": "W",
-   "score": "92-77",
-   "pts": 19,
-   "reb": 9,
-   "ast": 4,
-   "stl": 3,
-   "blk": 1,
-   "gs": 26.5
-  },
-  {
-   "id": "liutauras-lelevicius",
-   "name": "Liutauras Lelevičius",
-   "team": "Clemson Tigers",
-   "date": "2026-12-15",
-   "opp": "South Carolina Gamecocks",
-   "home": false,
-   "res": "W",
-   "score": "66-57",
-   "pts": 20,
-   "reb": 7,
-   "ast": 3,
-   "stl": 1,
-   "blk": 1,
-   "gs": 20.8
-  },
-  {
    "id": "dovydas-butka",
    "name": "Dovydas Butka",
    "team": "Boise State",
@@ -160,6 +128,38 @@
    "stl": 1,
    "blk": 0,
    "gs": 3.7
+  },
+  {
+   "id": "augustinas-kiudulas",
+   "name": "Augustinas Kiudulas",
+   "team": "Western Michigan",
+   "date": "2026-12-18",
+   "opp": "Great Lakes Christian Crusaders",
+   "home": true,
+   "res": "W",
+   "score": "94-50",
+   "pts": 9,
+   "reb": 3,
+   "ast": 2,
+   "stl": 0,
+   "blk": 0,
+   "gs": 3.1
+  },
+  {
+   "id": "gabrielius-bubnys",
+   "name": "Gabrielius Bubnys",
+   "team": "UT Martin",
+   "date": "2026-12-16",
+   "opp": "Penn State Nittany Lions",
+   "home": false,
+   "res": "L",
+   "score": "67-85",
+   "pts": 2,
+   "reb": 2,
+   "ast": 1,
+   "stl": 2,
+   "blk": 0,
+   "gs": 1.9
   }
  ]
 }

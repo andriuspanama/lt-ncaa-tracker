@@ -4911,9 +4911,9 @@
   "team": "Florida Gators",
   "opponent": "Grand Canyon Lopes",
   "home": true,
-  "state": "in",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "92",
+  "against": "88",
   "opp_rank": null
  },
  {
@@ -4922,9 +4922,9 @@
   "team": "Campbell",
   "opponent": "East Carolina Pirates",
   "home": false,
-  "state": "in",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "89",
+  "against": "80",
   "opp_rank": null
  },
  {
@@ -4933,9 +4933,9 @@
   "team": "Georgia State",
   "opponent": "Pittsburgh Panthers",
   "home": false,
-  "state": "in",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "70",
+  "against": "77",
   "opp_rank": null
  },
  {
@@ -4944,9 +4944,9 @@
   "team": "Western Michigan",
   "opponent": "Great Lakes Christian Crusaders",
   "home": true,
-  "state": "in",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "94",
+  "against": "50",
   "opp_rank": null
  },
  {
@@ -4954,8 +4954,8 @@
   "date": "2026-12-19T02:30Z",
   "team": "Iowa State",
   "opponent": "Missouri State Bears",
-  "home": false,
-  "state": "pre",
+  "home": true,
+  "state": "in",
   "for": null,
   "against": null,
   "opp_rank": null
