@@ -4911,7 +4911,7 @@
   "team": "Florida Gators",
   "opponent": "Grand Canyon Lopes",
   "home": true,
-  "state": "pre",
+  "state": "in",
   "for": null,
   "against": null,
   "opp_rank": null
@@ -4922,7 +4922,7 @@
   "team": "Campbell",
   "opponent": "East Carolina Pirates",
   "home": false,
-  "state": "pre",
+  "state": "in",
   "for": null,
   "against": null,
   "opp_rank": null
@@ -4933,7 +4933,7 @@
   "team": "Georgia State",
   "opponent": "Pittsburgh Panthers",
   "home": false,
-  "state": "pre",
+  "state": "in",
   "for": null,
   "against": null,
   "opp_rank": null
@@ -4944,7 +4944,7 @@
   "team": "Western Michigan",
   "opponent": "Great Lakes Christian Crusaders",
   "home": true,
-  "state": "pre",
+  "state": "in",
   "for": null,
   "against": null,
   "opp_rank": null
@@ -6523,17 +6523,6 @@
   "opp_rank": null
  },
  {
-  "event_id": "401911971",
-  "date": "2027-01-06T23:00Z",
-  "team": "Georgia State",
-  "opponent": "Troy Trojans",
-  "home": false,
-  "state": "pre",
-  "for": null,
-  "against": null,
-  "opp_rank": null
- },
- {
   "event_id": "401911846",
   "date": "2027-01-06T23:00Z",
   "team": "Mercer",
@@ -6553,6 +6542,17 @@
   "state": "pre",
   "for": null,
   "against": null,
+  "opp_rank": null
+ },
+ {
+  "event_id": "401911971",
+  "date": "2027-01-07T00:00Z",
+  "team": "Georgia State",
+  "opponent": "Troy Trojans",
+  "home": false,
+  "state": "post",
+  "for": "0",
+  "against": "0",
   "opp_rank": null
  },
  {

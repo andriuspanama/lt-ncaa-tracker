@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T20:42+00:00",
+ "updated": "2026-12-19T01:26+00:00",
  "title": "Vakaro žaidėjas",
  "id": "kris-keinys",
  "name": "Kris Keinys",
@@ -61,30 +61,30 @@
  ],
  "upcoming": [
   {
-   "team": "Florida",
-   "opp": "Grand Canyon",
+   "team": "Iowa State",
+   "opp": "Missouri State",
+   "home": false,
+   "when": "gruod. 19 d. 04:30",
+   "players": [
+    "D. Pleta"
+   ]
+  },
+  {
+   "team": "New Mexico",
+   "opp": "UC Irvine",
+   "home": false,
+   "when": "gruod. 19 d. 05:00",
+   "players": [
+    "R. Petraitis"
+   ]
+  },
+  {
+   "team": "Saint Mary's",
+   "opp": "Iona",
    "home": true,
-   "when": "gruod. 19 d. 01:00",
+   "when": "gruod. 19 d. 05:00",
    "players": [
-    "A. Butajevas"
-   ]
-  },
-  {
-   "team": "Campbell",
-   "opp": "East Carolina Pirates",
-   "home": false,
-   "when": "gruod. 19 d. 02:00",
-   "players": [
-    "E. Butkus"
-   ]
-  },
-  {
-   "team": "Georgia State",
-   "opp": "Pittsburgh",
-   "home": false,
-   "when": "gruod. 19 d. 02:00",
-   "players": [
-    "J. Sirtautas"
+    "M. Juzėnas"
    ]
   }
  ],
