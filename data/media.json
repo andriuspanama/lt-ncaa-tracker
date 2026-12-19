@@ -276,6 +276,13 @@
     "title": "Arizona State Men's Basketball vs. Montana Grizzlies Game Highlights | 11.30.26",
     "ch": "Sun Devil Athletics",
     "auto": true
+   },
+   "full": {
+    "kind": "yt",
+    "id": "316TG6z1EwI",
+    "title": "Montana vs Arizona State Full Game Replay (11.30.26) | 2026-27 Monster Energy Big 12 Mens Basketball",
+    "ch": "Big 12 Conference",
+    "auto": true
    }
   },
   "401916320": {
@@ -593,6 +600,13 @@
     "title": "Iowa State Men's Basketball Highlights vs. Alcorn State - December 1, 2026",
     "ch": "Iowa State Men's Basketball",
     "auto": true
+   },
+   "full": {
+    "kind": "yt",
+    "id": "-cjhRoF5Y4o",
+    "title": "Alcorn State vs. Iowa State Full Game Replay (12.1.26) | Monster Energy Big 12 Men's Basketball",
+    "ch": "Big 12 Conference",
+    "auto": true
    }
   },
   "401918058": {
@@ -602,6 +616,13 @@
     "title": "Cal vs. Utah Game Highlights | 2026-27 ACC Men's Basketball",
     "ch": "ACC Digital Network",
     "pub": "2026-12-03T04:42:44+00:00"
+   },
+   "full": {
+    "kind": "yt",
+    "id": "z_mLVeOujxc",
+    "title": "California vs. Utah Full Game Replay (12.3.26) | 2026-27 Monster Energy Big 12 Men's Basketball",
+    "ch": "Big 12 Conference",
+    "auto": true
    }
   },
   "401919210": {
@@ -1111,5 +1132,5 @@
    }
   }
  },
- "updated": "2026-12-19T22:50:46+00:00"
+ "updated": "2026-12-19T23:09:30+00:00"
 }

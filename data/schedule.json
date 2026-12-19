@@ -5121,8 +5121,8 @@
   "opponent": "Southeast Missouri State Redhawks",
   "home": true,
   "state": "in",
-  "for": null,
-  "against": null,
+  "for": "29",
+  "against": "46",
   "opp_rank": null
  },
  {
@@ -5142,7 +5142,7 @@
   "team": "UT Arlington",
   "opponent": "North Florida Ospreys",
   "home": true,
-  "state": "pre",
+  "state": "in",
   "for": null,
   "against": null,
   "opp_rank": null
