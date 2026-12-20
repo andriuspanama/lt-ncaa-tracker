@@ -240,5 +240,27 @@
   "tpa": 0,
   "ftm": 2,
   "fta": 3
+ },
+ {
+  "event_id": "401925092",
+  "date": "2026-12-19",
+  "opponent": "UT Rio Grande Valley Vaqueros",
+  "home": false,
+  "result": "L",
+  "score": "70-74",
+  "min": 14,
+  "pts": 5,
+  "reb": 2,
+  "ast": 1,
+  "stl": 0,
+  "blk": 0,
+  "to": 0,
+  "pf": 2,
+  "fgm": 2,
+  "fga": 3,
+  "tpm": 0,
+  "tpa": 0,
+  "ftm": 1,
+  "fta": 3
  }
 ]

@@ -306,5 +306,27 @@
   "tpa": 5,
   "ftm": 2,
   "fta": 2
+ },
+ {
+  "event_id": "401920714",
+  "date": "2026-12-19",
+  "opponent": "Southeast Missouri State Redhawks",
+  "home": true,
+  "result": "L",
+  "score": "81-84",
+  "min": 31,
+  "pts": 13,
+  "reb": 3,
+  "ast": 3,
+  "stl": 2,
+  "blk": 0,
+  "to": 1,
+  "pf": 4,
+  "fgm": 2,
+  "fga": 13,
+  "tpm": 2,
+  "tpa": 9,
+  "ftm": 7,
+  "fta": 8
  }
 ]

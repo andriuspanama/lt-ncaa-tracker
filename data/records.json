@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "newest": "2026-12-19",
  "players": {
   "motiejus-krivas": {
-   "gp": 11,
+   "gp": 12,
    "records": {
     "pts": {
-     "v": 31,
-     "date": "2026-11-25",
-     "eid": "401921715",
-     "opp": "Ole Miss Rebels",
+     "v": 32,
+     "date": "2026-12-19",
+     "eid": "401909747",
+     "opp": "Arkansas Razorbacks",
      "home": true
     },
     "reb": {
@@ -27,11 +27,11 @@
      "home": true
     },
     "stl": {
-     "v": 1,
-     "date": "2026-12-05",
-     "eid": "401909745",
-     "opp": "St. John's Red Storm",
-     "home": false
+     "v": 2,
+     "date": "2026-12-19",
+     "eid": "401909747",
+     "opp": "Arkansas Razorbacks",
+     "home": true
     },
     "blk": {
      "v": 6,
@@ -49,25 +49,25 @@
     }
    },
    "counts": {
-    "dd": 6,
+    "dd": 7,
     "td": 1,
-    "p20": 5,
-    "p30": 2,
-    "b3": 5,
+    "p20": 6,
+    "p30": 3,
+    "b3": 6,
     "ft": 1
    },
    "new": [
     {
-     "stat": "ast",
-     "v": 10,
-     "prev": 5,
-     "date": "2026-12-12",
-     "opp": "Tennessee Tech Golden Eagles"
+     "stat": "pts",
+     "v": 32,
+     "prev": 31,
+     "date": "2026-12-19",
+     "opp": "Arkansas Razorbacks"
     }
    ]
   },
   "ugnius-jarusevicius": {
-   "gp": 7,
+   "gp": 8,
    "records": {
     "pts": {
      "v": 4,
@@ -85,9 +85,9 @@
     },
     "ast": {
      "v": 1,
-     "date": "2026-12-12",
-     "eid": "401909746",
-     "opp": "Tennessee Tech Golden Eagles",
+     "date": "2026-12-19",
+     "eid": "401909747",
+     "opp": "Arkansas Razorbacks",
      "home": true
     },
     "stl": {
@@ -339,7 +339,7 @@
    "new": []
   },
   "gediminas-alisas": {
-   "gp": 11,
+   "gp": 12,
    "records": {
     "pts": {
      "v": 18,
@@ -804,7 +804,7 @@
    ]
   },
   "nedas-cholevinskas": {
-   "gp": 10,
+   "gp": 11,
    "records": {
     "pts": {
      "v": 8,
@@ -853,7 +853,7 @@
    "new": []
   },
   "nedas-raupelis": {
-   "gp": 11,
+   "gp": 12,
    "records": {
     "pts": {
      "v": 11,
@@ -991,7 +991,7 @@
    "new": []
   },
   "matas-deniusas": {
-   "gp": 10,
+   "gp": 11,
    "records": {
     "pts": {
      "v": 21,
@@ -1022,11 +1022,11 @@
      "home": false
     },
     "blk": {
-     "v": 1,
-     "date": "2026-12-05",
-     "eid": "401909538",
-     "opp": "Providence Friars",
-     "home": true
+     "v": 2,
+     "date": "2026-12-19",
+     "eid": "401920068",
+     "opp": "Northeastern Huskies",
+     "home": false
     },
     "tpm": {
      "v": 2,
@@ -1515,14 +1515,14 @@
    "new": []
   },
   "kajus-mikalauskas": {
-   "gp": 4,
+   "gp": 5,
    "records": {
     "ast": {
-     "v": 1,
-     "date": "2026-12-01",
-     "eid": "401929177",
-     "opp": "Colorado State Rams",
-     "home": false
+     "v": 2,
+     "date": "2026-12-19",
+     "eid": "401922228",
+     "opp": "North Florida Ospreys",
+     "home": true
     }
    },
    "counts": {},
@@ -1660,7 +1660,7 @@
    "new": []
   },
   "titas-sargiunas": {
-   "gp": 14,
+   "gp": 15,
    "records": {
     "pts": {
      "v": 20,
@@ -1684,11 +1684,11 @@
      "home": true
     },
     "stl": {
-     "v": 1,
-     "date": "2026-11-29",
-     "eid": "401916320",
-     "opp": "Ohio State Buckeyes",
-     "home": false
+     "v": 2,
+     "date": "2026-12-19",
+     "eid": "401920714",
+     "opp": "Southeast Missouri State Redhawks",
+     "home": true
     },
     "blk": {
      "v": 1,
@@ -2080,7 +2080,7 @@
    "new": []
   },
   "kris-keinys": {
-   "gp": 10,
+   "gp": 11,
    "records": {
     "pts": {
      "v": 12,
@@ -2105,9 +2105,9 @@
     },
     "stl": {
      "v": 1,
-     "date": "2026-11-13",
-     "eid": "401924953",
-     "opp": "College of Biblical Studies Ambassadors",
+     "date": "2026-12-19",
+     "eid": "401924958",
+     "opp": "LSU New Orleans Privateers",
      "home": true
     },
     "blk": {

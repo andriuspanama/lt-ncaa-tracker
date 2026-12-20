@@ -1,6 +1,22 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "items": [
+  {
+   "id": "motiejus-krivas",
+   "name": "Motiejus Krivas",
+   "team": "Arizona Wildcats",
+   "date": "2026-12-19",
+   "opp": "Arkansas Razorbacks",
+   "home": true,
+   "res": "W",
+   "score": "81-72",
+   "pts": 32,
+   "reb": 16,
+   "ast": 1,
+   "stl": 2,
+   "blk": 3,
+   "gs": 33.5
+  },
   {
    "id": "mantas-juzenas",
    "name": "Mantas Juzėnas",
@@ -48,6 +64,22 @@
    "stl": 0,
    "blk": 0,
    "gs": 15.8
+  },
+  {
+   "id": "matas-deniusas",
+   "name": "Matas Deniušas",
+   "team": "Rhode Island",
+   "date": "2026-12-19",
+   "opp": "Northeastern Huskies",
+   "home": false,
+   "res": "W",
+   "score": "87-76",
+   "pts": 19,
+   "reb": 5,
+   "ast": 1,
+   "stl": 0,
+   "blk": 2,
+   "gs": 14.8
   },
   {
    "id": "dominic-pangonis",
@@ -128,38 +160,6 @@
    "stl": 1,
    "blk": 0,
    "gs": 9.5
-  },
-  {
-   "id": "kajus-kublickas",
-   "name": "Kajus Kublickas",
-   "team": "South Dakota",
-   "date": "2026-12-19",
-   "opp": "Chicago State Cougars",
-   "home": true,
-   "res": "W",
-   "score": "71-53",
-   "pts": 3,
-   "reb": 2,
-   "ast": 7,
-   "stl": 2,
-   "blk": 0,
-   "gs": 6.7
-  },
-  {
-   "id": "rytis-petraitis",
-   "name": "Rytis Petraitis",
-   "team": "New Mexico",
-   "date": "2026-12-18",
-   "opp": "UC Irvine Anteaters",
-   "home": false,
-   "res": "L",
-   "score": "79-88",
-   "pts": 5,
-   "reb": 5,
-   "ast": 3,
-   "stl": 2,
-   "blk": 1,
-   "gs": 4.8
   }
  ]
 }

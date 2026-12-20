@@ -152,5 +152,27 @@
   "tpa": 0,
   "ftm": 0,
   "fta": 0
+ },
+ {
+  "event_id": "401909747",
+  "date": "2026-12-19",
+  "opponent": "Arkansas Razorbacks",
+  "home": true,
+  "result": "W",
+  "score": "81-72",
+  "min": 14,
+  "pts": 0,
+  "reb": 2,
+  "ast": 1,
+  "stl": 0,
+  "blk": 0,
+  "to": 0,
+  "pf": 1,
+  "fgm": 0,
+  "fga": 2,
+  "tpm": 0,
+  "tpa": 0,
+  "ftm": 0,
+  "fta": 0
  }
 ]

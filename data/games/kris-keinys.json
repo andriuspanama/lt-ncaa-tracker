@@ -218,5 +218,27 @@
   "tpa": 1,
   "ftm": 0,
   "fta": 0
+ },
+ {
+  "event_id": "401924958",
+  "date": "2026-12-19",
+  "opponent": "LSU New Orleans Privateers",
+  "home": true,
+  "result": "W",
+  "score": "91-67",
+  "min": 12,
+  "pts": 5,
+  "reb": 3,
+  "ast": 0,
+  "stl": 1,
+  "blk": 0,
+  "to": 0,
+  "pf": 2,
+  "fgm": 2,
+  "fga": 4,
+  "tpm": 1,
+  "tpa": 3,
+  "ftm": 0,
+  "fta": 0
  }
 ]

@@ -274,6 +274,17 @@
     "link": "http://www.espn.com/ncb/recap?gameId=401906873",
     "player": "matas-vokietaitis"
    }
+  ],
+  "401909747": [
+   {
+    "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1220/a83e5eb5-1a59-4442-87ce-b559025841f9/a83e5eb5-1a59-4442-87ce-b559025841f9.jpg",
+    "caption": "Arkansas Razorbacks vs. Arizona Wildcats: Game Highlights Arkansas Razorbacks vs. Arizona Wildcats: Game Highlights",
+    "credit": null,
+    "w": 576,
+    "h": 324,
+    "link": "http://www.espn.com/ncb/recap?gameId=401909747",
+    "player": "motiejus-krivas"
+   }
   ]
  },
  "checked": {
@@ -594,25 +605,32 @@
   "401918080": "2026-12-19",
   "401921744": "2026-12-19",
   "401924900": "2026-12-19",
-  "401920437": "2026-12-19",
-  "401917180": "2026-12-19",
-  "401911053": "2026-12-19",
-  "401920713": "2026-12-19",
-  "401906873": "2026-12-19",
-  "401922243": "2026-12-19",
-  "401920242": "2026-12-19",
-  "401924957": "2026-12-19",
-  "401928851": "2026-12-19",
-  "401917577": "2026-12-19",
-  "401929626": "2026-12-19",
-  "401926738": "2026-12-19",
-  "401916301": "2026-12-19",
-  "401911057": "2026-12-19",
-  "401919741": "2026-12-19",
-  "401921015": "2026-12-19",
-  "401922052": "2026-12-19",
-  "401925861": "2026-12-19",
-  "401920919": "2026-12-19"
+  "401920437": "2026-12-20",
+  "401917180": "2026-12-20",
+  "401911053": "2026-12-20",
+  "401920713": "2026-12-20",
+  "401906873": "2026-12-20",
+  "401922243": "2026-12-20",
+  "401920242": "2026-12-20",
+  "401924957": "2026-12-20",
+  "401928851": "2026-12-20",
+  "401917577": "2026-12-20",
+  "401929626": "2026-12-20",
+  "401926738": "2026-12-20",
+  "401916301": "2026-12-20",
+  "401911057": "2026-12-20",
+  "401919741": "2026-12-20",
+  "401921015": "2026-12-20",
+  "401922052": "2026-12-20",
+  "401925861": "2026-12-20",
+  "401920919": "2026-12-20",
+  "401909747": "2026-12-20",
+  "401925092": "2026-12-20",
+  "401924862": "2026-12-20",
+  "401920068": "2026-12-20",
+  "401922228": "2026-12-20",
+  "401920714": "2026-12-20",
+  "401924958": "2026-12-20"
  },
  "videos": {
   "401920692": [
@@ -1062,6 +1080,16 @@
     "src": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1219/75eef066-83e8-4801-a389-436fd1fe2883/75eef066-83e8-4801-a389-436fd1fe2883.mp4",
     "link": "https://www.espn.com/video/clip/_/id/50823414/rytis-petraitis-somehow-gets-1-fall"
    }
+  ],
+  "401909747": [
+   {
+    "player": "motiejus-krivas",
+    "headline": "Motiejus Krivas splits the double team and throws it down",
+    "duration": 16,
+    "thumb": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1219/51817a8d-ae1c-44ee-8591-5442b00201df/51817a8d-ae1c-44ee-8591-5442b00201df.jpg",
+    "src": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1219/51817a8d-ae1c-44ee-8591-5442b00201df/51817a8d-ae1c-44ee-8591-5442b00201df.mp4",
+    "link": "https://www.espn.com/video/clip/_/id/50832055/motiejus-krivas-splits-double-team-throws-down"
+   }
   ]
  },
  "news": {
@@ -1322,6 +1350,20 @@
     "player": "alex-bieliauskas",
     "headline": "Marcus Johnson's career-best 28 lifts South Carolina over Maryland 75-66",
     "link": "http://www.espn.com/ncb/recap?gameId=401916301"
+   }
+  ],
+  "401909747": [
+   {
+    "player": "motiejus-krivas",
+    "headline": "Krivas puts on low-post show with 32 points, 16 rebounds to lead No. 11 Arizona over Arkansas 81-72",
+    "link": "http://www.espn.com/ncb/recap?gameId=401909747"
+   }
+  ],
+  "401920068": [
+   {
+    "player": "matas-deniusas",
+    "headline": "Rhode Island earns 87-76 win against Northeastern",
+    "link": "http://www.espn.com/ncb/recap?gameId=401920068"
    }
   ]
  }
