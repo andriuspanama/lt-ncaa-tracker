@@ -5164,9 +5164,9 @@
   "team": "Clemson Tigers",
   "opponent": "Cincinnati Bearcats",
   "home": false,
-  "state": "in",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "50",
+  "against": "63",
   "opp_rank": null
  },
  {
@@ -5175,7 +5175,7 @@
   "team": "BYU",
   "opponent": "San Diego State Aztecs",
   "home": false,
-  "state": "pre",
+  "state": "in",
   "for": null,
   "against": null,
   "opp_rank": null

@@ -130,6 +130,22 @@
    "gs": 10.9
   },
   {
+   "id": "liutauras-lelevicius",
+   "name": "Liutauras Lelevičius",
+   "team": "Clemson Tigers",
+   "date": "2026-12-19",
+   "opp": "Cincinnati Bearcats",
+   "home": false,
+   "res": "L",
+   "score": "50-63",
+   "pts": 15,
+   "reb": 5,
+   "ast": 2,
+   "stl": 0,
+   "blk": 0,
+   "gs": 10.2
+  },
+  {
    "id": "gabrielius-bubnys",
    "name": "Gabrielius Bubnys",
    "team": "UT Martin",
@@ -144,22 +160,6 @@
    "stl": 0,
    "blk": 0,
    "gs": 9.9
-  },
-  {
-   "id": "vince-buzelis",
-   "name": "Vince Buzelis",
-   "team": "South Dakota",
-   "date": "2026-12-19",
-   "opp": "Chicago State Cougars",
-   "home": true,
-   "res": "W",
-   "score": "71-53",
-   "pts": 13,
-   "reb": 6,
-   "ast": 0,
-   "stl": 1,
-   "blk": 0,
-   "gs": 9.5
   }
  ]
 }

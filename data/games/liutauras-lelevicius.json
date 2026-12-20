@@ -240,5 +240,27 @@
   "tpa": 1,
   "ftm": 9,
   "fta": 10
+ },
+ {
+  "event_id": "401918081",
+  "date": "2026-12-19",
+  "opponent": "Cincinnati Bearcats",
+  "home": false,
+  "result": "L",
+  "score": "50-63",
+  "min": 32,
+  "pts": 15,
+  "reb": 5,
+  "ast": 2,
+  "stl": 0,
+  "blk": 0,
+  "to": 3,
+  "pf": 1,
+  "fgm": 6,
+  "fga": 11,
+  "tpm": 3,
+  "tpa": 6,
+  "ftm": 0,
+  "fta": 0
  }
 ]

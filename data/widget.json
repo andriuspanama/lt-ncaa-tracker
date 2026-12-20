@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T02:24+00:00",
+ "updated": "2026-12-20T05:18+00:00",
  "title": "Vakaro žaidėjas",
  "id": "motiejus-krivas",
  "name": "Motiejus Krivas",
@@ -150,6 +150,16 @@
    ]
   },
   {
+   "team": "Clemson",
+   "opp": "Cincinnati",
+   "home": false,
+   "result": "L",
+   "score": "50–63",
+   "players": [
+    "L. Lelevičius 15/5/2"
+   ]
+  },
+  {
    "team": "South Dakota",
    "opp": "Chicago State",
    "home": true,
@@ -253,15 +263,6 @@
  ],
  "upcoming": [
   {
-   "team": "BYU",
-   "opp": "San Diego State",
-   "home": false,
-   "when": "gruod. 20 d. 05:00",
-   "players": [
-    "D. Buika"
-   ]
-  },
-  {
    "team": "Dartmouth",
    "opp": "Sacred Heart",
    "home": true,
@@ -277,6 +278,17 @@
    "when": "gruod. 20 d. 21:00",
    "players": [
     "G. Gicevičius"
+   ]
+  },
+  {
+   "team": "California",
+   "opp": "Southern",
+   "home": true,
+   "when": "gruod. 20 d. 22:00",
+   "players": [
+    "D. Daubaris",
+    "N. Indrušaitis",
+    "M. Kočanas"
    ]
   }
  ],
