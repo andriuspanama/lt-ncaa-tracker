@@ -5175,9 +5175,9 @@
   "team": "BYU",
   "opponent": "San Diego State Aztecs",
   "home": false,
-  "state": "in",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "69",
+  "against": "70",
   "opp_rank": null
  },
  {
