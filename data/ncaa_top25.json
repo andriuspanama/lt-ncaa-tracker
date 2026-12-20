@@ -8,6 +8,14 @@
     "value": 26.272728,
     "rank": 3
    }
+  ],
+  "motiejus-krivas": [
+   {
+    "cat": "rpg",
+    "label": "Atkovoti kamuoliai per rungtynes",
+    "value": 10.416667,
+    "rank": 18
+   }
   ]
  },
  "debug": {
@@ -17,8 +25,8 @@
     35.0
    ],
    [
-    "Dior Johnson",
-    26.416666
+    "Larry Johnson",
+    26.272728
    ],
    [
     "Paulius Murauskas",
@@ -36,7 +44,7 @@
    ],
    [
     "Patrick Wessler",
-    12.272727
+    12.583333
    ]
   ],
   "apg": [
@@ -46,11 +54,11 @@
    ],
    [
     "Jeremy Fears Jr.",
-    9.090909
+    9.333333
    ],
    [
     "Brock Harding",
-    8.818182
+    8.833333
    ]
   ],
   "spg": [
