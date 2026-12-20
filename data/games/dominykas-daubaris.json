@@ -218,5 +218,27 @@
   "tpa": 0,
   "ftm": 0,
   "fta": 0
+ },
+ {
+  "event_id": "401918062",
+  "date": "2026-12-20",
+  "opponent": "Southern Jaguars",
+  "home": true,
+  "result": "W",
+  "score": "101-57",
+  "min": 9,
+  "pts": 5,
+  "reb": 1,
+  "ast": 0,
+  "stl": 0,
+  "blk": 2,
+  "to": 1,
+  "pf": 5,
+  "fgm": 1,
+  "fga": 2,
+  "tpm": 0,
+  "tpa": 0,
+  "ftm": 3,
+  "fta": 4
  }
 ]

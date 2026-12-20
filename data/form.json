@@ -3,7 +3,7 @@
  "min_games": 10,
  "window": 5,
  "max_gp": 16,
- "eligible": 30,
+ "eligible": 31,
  "players": {
   "motiejus-krivas": {
    "gp": 12,
@@ -622,37 +622,36 @@
    ]
   },
   "dominykas-daubaris": {
-   "gp": 10,
+   "gp": 11,
    "season": {
-    "ppg": 4.2,
-    "mpg": 14.8,
-    "rpg": 3.3,
-    "apg": 0.8,
-    "imp": 5.9,
+    "ppg": 4.3,
+    "mpg": 14.3,
+    "rpg": 3.1,
+    "apg": 0.7,
+    "imp": 5.6,
     "fga": 2.4
    },
    "last5": {
-    "ppg": 4.0,
-    "mpg": 16.2,
-    "rpg": 2.0,
+    "ppg": 3.8,
+    "mpg": 15.0,
+    "rpg": 2.2,
     "apg": 0.6,
-    "imp": 4.7,
-    "fga": 2.4
+    "imp": 4.0,
+    "fga": 2.2
    },
    "prev": {
-    "ppg": 4.4,
-    "mpg": 13.4,
-    "rpg": 4.6,
-    "apg": 1.0,
-    "imp": 7.1,
-    "fga": 2.4
+    "ppg": 4.7,
+    "mpg": 13.7,
+    "rpg": 3.8,
+    "apg": 0.8,
+    "imp": 6.9,
+    "fga": 2.5
    },
-   "d_imp": -1.2,
-   "d_ppg": -0.2,
-   "d_mpg": 1.4,
+   "d_imp": -1.6,
+   "d_ppg": -0.5,
+   "d_mpg": 0.7,
    "tags": [],
    "spark": [
-    0,
     3,
     3,
     9,
@@ -661,7 +660,8 @@
     5,
     5,
     4,
-    0
+    0,
+    5
    ]
   },
   "matas-deniusas": {
@@ -710,37 +710,36 @@
    ]
   },
   "nojus-indrusaitis": {
-   "gp": 11,
+   "gp": 12,
    "season": {
-    "ppg": 16.6,
-    "mpg": 30.3,
-    "rpg": 3.4,
-    "apg": 3.0,
-    "imp": 13.1,
+    "ppg": 17.0,
+    "mpg": 30.1,
+    "rpg": 3.5,
+    "apg": 2.8,
+    "imp": 13.6,
     "fga": 11.8
    },
    "last5": {
-    "ppg": 14.0,
+    "ppg": 14.6,
     "mpg": 30.6,
-    "rpg": 3.2,
-    "apg": 4.4,
-    "imp": 11.4,
-    "fga": 11.4
+    "rpg": 3.6,
+    "apg": 3.4,
+    "imp": 11.8,
+    "fga": 11.0
    },
    "prev": {
-    "ppg": 18.8,
-    "mpg": 30.0,
-    "rpg": 3.5,
-    "apg": 1.8,
-    "imp": 14.5,
-    "fga": 12.2
+    "ppg": 18.7,
+    "mpg": 29.7,
+    "rpg": 3.4,
+    "apg": 2.3,
+    "imp": 14.8,
+    "fga": 12.3
    },
    "d_imp": -1.7,
-   "d_ppg": -2.6,
-   "d_mpg": 0.3,
+   "d_ppg": -2.4,
+   "d_mpg": 0.5,
    "tags": [],
    "spark": [
-    30,
     6,
     13,
     21,
@@ -749,41 +748,41 @@
     7,
     10,
     11,
-    24
+    24,
+    21
    ]
   },
   "gabrielius-jokubauskas": {
-   "gp": 12,
+   "gp": 13,
    "season": {
-    "ppg": 3.5,
-    "mpg": 14.3,
-    "rpg": 2.2,
+    "ppg": 3.4,
+    "mpg": 14.4,
+    "rpg": 2.4,
     "apg": 0.5,
-    "imp": 1.6,
-    "fga": 4.2
+    "imp": 1.8,
+    "fga": 4.1
    },
    "last5": {
-    "ppg": 4.8,
-    "mpg": 12.4,
-    "rpg": 1.6,
-    "apg": 1.0,
-    "imp": 2.5,
-    "fga": 5.0
+    "ppg": 3.4,
+    "mpg": 12.8,
+    "rpg": 2.0,
+    "apg": 1.2,
+    "imp": 1.9,
+    "fga": 4.6
    },
    "prev": {
-    "ppg": 2.6,
-    "mpg": 15.7,
-    "rpg": 2.7,
+    "ppg": 3.4,
+    "mpg": 15.4,
+    "rpg": 2.6,
     "apg": 0.1,
-    "imp": 1.0,
-    "fga": 3.6
+    "imp": 1.7,
+    "fga": 3.8
    },
-   "d_imp": 0.9,
-   "d_ppg": 1.3,
-   "d_mpg": -1.9,
+   "d_imp": 0.2,
+   "d_ppg": 0.0,
+   "d_mpg": -1.6,
    "tags": [],
    "spark": [
-    2,
     3,
     2,
     3,
@@ -792,7 +791,8 @@
     0,
     10,
     0,
-    5
+    5,
+    2
    ]
   },
   "mantas-juzenas": {
@@ -1275,6 +1275,52 @@
     4
    ]
   },
+  "ernas-valauskas": {
+   "gp": 10,
+   "season": {
+    "ppg": 11.7,
+    "mpg": 17.7,
+    "rpg": 3.5,
+    "apg": 1.2,
+    "imp": 8.9,
+    "fga": 8.5
+   },
+   "last5": {
+    "ppg": 15.6,
+    "mpg": 19.2,
+    "rpg": 4.8,
+    "apg": 1.6,
+    "imp": 12.8,
+    "fga": 10.6
+   },
+   "prev": {
+    "ppg": 7.8,
+    "mpg": 16.2,
+    "rpg": 2.2,
+    "apg": 0.8,
+    "imp": 4.9,
+    "fga": 6.4
+   },
+   "d_imp": 4.0,
+   "d_ppg": 3.9,
+   "d_mpg": 1.5,
+   "tags": [
+    "progress",
+    "best"
+   ],
+   "spark": [
+    7,
+    18,
+    2,
+    5,
+    7,
+    24,
+    16,
+    19,
+    8,
+    11
+   ]
+  },
   "kris-keinys": {
    "gp": 11,
    "season": {
@@ -1323,6 +1369,7 @@
  },
  "hot": [
   "motiejus-krivas",
+  "ernas-valauskas",
   "matas-vokietaitis",
   "titas-sargiunas",
   "paulius-narvilas"
@@ -1337,12 +1384,14 @@
  "tags": {
   "progress": [
    "motiejus-krivas",
+   "ernas-valauskas",
    "matas-vokietaitis",
    "titas-sargiunas",
    "paulius-narvilas"
   ],
   "best": [
    "motiejus-krivas",
+   "ernas-valauskas",
    "matas-vokietaitis",
    "armandas-bancevicius",
    "gabrielius-bubnys",

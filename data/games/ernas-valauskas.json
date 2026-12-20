@@ -196,5 +196,27 @@
   "tpa": 2,
   "ftm": 5,
   "fta": 5
+ },
+ {
+  "event_id": "401920243",
+  "date": "2026-12-20",
+  "opponent": "Sacred Heart Pioneers",
+  "home": true,
+  "result": "W",
+  "score": "89-63",
+  "min": 19,
+  "pts": 11,
+  "reb": 3,
+  "ast": 1,
+  "stl": 0,
+  "blk": 0,
+  "to": 0,
+  "pf": 1,
+  "fgm": 4,
+  "fga": 11,
+  "tpm": 3,
+  "tpa": 7,
+  "ftm": 0,
+  "fta": 0
  }
 ]

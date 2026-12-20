@@ -285,6 +285,17 @@
     "link": "http://www.espn.com/ncb/recap?gameId=401909747",
     "player": "motiejus-krivas"
    }
+  ],
+  "401918062": [
+   {
+    "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1220/55c73bbd-3e75-4988-801c-f562ad7b7696/55c73bbd-3e75-4988-801c-f562ad7b7696.jpg",
+    "caption": "Karez Demory rocks the rim with slam dunk Karez Demory gets up for the beautiful slam dunk",
+    "credit": null,
+    "w": 576,
+    "h": 324,
+    "link": "http://www.espn.com/ncb/recap?gameId=401918062",
+    "player": "nojus-indrusaitis"
+   }
   ]
  },
  "checked": {
@@ -631,7 +642,10 @@
   "401922228": "2026-12-20",
   "401920714": "2026-12-20",
   "401924958": "2026-12-20",
-  "401918081": "2026-12-20"
+  "401918081": "2026-12-20",
+  "401918062": "2026-12-20",
+  "401920360": "2026-12-20",
+  "401920243": "2026-12-20"
  },
  "videos": {
   "401920692": [
@@ -1091,6 +1105,16 @@
     "src": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1219/51817a8d-ae1c-44ee-8591-5442b00201df/51817a8d-ae1c-44ee-8591-5442b00201df.mp4",
     "link": "https://www.espn.com/video/clip/_/id/50832055/motiejus-krivas-splits-double-team-throws-down"
    }
+  ],
+  "401918062": [
+   {
+    "player": "nojus-indrusaitis",
+    "headline": "Nojus Indrusaitis drains it from downtown",
+    "duration": 19,
+    "thumb": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1220/96dfbb51-d7db-4823-b65a-5d21f450a622/96dfbb51-d7db-4823-b65a-5d21f450a622.jpg",
+    "src": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/96dfbb51-d7db-4823-b65a-5d21f450a622/96dfbb51-d7db-4823-b65a-5d21f450a622.mp4",
+    "link": "https://www.espn.com/video/clip/_/id/50840760/nojus-indrusaitis-drains-downtown"
+   }
   ]
  },
  "news": {
@@ -1365,6 +1389,13 @@
     "player": "matas-deniusas",
     "headline": "Rhode Island earns 87-76 win against Northeastern",
     "link": "http://www.espn.com/ncb/recap?gameId=401920068"
+   }
+  ],
+  "401918062": [
+   {
+    "player": "nojus-indrusaitis",
+    "headline": "Nojus Indrusaitis scores 21 to lead Cal past Southern 101-57",
+    "link": "http://www.espn.com/ncb/recap?gameId=401918062"
    }
   ]
  }

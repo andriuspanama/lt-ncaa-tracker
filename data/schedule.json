@@ -5186,9 +5186,9 @@
   "team": "Dartmouth Big Green",
   "opponent": "Sacred Heart Pioneers",
   "home": true,
-  "state": "pre",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "89",
+  "against": "63",
   "opp_rank": null
  },
  {
@@ -5197,9 +5197,9 @@
   "team": "FIU",
   "opponent": "Lehigh Mountain Hawks",
   "home": true,
-  "state": "pre",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "93",
+  "against": "71",
   "opp_rank": null
  },
  {
@@ -5208,9 +5208,9 @@
   "team": "California",
   "opponent": "Southern Jaguars",
   "home": true,
-  "state": "pre",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "101",
+  "against": "57",
   "opp_rank": null
  },
  {
@@ -5219,9 +5219,9 @@
   "team": "Northern Kentucky",
   "opponent": "Harvard Crimson",
   "home": false,
-  "state": "pre",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "66",
+  "against": "58",
   "opp_rank": null
  },
  {
@@ -5230,7 +5230,7 @@
   "team": "Portland State",
   "opponent": "Oregon Ducks",
   "home": false,
-  "state": "pre",
+  "state": "in",
   "for": null,
   "against": null,
   "opp_rank": null

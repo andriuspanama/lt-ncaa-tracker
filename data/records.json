@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-20",
- "newest": "2026-12-19",
+ "newest": "2026-12-20",
  "players": {
   "motiejus-krivas": {
    "gp": 12,
@@ -939,7 +939,7 @@
    "new": []
   },
   "dominykas-daubaris": {
-   "gp": 10,
+   "gp": 11,
    "records": {
     "pts": {
      "v": 9,
@@ -1044,7 +1044,7 @@
    "new": []
   },
   "nojus-indrusaitis": {
-   "gp": 11,
+   "gp": 12,
    "records": {
     "pts": {
      "v": 30,
@@ -1090,19 +1090,12 @@
     }
    },
    "counts": {
-    "p20": 5,
+    "p20": 6,
     "p30": 1,
-    "t3": 4
+    "t3": 5,
+    "ft": 1
    },
-   "new": [
-    {
-     "stat": "ast",
-     "v": 7,
-     "prev": 5,
-     "date": "2026-12-12",
-     "opp": "UC Riverside Highlanders"
-    }
-   ]
+   "new": []
   },
   "dovydas-jencius": {
    "gp": 3,
@@ -1140,7 +1133,7 @@
    "new": []
   },
   "gabrielius-jokubauskas": {
-   "gp": 12,
+   "gp": 13,
    "records": {
     "pts": {
      "v": 10,
@@ -1165,9 +1158,9 @@
     },
     "stl": {
      "v": 1,
-     "date": "2026-11-06",
-     "eid": "401920807",
-     "opp": "Texas A&M Aggies",
+     "date": "2026-12-20",
+     "eid": "401920360",
+     "opp": "Harvard Crimson",
      "home": false
     },
     "blk": {
@@ -1340,7 +1333,7 @@
    "new": []
   },
   "mantas-kocanas": {
-   "gp": 8,
+   "gp": 9,
    "records": {
     "pts": {
      "v": 10,
@@ -2027,7 +2020,7 @@
    "new": []
   },
   "ernas-valauskas": {
-   "gp": 9,
+   "gp": 10,
    "records": {
     "pts": {
      "v": 24,
@@ -2074,7 +2067,7 @@
    },
    "counts": {
     "p20": 1,
-    "t3": 3,
+    "t3": 4,
     "ft": 1
    },
    "new": []
