@@ -5252,9 +5252,9 @@
   "team": "UT Arlington",
   "opponent": "Arlington Baptist Patriots",
   "home": true,
-  "state": "pre",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "91",
+  "against": "63",
   "opp_rank": null
  },
  {
@@ -5263,9 +5263,9 @@
   "team": "FIU",
   "opponent": "Trinity College of Jacksonville Eagles",
   "home": true,
-  "state": "pre",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "123",
+  "against": "48",
   "opp_rank": null
  },
  {
@@ -5274,9 +5274,9 @@
   "team": "Kansas City",
   "opponent": "SIU Edwardsville Cougars",
   "home": true,
-  "state": "pre",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "64",
+  "against": "60",
   "opp_rank": null
  },
  {
@@ -5284,8 +5284,8 @@
   "date": "2026-12-21T22:30Z",
   "team": "Boise State",
   "opponent": "Santa Clara Broncos",
-  "home": true,
-  "state": "pre",
+  "home": false,
+  "state": "in",
   "for": null,
   "against": null,
   "opp_rank": null
@@ -5307,7 +5307,7 @@
   "team": "Iowa State",
   "opponent": "Northern Arizona Lumberjacks",
   "home": true,
-  "state": "pre",
+  "state": "in",
   "for": null,
   "against": null,
   "opp_rank": null
@@ -5318,7 +5318,7 @@
   "team": "VMI Keydets",
   "opponent": "Virginia Tech Hokies",
   "home": false,
-  "state": "pre",
+  "state": "in",
   "for": null,
   "against": null,
   "opp_rank": null
@@ -5662,7 +5662,7 @@
   "state": "pre",
   "for": null,
   "against": null,
-  "opp_rank": 10
+  "opp_rank": 7
  },
  {
   "event_id": "401919855",
@@ -5687,10 +5687,10 @@
   "opp_rank": null
  },
  {
-  "event_id": "401921824",
-  "date": "2026-12-29T21:00Z",
-  "team": "South Carolina",
-  "opponent": "South Carolina State Bulldogs",
+  "event_id": "401906778",
+  "date": "2026-12-29T23:00Z",
+  "team": "Florida Gators",
+  "opponent": "Long Island University Sharks",
   "home": true,
   "state": "pre",
   "for": null,
@@ -5698,10 +5698,10 @@
   "opp_rank": null
  },
  {
-  "event_id": "401906778",
+  "event_id": "401921824",
   "date": "2026-12-29T23:00Z",
-  "team": "Florida Gators",
-  "opponent": "Long Island University Sharks",
+  "team": "South Carolina",
+  "opponent": "South Carolina State Bulldogs",
   "home": true,
   "state": "pre",
   "for": null,
@@ -6157,7 +6157,7 @@
   "state": "pre",
   "for": null,
   "against": null,
-  "opp_rank": 5
+  "opp_rank": 4
  },
  {
   "event_id": "401913434",
@@ -6267,7 +6267,7 @@
   "state": "pre",
   "for": null,
   "against": null,
-  "opp_rank": 7
+  "opp_rank": 8
  },
  {
   "event_id": "401922769",
@@ -6322,7 +6322,7 @@
   "state": "pre",
   "for": null,
   "against": null,
-  "opp_rank": 24
+  "opp_rank": null
  },
  {
   "event_id": "401922770",
@@ -6641,7 +6641,7 @@
   "state": "pre",
   "for": null,
   "against": null,
-  "opp_rank": 18
+  "opp_rank": 17
  },
  {
   "event_id": "401922783",
@@ -6861,7 +6861,7 @@
   "state": "pre",
   "for": null,
   "against": null,
-  "opp_rank": 20
+  "opp_rank": 19
  },
  {
   "event_id": "401913279",
@@ -7081,7 +7081,7 @@
   "state": "pre",
   "for": null,
   "against": null,
-  "opp_rank": 10
+  "opp_rank": 7
  },
  {
   "event_id": "401924961",
@@ -7290,7 +7290,7 @@
   "state": "pre",
   "for": null,
   "against": null,
-  "opp_rank": 17
+  "opp_rank": 16
  },
  {
   "event_id": "401922794",
@@ -7301,7 +7301,7 @@
   "state": "pre",
   "for": null,
   "against": null,
-  "opp_rank": 24
+  "opp_rank": null
  },
  {
   "event_id": "401922794",
@@ -7884,7 +7884,7 @@
   "state": "pre",
   "for": null,
   "against": null,
-  "opp_rank": 17
+  "opp_rank": 16
  },
  {
   "event_id": "401922808",
@@ -8082,7 +8082,7 @@
   "state": "pre",
   "for": null,
   "against": null,
-  "opp_rank": 5
+  "opp_rank": 4
  },
  {
   "event_id": "401911869",
@@ -8192,7 +8192,7 @@
   "state": "pre",
   "for": null,
   "against": null,
-  "opp_rank": 24
+  "opp_rank": null
  },
  {
   "event_id": "401911483",
@@ -8346,7 +8346,7 @@
   "state": "pre",
   "for": null,
   "against": null,
-  "opp_rank": 17
+  "opp_rank": 16
  },
  {
   "event_id": "401911107",
@@ -8830,7 +8830,7 @@
   "state": "pre",
   "for": null,
   "against": null,
-  "opp_rank": 19
+  "opp_rank": 18
  },
  {
   "event_id": "401911880",
@@ -8918,7 +8918,7 @@
   "state": "pre",
   "for": null,
   "against": null,
-  "opp_rank": 18
+  "opp_rank": 17
  },
  {
   "event_id": "401917630",
@@ -9127,7 +9127,7 @@
   "state": "pre",
   "for": null,
   "against": null,
-  "opp_rank": 25
+  "opp_rank": 24
  },
  {
   "event_id": "401902370",
@@ -9138,7 +9138,7 @@
   "state": "pre",
   "for": null,
   "against": null,
-  "opp_rank": null
+  "opp_rank": 25
  },
  {
   "event_id": "401911117",
@@ -9545,7 +9545,7 @@
   "state": "pre",
   "for": null,
   "against": null,
-  "opp_rank": 7
+  "opp_rank": 8
  },
  {
   "event_id": "401911127",
@@ -9919,7 +9919,7 @@
   "state": "pre",
   "for": null,
   "against": null,
-  "opp_rank": 7
+  "opp_rank": 8
  },
  {
   "event_id": "401922711",
@@ -10381,7 +10381,7 @@
   "state": "pre",
   "for": null,
   "against": null,
-  "opp_rank": null
+  "opp_rank": 25
  },
  {
   "event_id": "401918193",
@@ -10964,7 +10964,7 @@
   "state": "pre",
   "for": null,
   "against": null,
-  "opp_rank": 19
+  "opp_rank": 18
  },
  {
   "event_id": "401917648",
@@ -11140,7 +11140,7 @@
   "state": "pre",
   "for": null,
   "against": null,
-  "opp_rank": 5
+  "opp_rank": 4
  },
  {
   "event_id": "401922733",
@@ -11514,7 +11514,7 @@
   "state": "pre",
   "for": null,
   "against": null,
-  "opp_rank": 20
+  "opp_rank": 19
  },
  {
   "event_id": "401925076",
@@ -11767,7 +11767,7 @@
   "state": "pre",
   "for": null,
   "against": null,
-  "opp_rank": 24
+  "opp_rank": null
  },
  {
   "event_id": "401920526",
@@ -11811,7 +11811,7 @@
   "state": "pre",
   "for": null,
   "against": null,
-  "opp_rank": 25
+  "opp_rank": 24
  },
  {
   "event_id": "401911157",
@@ -11965,7 +11965,7 @@
   "state": "pre",
   "for": null,
   "against": null,
-  "opp_rank": 20
+  "opp_rank": 19
  },
  {
   "event_id": "401917664",
@@ -12130,7 +12130,7 @@
   "state": "pre",
   "for": null,
   "against": null,
-  "opp_rank": 25
+  "opp_rank": 24
  },
  {
   "event_id": "401922751",
@@ -12592,7 +12592,7 @@
   "state": "pre",
   "for": null,
   "against": null,
-  "opp_rank": 7
+  "opp_rank": 8
  },
  {
   "event_id": "401922757",
@@ -12735,7 +12735,7 @@
   "state": "pre",
   "for": null,
   "against": null,
-  "opp_rank": 17
+  "opp_rank": 16
  },
  {
   "event_id": "401902444",
@@ -12746,7 +12746,7 @@
   "state": "pre",
   "for": null,
   "against": null,
-  "opp_rank": null
+  "opp_rank": 25
  },
  {
   "event_id": "401918248",

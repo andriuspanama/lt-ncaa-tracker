@@ -1,171 +1,126 @@
 {
- "updated": "2026-12-21T16:18+00:00",
+ "updated": "2026-12-21T23:10+00:00",
  "title": "Vakaro žaidėjas",
- "id": "paulius-murauskas",
- "name": "Paulius Murauskas",
- "team": "Arizona State Sun Devils",
- "opponent": "San Diego Toreros",
+ "id": "kajus-mikalauskas",
+ "name": "Kajus Mikalauskas",
+ "team": "UT Arlington",
+ "opponent": "Arlington Baptist Patriots",
  "home": true,
- "vs": "prieš San Diego Toreros",
+ "vs": "prieš Arlington Baptist Patriots",
  "result": "W",
- "score": "78–59",
- "pts": 20,
- "reb": 13,
+ "score": "91–63",
+ "pts": 8,
+ "reb": 3,
  "ast": 3,
- "stl": 0,
+ "stl": 1,
  "blk": 0,
- "min": 38,
- "fg": "6/9",
- "line": "20 tšk. · 13 atk. · 3 perd.",
- "tag": "DOUBLE-DOUBLE",
- "date": "2026-12-20",
- "date_lt": "gruodžio 20 d.",
- "photo": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5174955.png",
- "url": "https://andriuspanama.github.io/lt-ncaa-tracker/players/paulius-murauskas.html",
+ "min": 28,
+ "fg": "2/7",
+ "line": "8 tšk. · 3 atk. · 3 perd.",
+ "tag": "",
+ "date": "2026-12-21",
+ "date_lt": "gruodžio 21 d.",
+ "photo": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5460834.png",
+ "url": "https://andriuspanama.github.io/lt-ncaa-tracker/players/kajus-mikalauskas.html",
  "top3": [
   {
-   "id": "paulius-murauskas",
-   "name": "Paulius Murauskas",
-   "team": "Arizona State Sun Devils",
-   "opponent": "San Diego Toreros",
+   "id": "kajus-mikalauskas",
+   "name": "Kajus Mikalauskas",
+   "team": "UT Arlington",
+   "opponent": "Arlington Baptist Patriots",
    "home": true,
-   "vs": "prieš San Diego Toreros",
+   "vs": "prieš Arlington Baptist Patriots",
    "result": "W",
-   "score": "78–59",
-   "pts": 20,
-   "reb": 13,
+   "score": "91–63",
+   "pts": 8,
+   "reb": 3,
    "ast": 3,
-   "stl": 0,
-   "blk": 0,
-   "min": 38,
-   "fg": "6/9",
-   "line": "20 tšk. · 13 atk. · 3 perd.",
-   "tag": "DOUBLE-DOUBLE",
-   "date": "2026-12-20",
-   "date_lt": "gruodžio 20 d.",
-   "photo": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5174955.png",
-   "url": "https://andriuspanama.github.io/lt-ncaa-tracker/players/paulius-murauskas.html"
-  },
-  {
-   "id": "nojus-indrusaitis",
-   "name": "Nojus Indrušaitis",
-   "team": "California",
-   "opponent": "Southern Jaguars",
-   "home": true,
-   "vs": "prieš Southern Jaguars",
-   "result": "W",
-   "score": "101–57",
-   "pts": 21,
-   "reb": 5,
-   "ast": 0,
    "stl": 1,
    "blk": 0,
    "min": 28,
-   "fg": "5/11",
-   "line": "21 tšk. · 5 atk. · 0 perd.",
+   "fg": "2/7",
+   "line": "8 tšk. · 3 atk. · 3 perd.",
    "tag": "",
-   "date": "2026-12-20",
-   "date_lt": "gruodžio 20 d.",
-   "photo": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5101664.png",
-   "url": "https://andriuspanama.github.io/lt-ncaa-tracker/players/nojus-indrusaitis.html"
+   "date": "2026-12-21",
+   "date_lt": "gruodžio 21 d.",
+   "photo": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5460834.png",
+   "url": "https://andriuspanama.github.io/lt-ncaa-tracker/players/kajus-mikalauskas.html"
   },
   {
-   "id": "ernas-valauskas",
-   "name": "Ernas Valauskas",
-   "team": "Dartmouth Big Green",
-   "opponent": "Sacred Heart Pioneers",
+   "id": "dovydas-jencius",
+   "name": "Dovydas Jencius",
+   "team": "Kansas City",
+   "opponent": "SIU Edwardsville Cougars",
    "home": true,
-   "vs": "prieš Sacred Heart Pioneers",
+   "vs": "prieš SIU Edwardsville Cougars",
    "result": "W",
-   "score": "89–63",
-   "pts": 11,
-   "reb": 3,
-   "ast": 1,
-   "stl": 0,
+   "score": "64–60",
+   "pts": 3,
+   "reb": 1,
+   "ast": 0,
+   "stl": 1,
    "blk": 0,
-   "min": 19,
-   "fg": "4/11",
-   "line": "11 tšk. · 3 atk. · 1 perd.",
+   "min": 4,
+   "fg": "1/1",
+   "line": "3 tšk. · 1 atk. · 0 perd.",
    "tag": "",
-   "date": "2026-12-20",
-   "date_lt": "gruodžio 20 d.",
-   "photo": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5460683.png",
-   "url": "https://andriuspanama.github.io/lt-ncaa-tracker/players/ernas-valauskas.html"
+   "date": "2026-12-21",
+   "date_lt": "gruodžio 21 d.",
+   "photo": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5461653.png",
+   "url": "https://andriuspanama.github.io/lt-ncaa-tracker/players/dovydas-jencius.html"
   }
  ],
  "games": [
   {
-   "team": "Arizona State",
-   "opp": "San Diego",
-   "home": true,
-   "result": "W",
-   "score": "78–59",
-   "players": [
-    "P. Murauskas 20/13/3"
-   ]
-  },
-  {
-   "team": "California",
-   "opp": "Southern",
-   "home": true,
-   "result": "W",
-   "score": "101–57",
-   "players": [
-    "N. Indrušaitis 21/5/0",
-    "D. Daubaris 5/1/0",
-    "M. Kočanas 0/1/0"
-   ]
-  },
-  {
-   "team": "Dartmouth",
-   "opp": "Sacred Heart",
-   "home": true,
-   "result": "W",
-   "score": "89–63",
-   "players": [
-    "E. Valauskas 11/3/1"
-   ]
-  },
-  {
-   "team": "Northern Kentucky",
-   "opp": "Harvard",
-   "home": false,
-   "result": "W",
-   "score": "66–58",
-   "players": [
-    "G. Jokubauskas 2/4/1"
-   ]
-  }
- ],
- "upcoming": [
-  {
    "team": "UT Arlington",
    "opp": "Arlington Baptist Patriots",
    "home": true,
-   "when": "gruod. 21 d. 20:00",
+   "result": "W",
+   "score": "91–63",
    "players": [
-    "K. Mikalauskas"
-   ]
-  },
-  {
-   "team": "FIU",
-   "opp": "Trinity College of Jacksonville Eagles",
-   "home": true,
-   "when": "gruod. 21 d. 21:00",
-   "players": [
-    "G. Gicevičius"
+    "K. Mikalauskas 8/3/3"
    ]
   },
   {
    "team": "Kansas City",
    "opp": "SIU Edwardsville",
    "home": true,
-   "when": "gruod. 21 d. 22:00",
+   "result": "W",
+   "score": "64–60",
    "players": [
-    "D. Jencius"
+    "D. Jencius 3/1/0"
    ]
   }
  ],
- "color": "ffc627",
+ "upcoming": [
+  {
+   "team": "Florida",
+   "opp": "Florida A&M",
+   "home": true,
+   "when": "gruod. 22 d. 02:00",
+   "players": [
+    "A. Butajevas"
+   ]
+  },
+  {
+   "team": "Quinnipiac",
+   "opp": "Pepperdine",
+   "home": false,
+   "when": "gruod. 22 d. 02:00",
+   "players": [
+    "N. Cholevinskas"
+   ]
+  },
+  {
+   "team": "Lipscomb",
+   "opp": "Austin Peay",
+   "home": false,
+   "when": "gruod. 22 d. 03:00",
+   "players": [
+    "T. Sargiūnas"
+   ]
+  }
+ ],
+ "color": "004b7c",
  "site": "https://andriuspanama.github.io/lt-ncaa-tracker/index.html"
 }

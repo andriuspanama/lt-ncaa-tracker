@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-21",
- "newest": "2026-12-20",
+ "newest": "2026-12-21",
  "players": {
   "motiejus-krivas": {
    "gp": 12,
@@ -1090,7 +1090,7 @@
    "new": []
   },
   "dovydas-jencius": {
-   "gp": 3,
+   "gp": 4,
    "records": {
     "pts": {
      "v": 7,
@@ -1115,9 +1115,9 @@
     },
     "stl": {
      "v": 1,
-     "date": "2026-12-19",
-     "eid": "401921015",
-     "opp": "Lindenwood Lions",
+     "date": "2026-12-21",
+     "eid": "401921016",
+     "opp": "SIU Edwardsville Cougars",
      "home": true
     }
    },
@@ -1500,13 +1500,41 @@
    "new": []
   },
   "kajus-mikalauskas": {
-   "gp": 5,
+   "gp": 6,
    "records": {
+    "pts": {
+     "v": 8,
+     "date": "2026-12-21",
+     "eid": "401929363",
+     "opp": "Arlington Baptist Patriots",
+     "home": true
+    },
+    "reb": {
+     "v": 3,
+     "date": "2026-12-21",
+     "eid": "401929363",
+     "opp": "Arlington Baptist Patriots",
+     "home": true
+    },
     "ast": {
+     "v": 3,
+     "date": "2026-12-21",
+     "eid": "401929363",
+     "opp": "Arlington Baptist Patriots",
+     "home": true
+    },
+    "stl": {
+     "v": 1,
+     "date": "2026-12-21",
+     "eid": "401929363",
+     "opp": "Arlington Baptist Patriots",
+     "home": true
+    },
+    "tpm": {
      "v": 2,
-     "date": "2026-12-19",
-     "eid": "401922228",
-     "opp": "North Florida Ospreys",
+     "date": "2026-12-21",
+     "eid": "401929363",
+     "opp": "Arlington Baptist Patriots",
      "home": true
     }
    },

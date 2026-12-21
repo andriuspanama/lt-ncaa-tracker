@@ -64,5 +64,27 @@
   "tpa": 1,
   "ftm": 1,
   "fta": 1
+ },
+ {
+  "event_id": "401921016",
+  "date": "2026-12-21",
+  "opponent": "SIU Edwardsville Cougars",
+  "home": true,
+  "result": "W",
+  "score": "64-60",
+  "min": 4,
+  "pts": 3,
+  "reb": 1,
+  "ast": 0,
+  "stl": 1,
+  "blk": 0,
+  "to": 0,
+  "pf": 1,
+  "fgm": 1,
+  "fga": 1,
+  "tpm": 0,
+  "tpa": 0,
+  "ftm": 1,
+  "fta": 1
  }
 ]
