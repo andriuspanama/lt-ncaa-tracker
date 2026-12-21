@@ -240,5 +240,27 @@
   "tpa": 7,
   "ftm": 7,
   "fta": 9
+ },
+ {
+  "event_id": "401917582",
+  "date": "2026-12-20",
+  "opponent": "San Diego Toreros",
+  "home": true,
+  "result": "W",
+  "score": "78-59",
+  "min": 38,
+  "pts": 20,
+  "reb": 13,
+  "ast": 3,
+  "stl": 0,
+  "blk": 0,
+  "to": 3,
+  "pf": 3,
+  "fgm": 6,
+  "fga": 9,
+  "tpm": 2,
+  "tpa": 2,
+  "ftm": 6,
+  "fta": 9
  }
 ]

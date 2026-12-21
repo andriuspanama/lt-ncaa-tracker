@@ -1174,7 +1174,17 @@
     "link": "https://www.espn.com/video/clip/_/id/50842167/game-highlights",
     "dur": 85
    }
+  },
+  "401917582": {
+   "hl": {
+    "kind": "espn",
+    "title": "San Diego Toreros vs. Arizona State Sun Devils: Game Highlights",
+    "thumb": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1221/26b02ad3-0717-4a28-8220-536092e91f40/26b02ad3-0717-4a28-8220-536092e91f40.jpg",
+    "src": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1221/26b02ad3-0717-4a28-8220-536092e91f40/26b02ad3-0717-4a28-8220-536092e91f40.mp4",
+    "link": "https://www.espn.com/video/clip/_/id/50844427/game-highlights",
+    "dur": 81
+   }
   }
  },
- "updated": "2026-12-20T23:39:57+00:00"
+ "updated": "2026-12-21T05:51:20+00:00"
 }

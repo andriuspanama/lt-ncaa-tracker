@@ -5230,9 +5230,9 @@
   "team": "Portland State",
   "opponent": "Oregon Ducks",
   "home": false,
-  "state": "in",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "76",
+  "against": "86",
   "opp_rank": null
  },
  {
@@ -5241,9 +5241,9 @@
   "team": "Arizona State Sun Devils",
   "opponent": "San Diego Toreros",
   "home": true,
-  "state": "pre",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "78",
+  "against": "59",
   "opp_rank": null
  },
  {

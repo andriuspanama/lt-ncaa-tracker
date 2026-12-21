@@ -1,28 +1,51 @@
 {
- "updated": "2026-12-20T23:43+00:00",
+ "updated": "2026-12-21T05:57+00:00",
  "title": "Vakaro žaidėjas",
- "id": "nojus-indrusaitis",
- "name": "Nojus Indrušaitis",
- "team": "California",
- "opponent": "Southern Jaguars",
+ "id": "paulius-murauskas",
+ "name": "Paulius Murauskas",
+ "team": "Arizona State Sun Devils",
+ "opponent": "San Diego Toreros",
  "home": true,
- "vs": "prieš Southern Jaguars",
+ "vs": "prieš San Diego Toreros",
  "result": "W",
- "score": "101–57",
- "pts": 21,
- "reb": 5,
- "ast": 0,
- "stl": 1,
+ "score": "78–59",
+ "pts": 20,
+ "reb": 13,
+ "ast": 3,
+ "stl": 0,
  "blk": 0,
- "min": 28,
- "fg": "5/11",
- "line": "21 tšk. · 5 atk. · 0 perd.",
- "tag": "",
+ "min": 38,
+ "fg": "6/9",
+ "line": "20 tšk. · 13 atk. · 3 perd.",
+ "tag": "DOUBLE-DOUBLE",
  "date": "2026-12-20",
  "date_lt": "gruodžio 20 d.",
- "photo": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5101664.png",
- "url": "https://andriuspanama.github.io/lt-ncaa-tracker/players/nojus-indrusaitis.html",
+ "photo": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5174955.png",
+ "url": "https://andriuspanama.github.io/lt-ncaa-tracker/players/paulius-murauskas.html",
  "top3": [
+  {
+   "id": "paulius-murauskas",
+   "name": "Paulius Murauskas",
+   "team": "Arizona State Sun Devils",
+   "opponent": "San Diego Toreros",
+   "home": true,
+   "vs": "prieš San Diego Toreros",
+   "result": "W",
+   "score": "78–59",
+   "pts": 20,
+   "reb": 13,
+   "ast": 3,
+   "stl": 0,
+   "blk": 0,
+   "min": 38,
+   "fg": "6/9",
+   "line": "20 tšk. · 13 atk. · 3 perd.",
+   "tag": "DOUBLE-DOUBLE",
+   "date": "2026-12-20",
+   "date_lt": "gruodžio 20 d.",
+   "photo": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5174955.png",
+   "url": "https://andriuspanama.github.io/lt-ncaa-tracker/players/paulius-murauskas.html"
+  },
   {
    "id": "nojus-indrusaitis",
    "name": "Nojus Indrušaitis",
@@ -68,32 +91,19 @@
    "date_lt": "gruodžio 20 d.",
    "photo": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5460683.png",
    "url": "https://andriuspanama.github.io/lt-ncaa-tracker/players/ernas-valauskas.html"
-  },
-  {
-   "id": "gabrielius-jokubauskas",
-   "name": "Gabrielius Jokubauskas",
-   "team": "Northern Kentucky",
-   "opponent": "Harvard Crimson",
-   "home": false,
-   "vs": "@ Harvard Crimson",
-   "result": "W",
-   "score": "66–58",
-   "pts": 2,
-   "reb": 4,
-   "ast": 1,
-   "stl": 1,
-   "blk": 0,
-   "min": 15,
-   "fg": "0/3",
-   "line": "2 tšk. · 4 atk. · 1 perd.",
-   "tag": "",
-   "date": "2026-12-20",
-   "date_lt": "gruodžio 20 d.",
-   "photo": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5459306.png",
-   "url": "https://andriuspanama.github.io/lt-ncaa-tracker/players/gabrielius-jokubauskas.html"
   }
  ],
  "games": [
+  {
+   "team": "Arizona State",
+   "opp": "San Diego",
+   "home": true,
+   "result": "W",
+   "score": "78–59",
+   "players": [
+    "P. Murauskas 20/13/3"
+   ]
+  },
   {
    "team": "California",
    "opp": "Southern",
@@ -129,16 +139,6 @@
  ],
  "upcoming": [
   {
-   "team": "Arizona State",
-   "opp": "San Diego",
-   "home": true,
-   "when": "gruod. 21 d. 02:00",
-   "players": [
-    "P. Murauskas",
-    "J. Rudaitis"
-   ]
-  },
-  {
    "team": "UT Arlington",
    "opp": "Arlington Baptist Patriots",
    "home": true,
@@ -155,8 +155,17 @@
    "players": [
     "G. Gicevičius"
    ]
+  },
+  {
+   "team": "Kansas City",
+   "opp": "SIU Edwardsville",
+   "home": true,
+   "when": "gruod. 21 d. 22:00",
+   "players": [
+    "D. Jencius"
+   ]
   }
  ],
- "color": "041e42",
+ "color": "ffc627",
  "site": "https://andriuspanama.github.io/lt-ncaa-tracker/index.html"
 }
