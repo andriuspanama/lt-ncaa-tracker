@@ -6028,6 +6028,17 @@
   "opp_rank": null
  },
  {
+  "event_id": "401922769",
+  "date": "2027-01-02T17:00Z",
+  "team": "Arizona Wildcats",
+  "opponent": "Iowa State Cyclones",
+  "home": false,
+  "state": "pre",
+  "for": null,
+  "against": null,
+  "opp_rank": null
+ },
+ {
   "event_id": "401905219",
   "date": "2027-01-02T17:00Z",
   "team": "Campbell",
@@ -6037,6 +6048,17 @@
   "for": null,
   "against": null,
   "opp_rank": null
+ },
+ {
+  "event_id": "401922769",
+  "date": "2027-01-02T17:00Z",
+  "team": "Iowa State",
+  "opponent": "Arizona Wildcats",
+  "home": true,
+  "state": "pre",
+  "for": null,
+  "against": null,
+  "opp_rank": 11
  },
  {
   "event_id": "401918104",
@@ -6270,17 +6292,6 @@
   "opp_rank": 8
  },
  {
-  "event_id": "401922769",
-  "date": "2027-01-03T01:00Z",
-  "team": "Arizona Wildcats",
-  "opponent": "Iowa State Cyclones",
-  "home": false,
-  "state": "pre",
-  "for": null,
-  "against": null,
-  "opp_rank": null
- },
- {
   "event_id": "401917393",
   "date": "2027-01-03T01:00Z",
   "team": "California Baptist",
@@ -6290,17 +6301,6 @@
   "for": null,
   "against": null,
   "opp_rank": null
- },
- {
-  "event_id": "401922769",
-  "date": "2027-01-03T01:00Z",
-  "team": "Iowa State",
-  "opponent": "Arizona Wildcats",
-  "home": true,
-  "state": "pre",
-  "for": null,
-  "against": null,
-  "opp_rank": 11
  },
  {
   "event_id": "401911537",
