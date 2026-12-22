@@ -174,5 +174,27 @@
   "tpa": 0,
   "ftm": 0,
   "fta": 0
+ },
+ {
+  "event_id": "401909748",
+  "date": "2026-12-21",
+  "opponent": "Northern Illinois Huskies",
+  "home": true,
+  "result": "W",
+  "score": "91-60",
+  "min": 9,
+  "pts": 0,
+  "reb": 4,
+  "ast": 0,
+  "stl": 0,
+  "blk": 0,
+  "to": 1,
+  "pf": 0,
+  "fgm": 0,
+  "fga": 1,
+  "tpm": 0,
+  "tpa": 0,
+  "ftm": 0,
+  "fta": 0
  }
 ]

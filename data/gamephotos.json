@@ -307,6 +307,28 @@
     "link": "http://www.espn.com/ncb/recap?gameId=401917582",
     "player": "paulius-murauskas"
    }
+  ],
+  "401909748": [
+   {
+    "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1221/ss_20261221_232348604_3802885/ss_20261221_232348604_3802885.jpg",
+    "caption": "Keller Hanson hits a late 3 for NIU Keller Hanson hits a late 3 for NIU",
+    "credit": null,
+    "w": 576,
+    "h": 324,
+    "link": "http://www.espn.com/ncb/recap?gameId=401909748",
+    "player": "motiejus-krivas"
+   }
+  ],
+  "401917958": [
+   {
+    "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1222/d4609edd-e703-4120-84c1-5465899541e2/d4609edd-e703-4120-84c1-5465899541e2.jpg",
+    "caption": "Titas Sargiunas rocks the rim with powerful flush Titas Sargiunas rocks the rim with powerful flush",
+    "credit": null,
+    "w": 576,
+    "h": 324,
+    "link": "http://www.espn.com/ncb/recap?gameId=401917958",
+    "player": "titas-sargiunas"
+   }
   ]
  },
  "checked": {
@@ -635,31 +657,42 @@
   "401922243": "2026-12-20",
   "401920242": "2026-12-20",
   "401924957": "2026-12-21",
-  "401928851": "2026-12-21",
-  "401917577": "2026-12-21",
-  "401929626": "2026-12-21",
-  "401926738": "2026-12-21",
-  "401916301": "2026-12-21",
-  "401911057": "2026-12-21",
-  "401919741": "2026-12-21",
-  "401921015": "2026-12-21",
-  "401922052": "2026-12-21",
-  "401925861": "2026-12-21",
-  "401920919": "2026-12-21",
-  "401909747": "2026-12-21",
-  "401925092": "2026-12-21",
-  "401924862": "2026-12-21",
-  "401920068": "2026-12-21",
-  "401922228": "2026-12-21",
-  "401920714": "2026-12-21",
-  "401924958": "2026-12-21",
-  "401918081": "2026-12-21",
-  "401918062": "2026-12-21",
-  "401920360": "2026-12-21",
-  "401920243": "2026-12-21",
-  "401917582": "2026-12-21",
-  "401921016": "2026-12-21",
-  "401929363": "2026-12-21"
+  "401928851": "2026-12-22",
+  "401917577": "2026-12-22",
+  "401929626": "2026-12-22",
+  "401926738": "2026-12-22",
+  "401916301": "2026-12-22",
+  "401911057": "2026-12-22",
+  "401919741": "2026-12-22",
+  "401921015": "2026-12-22",
+  "401922052": "2026-12-22",
+  "401925861": "2026-12-22",
+  "401920919": "2026-12-22",
+  "401909747": "2026-12-22",
+  "401925092": "2026-12-22",
+  "401924862": "2026-12-22",
+  "401920068": "2026-12-22",
+  "401922228": "2026-12-22",
+  "401920714": "2026-12-22",
+  "401924958": "2026-12-22",
+  "401918081": "2026-12-22",
+  "401918062": "2026-12-22",
+  "401920360": "2026-12-22",
+  "401920243": "2026-12-22",
+  "401917582": "2026-12-22",
+  "401921016": "2026-12-22",
+  "401929363": "2026-12-22",
+  "401909748": "2026-12-22",
+  "401906777": "2026-12-22",
+  "401920408": "2026-12-22",
+  "401925093": "2026-12-22",
+  "401920438": "2026-12-22",
+  "401917583": "2026-12-22",
+  "401924863": "2026-12-22",
+  "401906874": "2026-12-22",
+  "401929194": "2026-12-22",
+  "401917958": "2026-12-22",
+  "401920347": "2026-12-22"
  },
  "videos": {
   "401920692": [
@@ -1129,6 +1162,34 @@
     "src": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/96dfbb51-d7db-4823-b65a-5d21f450a622/96dfbb51-d7db-4823-b65a-5d21f450a622.mp4",
     "link": "https://www.espn.com/video/clip/_/id/50840760/nojus-indrusaitis-drains-downtown"
    }
+  ],
+  "401909748": [
+   {
+    "player": "motiejus-krivas",
+    "headline": "Motiejus Krivas adds 2 for the Wildcats",
+    "duration": 21,
+    "thumb": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1221/ss_20261221_213923184_3802674/ss_20261221_213923184_3802674.jpg",
+    "src": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1221/ss_20261221_213923184_3802674/ss_20261221_213923184_3802674.mp4",
+    "link": "https://www.espn.com/video/clip/_/id/50853922/motiejus-krivas-adds-2-wildcats"
+   },
+   {
+    "player": "motiejus-krivas",
+    "headline": "Motiejus Krivas powers in 2 for Arizona",
+    "duration": 15,
+    "thumb": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1221/ss_20261221_232242549_3802881/ss_20261221_232242549_3802881.jpg",
+    "src": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1221/ss_20261221_232242549_3802881/ss_20261221_232242549_3802881.mp4",
+    "link": "https://www.espn.com/video/clip/_/id/50854738/motiejus-krivas-powers-2-arizona"
+   }
+  ],
+  "401917958": [
+   {
+    "player": "titas-sargiunas",
+    "headline": "Titas Sargiunas somehow gets the and-1 to fall",
+    "duration": 17,
+    "thumb": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1222/29115a73-1c93-4a4b-b480-d3cfafde52c9/29115a73-1c93-4a4b-b480-d3cfafde52c9.jpg",
+    "src": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1222/29115a73-1c93-4a4b-b480-d3cfafde52c9/29115a73-1c93-4a4b-b480-d3cfafde52c9.mp4",
+    "link": "https://www.espn.com/video/clip/_/id/50853368/titas-sargiunas-somehow-gets-1-fall"
+   }
   ]
  },
  "news": {
@@ -1417,6 +1478,13 @@
     "player": "paulius-murauskas",
     "headline": "Paulius Murauskas, Joel Foxwell spark Arizona State to 78-59 victory over San Diego",
     "link": "http://www.espn.com/ncb/recap?gameId=401917582"
+   }
+  ],
+  "401909748": [
+   {
+    "player": "motiejus-krivas",
+    "headline": "Motiejus Krivas sets Arizona free-throw record as 11th-ranked Wildcats beat Northern Illinois 91-60",
+    "link": "http://www.espn.com/ncb/recap?gameId=401909748"
    }
   ]
  }

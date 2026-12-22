@@ -1,76 +1,152 @@
 {
- "updated": "2026-12-21T23:10+00:00",
+ "updated": "2026-12-22T06:53+00:00",
  "title": "Vakaro žaidėjas",
- "id": "kajus-mikalauskas",
- "name": "Kajus Mikalauskas",
- "team": "UT Arlington",
- "opponent": "Arlington Baptist Patriots",
+ "id": "motiejus-krivas",
+ "name": "Motiejus Krivas",
+ "team": "Arizona Wildcats",
+ "opponent": "Northern Illinois Huskies",
  "home": true,
- "vs": "prieš Arlington Baptist Patriots",
+ "vs": "prieš Northern Illinois Huskies",
  "result": "W",
- "score": "91–63",
- "pts": 8,
- "reb": 3,
+ "score": "91–60",
+ "pts": 31,
+ "reb": 13,
  "ast": 3,
- "stl": 1,
- "blk": 0,
+ "stl": 3,
+ "blk": 5,
  "min": 28,
- "fg": "2/7",
- "line": "8 tšk. · 3 atk. · 3 perd.",
- "tag": "",
+ "fg": "6/7",
+ "line": "31 tšk. · 13 atk. · 3 perd.",
+ "tag": "DOUBLE-DOUBLE",
  "date": "2026-12-21",
  "date_lt": "gruodžio 21 d.",
- "photo": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5460834.png",
- "url": "https://andriuspanama.github.io/lt-ncaa-tracker/players/kajus-mikalauskas.html",
+ "photo": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5174954.png",
+ "url": "https://andriuspanama.github.io/lt-ncaa-tracker/players/motiejus-krivas.html",
  "top3": [
   {
-   "id": "kajus-mikalauskas",
-   "name": "Kajus Mikalauskas",
-   "team": "UT Arlington",
-   "opponent": "Arlington Baptist Patriots",
+   "id": "motiejus-krivas",
+   "name": "Motiejus Krivas",
+   "team": "Arizona Wildcats",
+   "opponent": "Northern Illinois Huskies",
    "home": true,
-   "vs": "prieš Arlington Baptist Patriots",
+   "vs": "prieš Northern Illinois Huskies",
    "result": "W",
-   "score": "91–63",
-   "pts": 8,
-   "reb": 3,
+   "score": "91–60",
+   "pts": 31,
+   "reb": 13,
    "ast": 3,
-   "stl": 1,
-   "blk": 0,
+   "stl": 3,
+   "blk": 5,
    "min": 28,
-   "fg": "2/7",
-   "line": "8 tšk. · 3 atk. · 3 perd.",
-   "tag": "",
+   "fg": "6/7",
+   "line": "31 tšk. · 13 atk. · 3 perd.",
+   "tag": "DOUBLE-DOUBLE",
    "date": "2026-12-21",
    "date_lt": "gruodžio 21 d.",
-   "photo": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5460834.png",
-   "url": "https://andriuspanama.github.io/lt-ncaa-tracker/players/kajus-mikalauskas.html"
+   "photo": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5174954.png",
+   "url": "https://andriuspanama.github.io/lt-ncaa-tracker/players/motiejus-krivas.html"
   },
   {
-   "id": "dovydas-jencius",
-   "name": "Dovydas Jencius",
-   "team": "Kansas City",
-   "opponent": "SIU Edwardsville Cougars",
+   "id": "matas-vokietaitis",
+   "name": "Matas Vokietaitis",
+   "team": "Texas",
+   "opponent": "Prairie View A&M Panthers",
    "home": true,
-   "vs": "prieš SIU Edwardsville Cougars",
+   "vs": "prieš Prairie View A&M Panthers",
    "result": "W",
-   "score": "64–60",
-   "pts": 3,
-   "reb": 1,
-   "ast": 0,
+   "score": "117–55",
+   "pts": 15,
+   "reb": 6,
+   "ast": 2,
    "stl": 1,
-   "blk": 0,
-   "min": 4,
-   "fg": "1/1",
-   "line": "3 tšk. · 1 atk. · 0 perd.",
+   "blk": 2,
+   "min": 21,
+   "fg": "5/6",
+   "line": "15 tšk. · 6 atk. · 2 perd.",
    "tag": "",
    "date": "2026-12-21",
    "date_lt": "gruodžio 21 d.",
-   "photo": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5461653.png",
-   "url": "https://andriuspanama.github.io/lt-ncaa-tracker/players/dovydas-jencius.html"
+   "photo": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5239838.png",
+   "url": "https://andriuspanama.github.io/lt-ncaa-tracker/players/matas-vokietaitis.html"
+  },
+  {
+   "id": "titas-sargiunas",
+   "name": "Titas Sargiūnas",
+   "team": "Lipscomb",
+   "opponent": "Austin Peay Governors",
+   "home": false,
+   "vs": "@ Austin Peay Governors",
+   "result": "L",
+   "score": "78–86",
+   "pts": 18,
+   "reb": 4,
+   "ast": 3,
+   "stl": 0,
+   "blk": 0,
+   "min": 37,
+   "fg": "5/12",
+   "line": "18 tšk. · 4 atk. · 3 perd.",
+   "tag": "",
+   "date": "2026-12-21",
+   "date_lt": "gruodžio 21 d.",
+   "photo": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5175660.png",
+   "url": "https://andriuspanama.github.io/lt-ncaa-tracker/players/titas-sargiunas.html"
   }
  ],
  "games": [
+  {
+   "team": "Arizona",
+   "opp": "Northern Illinois",
+   "home": true,
+   "result": "W",
+   "score": "91–60",
+   "players": [
+    "M. Krivas 31/13/3",
+    "U. Jaruševičius 0/4/0",
+    "M. Ivanauskas 2/1/0"
+   ]
+  },
+  {
+   "team": "Texas",
+   "opp": "Prairie View A&M",
+   "home": true,
+   "result": "W",
+   "score": "117–55",
+   "players": [
+    "M. Vokietaitis 15/6/2",
+    "M. Laurenčikas 2/0/1"
+   ]
+  },
+  {
+   "team": "Lipscomb",
+   "opp": "Austin Peay",
+   "home": false,
+   "result": "L",
+   "score": "78–86",
+   "players": [
+    "T. Sargiūnas 18/4/3"
+   ]
+  },
+  {
+   "team": "Boise State",
+   "opp": "Santa Clara",
+   "home": false,
+   "result": "L",
+   "score": "75–83",
+   "players": [
+    "D. Butka 17/9/0"
+   ]
+  },
+  {
+   "team": "New Mexico",
+   "opp": "Oregon State",
+   "home": false,
+   "result": "W",
+   "score": "83–79",
+   "players": [
+    "R. Petraitis 5/4/3"
+   ]
+  },
   {
    "team": "UT Arlington",
    "opp": "Arlington Baptist Patriots",
@@ -90,37 +166,100 @@
    "players": [
     "D. Jencius 3/1/0"
    ]
-  }
- ],
- "upcoming": [
+  },
   {
-   "team": "Florida",
-   "opp": "Florida A&M",
+   "team": "Utah Valley",
+   "opp": "Justice Lions",
    "home": true,
-   "when": "gruod. 22 d. 02:00",
+   "result": "W",
+   "score": "101–52",
    "players": [
-    "A. Butajevas"
+    "M. Babraitis 2/0/1"
+   ]
+  },
+  {
+   "team": "Stephen F. Austin",
+   "opp": "Texas A&M-Corpus Christi",
+   "home": false,
+   "result": "L",
+   "score": "78–81",
+   "players": [
+    "G. Alisas 7/1/0"
    ]
   },
   {
    "team": "Quinnipiac",
    "opp": "Pepperdine",
    "home": false,
-   "when": "gruod. 22 d. 02:00",
+   "result": "L",
+   "score": "63–88",
    "players": [
-    "N. Cholevinskas"
+    "N. Cholevinskas 2/1/1"
    ]
   },
   {
-   "team": "Lipscomb",
-   "opp": "Austin Peay",
-   "home": false,
-   "when": "gruod. 22 d. 03:00",
+   "team": "Florida",
+   "opp": "Florida A&M",
+   "home": true,
+   "result": "W",
+   "score": "109–48",
    "players": [
-    "T. Sargiūnas"
+    "A. Butajevas 2/1/0"
+   ]
+  },
+  {
+   "team": "California Baptist",
+   "opp": "Purdue",
+   "home": false,
+   "result": "L",
+   "score": "70–108",
+   "players": [
+    "J. Stonkus 5/1/1"
+   ]
+  },
+  {
+   "team": "VMI",
+   "opp": "Virginia Tech",
+   "home": false,
+   "result": "L",
+   "score": "54–77",
+   "players": [
+    "P. Narvilas 6/12/0"
    ]
   }
  ],
- "color": "004b7c",
+ "upcoming": [
+  {
+   "team": "Georgia State",
+   "opp": "Coastal Georgia Mariner",
+   "home": true,
+   "when": "gruod. 22 d. 20:00",
+   "players": [
+    "J. Sirtautas"
+   ]
+  },
+  {
+   "team": "Clemson",
+   "opp": "Colgate",
+   "home": true,
+   "when": "gruod. 22 d. 21:00",
+   "players": [
+    "L. Lelevičius"
+   ]
+  },
+  {
+   "team": "UT Martin",
+   "opp": "Davidson",
+   "home": false,
+   "when": "gruod. 22 d. 21:00",
+   "players": [
+    "A. Bancevičius",
+    "G. Bubnys",
+    "N. Stuknys",
+    "A. Vilkas"
+   ]
+  }
+ ],
+ "color": "cc0033",
  "site": "https://andriuspanama.github.io/lt-ncaa-tracker/index.html"
 }

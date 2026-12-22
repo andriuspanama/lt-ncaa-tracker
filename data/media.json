@@ -1200,7 +1200,64 @@
     "ch": "American Conference",
     "auto": true
    }
+  },
+  "401906777": {
+   "hl": {
+    "kind": "espn",
+    "title": "Florida A&M Rattlers vs. Florida Gators: Game Highlights",
+    "thumb": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1222/24688fdf-95c8-407a-ba79-c294205a27ae/24688fdf-95c8-407a-ba79-c294205a27ae.jpg",
+    "src": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1222/24688fdf-95c8-407a-ba79-c294205a27ae/24688fdf-95c8-407a-ba79-c294205a27ae.mp4",
+    "link": "https://www.espn.com/video/clip/_/id/50853603/game-highlights",
+    "dur": 85
+   }
+  },
+  "401929194": {
+   "hl": {
+    "kind": "yt",
+    "id": "MczGqNQBhrw",
+    "title": "Oregon State vs. New Mexico | Highlights | Pac-12 Men's Basketball",
+    "ch": "Pac-12",
+    "pub": "2026-12-22T03:18:56+00:00"
+   }
+  },
+  "401925093": {
+   "hl": {
+    "kind": "espn",
+    "title": "Stephen F. Austin Lumberjacks vs. Texas A&M-CC Islanders: Game Highlights",
+    "thumb": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1222/d443e6c7-1969-405c-af4c-a317a52c1274/d443e6c7-1969-405c-af4c-a317a52c1274.jpg",
+    "src": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1222/d443e6c7-1969-405c-af4c-a317a52c1274/d443e6c7-1969-405c-af4c-a317a52c1274.mp4",
+    "link": "https://www.espn.com/video/clip/_/id/50854327/game-highlights",
+    "dur": 79
+   }
+  },
+  "401909748": {
+   "hl": {
+    "kind": "espn",
+    "title": "Northern Illinois Huskies vs. Arizona Wildcats: Game Highlights",
+    "thumb": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1221/ss_20261221_233022309_3802893/ss_20261221_233022309_3802893.jpg",
+    "src": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1221/ss_20261221_233022309_3802893/ss_20261221_233022309_3802893.mp4",
+    "link": "https://www.espn.com/video/clip/_/id/50854849/game-highlights",
+    "dur": 73
+   }
+  },
+  "401920408": {
+   "hl": {
+    "kind": "yt",
+    "id": "kg3_YnO6UtA",
+    "title": "Men's Basketball Highlights vs VMI (12/21/2026)",
+    "ch": "Virginia Tech Athletics",
+    "auto": true
+   }
+  },
+  "401917583": {
+   "full": {
+    "kind": "yt",
+    "id": "GZe_cSN9I_8",
+    "title": "MEN'S BASKETBALL: Boise State vs. Santa Clara | December 21, 2026",
+    "ch": "Pac-12",
+    "auto": true
+   }
   }
  },
- "updated": "2026-12-21T23:05:46+00:00"
+ "updated": "2026-12-22T06:50:18+00:00"
 }

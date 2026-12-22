@@ -240,5 +240,27 @@
   "tpa": 4,
   "ftm": 0,
   "fta": 0
+ },
+ {
+  "event_id": "401920347",
+  "date": "2026-12-21",
+  "opponent": "Purdue Boilermakers",
+  "home": false,
+  "result": "L",
+  "score": "70-108",
+  "min": 18,
+  "pts": 5,
+  "reb": 1,
+  "ast": 1,
+  "stl": 0,
+  "blk": 0,
+  "to": 0,
+  "pf": 1,
+  "fgm": 2,
+  "fga": 8,
+  "tpm": 1,
+  "tpa": 4,
+  "ftm": 0,
+  "fta": 0
  }
 ]

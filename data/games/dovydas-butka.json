@@ -262,5 +262,27 @@
   "tpa": 0,
   "ftm": 3,
   "fta": 6
+ },
+ {
+  "event_id": "401917583",
+  "date": "2026-12-21",
+  "opponent": "Santa Clara Broncos",
+  "home": false,
+  "result": "L",
+  "score": "75-83",
+  "min": 33,
+  "pts": 17,
+  "reb": 9,
+  "ast": 0,
+  "stl": 0,
+  "blk": 0,
+  "to": 4,
+  "pf": 1,
+  "fgm": 8,
+  "fga": 12,
+  "tpm": 0,
+  "tpa": 0,
+  "ftm": 1,
+  "fta": 2
  }
 ]

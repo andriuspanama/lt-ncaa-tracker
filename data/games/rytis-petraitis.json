@@ -196,5 +196,27 @@
   "tpa": 0,
   "ftm": 1,
   "fta": 5
+ },
+ {
+  "event_id": "401929194",
+  "date": "2026-12-21",
+  "opponent": "Oregon State Beavers",
+  "home": false,
+  "result": "W",
+  "score": "83-79",
+  "min": 17,
+  "pts": 5,
+  "reb": 4,
+  "ast": 3,
+  "stl": 2,
+  "blk": 0,
+  "to": 1,
+  "pf": 2,
+  "fgm": 2,
+  "fga": 3,
+  "tpm": 0,
+  "tpa": 0,
+  "ftm": 1,
+  "fta": 4
  }
 ]
