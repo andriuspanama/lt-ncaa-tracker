@@ -5428,9 +5428,9 @@
   "team": "Georgia State",
   "opponent": "Coastal Georgia Mariner",
   "home": true,
-  "state": "pre",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "94",
+  "against": "62",
   "opp_rank": null
  },
  {
@@ -5439,9 +5439,9 @@
   "team": "Clemson Tigers",
   "opponent": "Colgate Raiders",
   "home": true,
-  "state": "pre",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "72",
+  "against": "61",
   "opp_rank": null
  },
  {
@@ -5450,9 +5450,9 @@
   "team": "UT Martin",
   "opponent": "Davidson Wildcats",
   "home": false,
-  "state": "pre",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "79",
+  "against": "98",
   "opp_rank": null
  },
  {
@@ -5461,7 +5461,7 @@
   "team": "South Carolina",
   "opponent": "North Carolina Central Eagles",
   "home": true,
-  "state": "pre",
+  "state": "in",
   "for": null,
   "against": null,
   "opp_rank": null

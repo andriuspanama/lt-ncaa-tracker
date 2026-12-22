@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-22",
- "newest": "2026-12-21",
+ "newest": "2026-12-22",
  "players": {
   "motiejus-krivas": {
    "gp": 13,
@@ -285,7 +285,7 @@
    "new": []
   },
   "liutauras-lelevicius": {
-   "gp": 12,
+   "gp": 13,
    "records": {
     "pts": {
      "v": 21,
@@ -409,7 +409,7 @@
    "new": []
   },
   "armandas-bancevicius": {
-   "gp": 13,
+   "gp": 14,
    "records": {
     "pts": {
      "v": 20,
@@ -434,10 +434,10 @@
     },
     "stl": {
      "v": 2,
-     "date": "2026-12-14",
-     "eid": "401926737",
-     "opp": "Northwestern State Demons",
-     "home": true
+     "date": "2026-12-22",
+     "eid": "401925778",
+     "opp": "Davidson Wildcats",
+     "home": false
     },
     "blk": {
      "v": 3,
@@ -459,22 +459,7 @@
     "t3": 2,
     "b3": 1
    },
-   "new": [
-    {
-     "stat": "pts",
-     "v": 20,
-     "prev": 9,
-     "date": "2026-12-19",
-     "opp": "Champion Christian Tigers"
-    },
-    {
-     "stat": "reb",
-     "v": 9,
-     "prev": 6,
-     "date": "2026-12-19",
-     "opp": "Champion Christian Tigers"
-    }
-   ]
+   "new": []
   },
   "alex-bieliauskas": {
    "gp": 12,
@@ -531,7 +516,7 @@
    "new": []
   },
   "gabrielius-bubnys": {
-   "gp": 12,
+   "gp": 13,
    "records": {
     "pts": {
      "v": 20,
@@ -563,25 +548,17 @@
     },
     "tpm": {
      "v": 4,
-     "date": "2026-12-19",
-     "eid": "401926738",
-     "opp": "Champion Christian Tigers",
-     "home": true
+     "date": "2026-12-22",
+     "eid": "401925778",
+     "opp": "Davidson Wildcats",
+     "home": false
     }
    },
    "counts": {
     "p20": 1,
-    "t3": 2
+    "t3": 3
    },
-   "new": [
-    {
-     "stat": "tpm",
-     "v": 4,
-     "prev": 3,
-     "date": "2026-12-19",
-     "opp": "Champion Christian Tigers"
-    }
-   ]
+   "new": []
   },
   "matas-buteliauskas": {
    "gp": 12,
@@ -1829,7 +1806,7 @@
    "new": []
   },
   "nikas-stuknys": {
-   "gp": 15,
+   "gp": 16,
    "records": {
     "pts": {
      "v": 9,
@@ -1847,10 +1824,10 @@
     },
     "ast": {
      "v": 8,
-     "date": "2026-11-28",
-     "eid": "401926734",
-     "opp": "Kentucky Christian Knights",
-     "home": true
+     "date": "2026-12-22",
+     "eid": "401925778",
+     "opp": "Davidson Wildcats",
+     "home": false
     },
     "stl": {
      "v": 3,
@@ -1873,14 +1850,14 @@
    "new": []
   },
   "arminas-vilkas": {
-   "gp": 15,
+   "gp": 16,
    "records": {
     "pts": {
-     "v": 20,
-     "date": "2026-11-23",
-     "eid": "401921210",
-     "opp": "Temple Owls",
-     "home": true
+     "v": 21,
+     "date": "2026-12-22",
+     "eid": "401925778",
+     "opp": "Davidson Wildcats",
+     "home": false
     },
     "reb": {
      "v": 13,
@@ -1913,9 +1890,17 @@
    },
    "counts": {
     "dd": 1,
-    "p20": 1
+    "p20": 2
    },
-   "new": []
+   "new": [
+    {
+     "stat": "pts",
+     "v": 21,
+     "prev": 20,
+     "date": "2026-12-22",
+     "opp": "Davidson Wildcats"
+    }
+   ]
   },
   "matas-vokietaitis": {
    "gp": 13,

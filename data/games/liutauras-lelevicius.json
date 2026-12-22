@@ -262,5 +262,27 @@
   "tpa": 6,
   "ftm": 0,
   "fta": 0
+ },
+ {
+  "event_id": "401918082",
+  "date": "2026-12-22",
+  "opponent": "Colgate Raiders",
+  "home": true,
+  "result": "W",
+  "score": "72-61",
+  "min": 34,
+  "pts": 5,
+  "reb": 8,
+  "ast": 2,
+  "stl": 0,
+  "blk": 0,
+  "to": 3,
+  "pf": 3,
+  "fgm": 1,
+  "fga": 5,
+  "tpm": 1,
+  "tpa": 4,
+  "ftm": 2,
+  "fta": 2
  }
 ]

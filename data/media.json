@@ -1170,6 +1170,12 @@
     "title": "Southern vs. Cal Game Highlights | 2026-27 ACC Men's Basketball",
     "ch": "ACC Digital Network",
     "pub": "2026-12-20T22:47:59+00:00"
+   },
+   "full": {
+    "kind": "yt",
+    "id": "KUmKQZy4wEA",
+    "title": "Southern vs. Cal Full Game Replay | 2026-27 ACC Men's Basketball",
+    "ch": "ACC Digital Network"
    }
   },
   "401920360": {
@@ -1257,7 +1263,25 @@
     "ch": "Pac-12",
     "auto": true
    }
+  },
+  "401918082": {
+   "hl": {
+    "kind": "yt",
+    "id": "hzZrR5LdF0c",
+    "title": "Colgate vs. Clemson Condensed Game | 2019-20 ACC Men's Basketball",
+    "ch": "ACC Digital Network"
+   }
+  },
+  "401925778": {
+   "hl": {
+    "kind": "espn",
+    "title": "UT Martin Skyhawks vs. Davidson Wildcats: Game Highlights",
+    "thumb": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1222/8097a34a-c5d7-4b23-8133-b605990bc2e5/8097a34a-c5d7-4b23-8133-b605990bc2e5.jpg",
+    "src": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1222/8097a34a-c5d7-4b23-8133-b605990bc2e5/8097a34a-c5d7-4b23-8133-b605990bc2e5.mp4",
+    "link": "https://www.espn.com/video/clip/_/id/50861589/game-highlights",
+    "dur": 79
+   }
   }
  },
- "updated": "2026-12-22T15:57:30+00:00"
+ "updated": "2026-12-22T21:32:35+00:00"
 }
