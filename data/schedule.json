@@ -5505,9 +5505,9 @@
   "team": "Longwood",
   "opponent": "Georgia Tech Yellow Jackets",
   "home": false,
-  "state": "in",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "74",
+  "against": "84",
   "opp_rank": null
  },
  {
@@ -5516,9 +5516,9 @@
   "team": "Wright State Raiders",
   "opponent": "Miami (OH) RedHawks",
   "home": false,
-  "state": "in",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "61",
+  "against": "70",
   "opp_rank": null
  },
  {
@@ -5539,8 +5539,8 @@
   "opponent": "TCU Horned Frogs",
   "home": false,
   "state": "in",
-  "for": "34",
-  "against": "43",
+  "for": null,
+  "against": null,
   "opp_rank": null
  },
  {
@@ -5550,8 +5550,8 @@
   "opponent": "Grand Canyon Lopes",
   "home": false,
   "state": "in",
-  "for": "32",
-  "against": "51",
+  "for": null,
+  "against": null,
   "opp_rank": null
  },
  {

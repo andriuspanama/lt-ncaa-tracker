@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T02:15+00:00",
+ "updated": "2026-12-23T02:37+00:00",
  "title": "Vakaro žaidėjas",
  "id": "arminas-vilkas",
  "name": "Arminas Vilkas",
@@ -149,6 +149,16 @@
    "score": "72–61",
    "players": [
     "L. Lelevičius 5/8/2"
+   ]
+  },
+  {
+   "team": "Wright State",
+   "opp": "Miami (OH)",
+   "home": false,
+   "result": "L",
+   "score": "61–70",
+   "players": [
+    "D. Pangonis 7/3/0"
    ]
   }
  ],

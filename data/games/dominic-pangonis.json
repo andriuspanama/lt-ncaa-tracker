@@ -130,5 +130,27 @@
   "tpa": 5,
   "ftm": 7,
   "fta": 9
+ },
+ {
+  "event_id": "401911064",
+  "date": "2026-12-22",
+  "opponent": "Miami (OH) RedHawks",
+  "home": false,
+  "result": "L",
+  "score": "61-70",
+  "min": 26,
+  "pts": 7,
+  "reb": 3,
+  "ast": 0,
+  "stl": 1,
+  "blk": 0,
+  "to": 1,
+  "pf": 5,
+  "fgm": 3,
+  "fga": 8,
+  "tpm": 1,
+  "tpa": 4,
+  "ftm": 0,
+  "fta": 4
  }
 ]
