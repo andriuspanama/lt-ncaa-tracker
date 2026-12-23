@@ -262,5 +262,27 @@
   "tpa": 3,
   "ftm": 3,
   "fta": 7
+ },
+ {
+  "event_id": "401926775",
+  "date": "2026-12-22",
+  "opponent": "USC Trojans",
+  "home": false,
+  "result": "L",
+  "score": "62-82",
+  "min": 24,
+  "pts": 14,
+  "reb": 6,
+  "ast": 1,
+  "stl": 0,
+  "blk": 0,
+  "to": 3,
+  "pf": 4,
+  "fgm": 5,
+  "fga": 11,
+  "tpm": 0,
+  "tpa": 2,
+  "ftm": 4,
+  "fta": 5
  }
 ]

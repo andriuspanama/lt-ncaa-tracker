@@ -5527,9 +5527,9 @@
   "team": "Mercer",
   "opponent": "Tennessee Tech Golden Eagles",
   "home": false,
-  "state": "in",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "86",
+  "against": "95",
   "opp_rank": null
  },
  {
@@ -5538,9 +5538,9 @@
   "team": "Houston Christian Huskies",
   "opponent": "TCU Horned Frogs",
   "home": false,
-  "state": "in",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "79",
+  "against": "99",
   "opp_rank": null
  },
  {
@@ -5549,9 +5549,9 @@
   "team": "UMBC",
   "opponent": "Grand Canyon Lopes",
   "home": false,
-  "state": "in",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "54",
+  "against": "94",
   "opp_rank": null
  },
  {
@@ -5560,9 +5560,9 @@
   "team": "BYU",
   "opponent": "La Salle Explorers",
   "home": true,
-  "state": "in",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "78",
+  "against": "49",
   "opp_rank": null
  },
  {
@@ -5571,9 +5571,9 @@
   "team": "Saint Mary's",
   "opponent": "Harvard Crimson",
   "home": true,
-  "state": "in",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "87",
+  "against": "72",
   "opp_rank": null
  },
  {
@@ -5582,9 +5582,9 @@
   "team": "Western Michigan",
   "opponent": "USC Trojans",
   "home": false,
-  "state": "pre",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "62",
+  "against": "82",
   "opp_rank": 15
  },
  {

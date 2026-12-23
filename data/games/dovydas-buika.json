@@ -42,5 +42,27 @@
   "tpa": 1,
   "ftm": 0,
   "fta": 0
+ },
+ {
+  "event_id": "401921745",
+  "date": "2026-12-22",
+  "opponent": "La Salle Explorers",
+  "home": true,
+  "result": "W",
+  "score": "78-49",
+  "min": 12,
+  "pts": 0,
+  "reb": 1,
+  "ast": 2,
+  "stl": 0,
+  "blk": 0,
+  "to": 1,
+  "pf": 1,
+  "fgm": 0,
+  "fga": 0,
+  "tpm": 0,
+  "tpa": 0,
+  "ftm": 0,
+  "fta": 0
  }
 ]

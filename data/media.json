@@ -1300,7 +1300,27 @@
     "link": "https://www.espn.com/video/clip/_/id/50863581/game-highlights",
     "dur": 83
    }
+  },
+  "401921745": {
+   "hl": {
+    "kind": "espn",
+    "title": "La Salle Explorers vs. BYU Cougars: Game Highlights",
+    "thumb": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1223/5ef1e1a9-945a-47ab-9798-8cac416adcea/5ef1e1a9-945a-47ab-9798-8cac416adcea.jpg",
+    "src": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1223/5ef1e1a9-945a-47ab-9798-8cac416adcea/5ef1e1a9-945a-47ab-9798-8cac416adcea.mp4",
+    "link": "https://www.espn.com/video/clip/_/id/50864539/game-highlights",
+    "dur": 81
+   }
+  },
+  "401917585": {
+   "hl": {
+    "kind": "espn",
+    "title": "Harvard Crimson vs. Saint Mary's Gaels: Game Highlights",
+    "thumb": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1223/8a3ef2b2-4057-412a-aea0-a8dc278130fd/8a3ef2b2-4057-412a-aea0-a8dc278130fd.jpg",
+    "src": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1223/8a3ef2b2-4057-412a-aea0-a8dc278130fd/8a3ef2b2-4057-412a-aea0-a8dc278130fd.mp4",
+    "link": "https://www.espn.com/video/clip/_/id/50864608/game-highlights",
+    "dur": 80
+   }
   }
  },
- "updated": "2026-12-23T02:32:37+00:00"
+ "updated": "2026-12-23T11:36:32+00:00"
 }

@@ -18,6 +18,22 @@
    "gs": 35.6
   },
   {
+   "id": "mantas-juzenas",
+   "name": "Mantas Juzėnas",
+   "team": "Saint Mary's",
+   "date": "2026-12-22",
+   "opp": "Harvard Crimson",
+   "home": true,
+   "res": "W",
+   "score": "87-72",
+   "pts": 24,
+   "reb": 4,
+   "ast": 5,
+   "stl": 0,
+   "blk": 0,
+   "gs": 19.1
+  },
+  {
    "id": "matas-vokietaitis",
    "name": "Matas Vokietaitis",
    "team": "Texas",
@@ -98,6 +114,22 @@
    "gs": 11.5
   },
   {
+   "id": "kris-keinys",
+   "name": "Kris Keinys",
+   "team": "Houston Christian Huskies",
+   "date": "2026-12-22",
+   "opp": "TCU Horned Frogs",
+   "home": false,
+   "res": "L",
+   "score": "79-99",
+   "pts": 10,
+   "reb": 6,
+   "ast": 0,
+   "stl": 1,
+   "blk": 0,
+   "gs": 10.6
+  },
+  {
    "id": "nojus-indrusaitis",
    "name": "Nojus Indrušaitis",
    "team": "California",
@@ -114,52 +146,20 @@
    "gs": 8.5
   },
   {
-   "id": "rytis-petraitis",
-   "name": "Rytis Petraitis",
-   "team": "New Mexico",
-   "date": "2026-12-21",
-   "opp": "Oregon State Beavers",
-   "home": false,
-   "res": "W",
-   "score": "83-79",
-   "pts": 5,
-   "reb": 4,
-   "ast": 3,
-   "stl": 2,
-   "blk": 0,
-   "gs": 6.8
-  },
-  {
-   "id": "kajus-mikalauskas",
-   "name": "Kajus Mikalauskas",
-   "team": "UT Arlington",
-   "date": "2026-12-21",
-   "opp": "Arlington Baptist Patriots",
-   "home": true,
-   "res": "W",
-   "score": "91-63",
-   "pts": 8,
-   "reb": 3,
-   "ast": 3,
-   "stl": 1,
-   "blk": 0,
-   "gs": 6.5
-  },
-  {
-   "id": "nedas-raupelis",
-   "name": "Nedas Raupelis",
-   "team": "Rhode Island",
+   "id": "augustinas-kiudulas",
+   "name": "Augustinas Kiudulas",
+   "team": "Western Michigan",
    "date": "2026-12-22",
-   "opp": "Buffalo Bulls",
-   "home": true,
-   "res": "W",
-   "score": "67-59",
-   "pts": 4,
-   "reb": 5,
+   "opp": "USC Trojans",
+   "home": false,
+   "res": "L",
+   "score": "62-82",
+   "pts": 14,
+   "reb": 6,
    "ast": 1,
-   "stl": 1,
+   "stl": 0,
    "blk": 0,
-   "gs": 6.2
+   "gs": 7.0
   }
  ]
 }

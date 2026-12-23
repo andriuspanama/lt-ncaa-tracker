@@ -329,6 +329,17 @@
     "link": "http://www.espn.com/ncb/recap?gameId=401917958",
     "player": "titas-sargiunas"
    }
+  ],
+  "401917585": [
+   {
+    "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1223/8a3ef2b2-4057-412a-aea0-a8dc278130fd/8a3ef2b2-4057-412a-aea0-a8dc278130fd.jpg",
+    "caption": "Harvard Crimson vs. Saint Mary's Gaels: Game Highlights Harvard Crimson vs. Saint Mary's Gaels: Game Highlights",
+    "credit": null,
+    "w": 576,
+    "h": 324,
+    "link": "http://www.espn.com/ncb/recap?gameId=401917585",
+    "player": "mantas-juzenas"
+   }
   ]
  },
  "checked": {
@@ -698,7 +709,12 @@
   "401921823": "2026-12-23",
   "401911062": "2026-12-23",
   "401918063": "2026-12-23",
-  "401911064": "2026-12-23"
+  "401911064": "2026-12-23",
+  "401921745": "2026-12-23",
+  "401911354": "2026-12-23",
+  "401917585": "2026-12-23",
+  "401926775": "2026-12-23",
+  "401919054": "2026-12-23"
  },
  "videos": {
   "401920692": [
@@ -1498,6 +1514,13 @@
     "player": "nojus-indrusaitis",
     "headline": "Sammie Yeanay scores 16 points, California beats Northeastern 73-57",
     "link": "http://www.espn.com/ncb/recap?gameId=401918063"
+   }
+  ],
+  "401917585": [
+   {
+    "player": "mantas-juzenas",
+    "headline": "Juzenas scores 24, Saint Mary's (CA) beats Harvard 87-72",
+    "link": "http://www.espn.com/ncb/recap?gameId=401917585"
    }
   ]
  }

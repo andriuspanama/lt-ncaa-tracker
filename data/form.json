@@ -574,39 +574,38 @@
    ]
   },
   "regimantas-ciunys": {
-   "gp": 10,
+   "gp": 11,
    "season": {
-    "ppg": 3.3,
-    "mpg": 15.5,
-    "rpg": 3.9,
+    "ppg": 3.5,
+    "mpg": 16.2,
+    "rpg": 3.7,
     "apg": 0.9,
-    "imp": 5.1,
-    "fga": 2.4
+    "imp": 5.3,
+    "fga": 2.6
    },
    "last5": {
     "ppg": 3.2,
-    "mpg": 20.6,
-    "rpg": 4.6,
-    "apg": 1.0,
-    "imp": 5.6,
+    "mpg": 21.6,
+    "rpg": 4.2,
+    "apg": 1.2,
+    "imp": 6.1,
     "fga": 2.0
    },
    "prev": {
-    "ppg": 3.4,
-    "mpg": 10.4,
-    "rpg": 3.2,
-    "apg": 0.8,
+    "ppg": 3.8,
+    "mpg": 11.7,
+    "rpg": 3.3,
+    "apg": 0.7,
     "imp": 4.6,
-    "fga": 2.8
+    "fga": 3.2
    },
-   "d_imp": 0.5,
-   "d_ppg": -0.1,
-   "d_mpg": 5.1,
+   "d_imp": 0.8,
+   "d_ppg": -0.3,
+   "d_mpg": 5.4,
    "tags": [
     "minutes_up"
    ],
    "spark": [
-    2,
     0,
     0,
     11,
@@ -615,7 +614,8 @@
     6,
     4,
     0,
-    0
+    0,
+    6
    ]
   },
   "dominykas-daubaris": {
@@ -791,37 +791,36 @@
    ]
   },
   "mantas-juzenas": {
-   "gp": 14,
+   "gp": 15,
    "season": {
-    "ppg": 18.4,
-    "mpg": 35.8,
-    "rpg": 7.4,
-    "apg": 3.2,
-    "imp": 15.5,
-    "fga": 13.2
+    "ppg": 18.7,
+    "mpg": 35.6,
+    "rpg": 7.2,
+    "apg": 3.3,
+    "imp": 15.7,
+    "fga": 13.3
    },
    "last5": {
-    "ppg": 17.4,
-    "mpg": 37.2,
-    "rpg": 6.2,
-    "apg": 3.4,
-    "imp": 14.2,
-    "fga": 13.2
+    "ppg": 17.0,
+    "mpg": 36.2,
+    "rpg": 6.6,
+    "apg": 4.0,
+    "imp": 13.7,
+    "fga": 13.6
    },
    "prev": {
-    "ppg": 18.9,
-    "mpg": 35.0,
-    "rpg": 8.1,
-    "apg": 3.1,
-    "imp": 16.2,
-    "fga": 13.2
+    "ppg": 19.6,
+    "mpg": 35.3,
+    "rpg": 7.5,
+    "apg": 3.0,
+    "imp": 16.8,
+    "fga": 13.1
    },
-   "d_imp": -1.2,
-   "d_ppg": -1.0,
-   "d_mpg": 1.4,
+   "d_imp": -2.1,
+   "d_ppg": -1.7,
+   "d_mpg": 0.6,
    "tags": [],
    "spark": [
-    32,
     25,
     20,
     18,
@@ -830,41 +829,41 @@
     18,
     2,
     25,
-    16
+    16,
+    24
    ]
   },
   "augustinas-kiudulas": {
-   "gp": 12,
+   "gp": 13,
    "season": {
-    "ppg": 12.0,
+    "ppg": 12.2,
     "mpg": 23.2,
-    "rpg": 4.4,
-    "apg": 1.9,
+    "rpg": 4.5,
+    "apg": 1.8,
     "imp": 7.3,
-    "fga": 8.6
+    "fga": 8.8
    },
    "last5": {
-    "ppg": 11.2,
-    "mpg": 22.8,
-    "rpg": 3.6,
-    "apg": 1.6,
-    "imp": 5.4,
-    "fga": 8.2
+    "ppg": 11.4,
+    "mpg": 21.4,
+    "rpg": 3.4,
+    "apg": 1.4,
+    "imp": 5.0,
+    "fga": 9.4
    },
    "prev": {
     "ppg": 12.6,
-    "mpg": 23.4,
-    "rpg": 5.0,
+    "mpg": 24.4,
+    "rpg": 5.2,
     "apg": 2.1,
-    "imp": 8.7,
-    "fga": 8.9
+    "imp": 8.8,
+    "fga": 8.4
    },
-   "d_imp": -1.9,
+   "d_imp": -2.3,
    "d_ppg": -0.8,
-   "d_mpg": -0.4,
+   "d_mpg": -1.8,
    "tags": [],
    "spark": [
-    10,
     15,
     16,
     16,
@@ -873,7 +872,8 @@
     6,
     10,
     18,
-    9
+    9,
+    14
    ]
   },
   "mantas-kocanas": {
@@ -1408,39 +1408,38 @@
    ]
   },
   "kris-keinys": {
-   "gp": 11,
+   "gp": 12,
    "season": {
-    "ppg": 6.3,
-    "mpg": 17.5,
-    "rpg": 2.7,
-    "apg": 1.6,
-    "imp": 6.0,
-    "fga": 4.7
+    "ppg": 6.6,
+    "mpg": 18.0,
+    "rpg": 3.0,
+    "apg": 1.5,
+    "imp": 6.4,
+    "fga": 4.8
    },
    "last5": {
-    "ppg": 4.4,
-    "mpg": 14.0,
-    "rpg": 1.0,
-    "apg": 0.4,
-    "imp": 2.8,
+    "ppg": 4.2,
+    "mpg": 14.6,
+    "rpg": 2.0,
+    "apg": 0.0,
+    "imp": 3.2,
     "fga": 3.6
    },
    "prev": {
-    "ppg": 7.8,
-    "mpg": 20.5,
-    "rpg": 4.2,
-    "apg": 2.7,
+    "ppg": 8.3,
+    "mpg": 20.4,
+    "rpg": 3.7,
+    "apg": 2.6,
     "imp": 8.6,
     "fga": 5.7
    },
-   "d_imp": -3.1,
-   "d_ppg": -1.9,
-   "d_mpg": -3.5,
+   "d_imp": -3.2,
+   "d_ppg": -2.4,
+   "d_mpg": -3.4,
    "tags": [
     "role_down"
    ],
    "spark": [
-    6,
     8,
     11,
     4,
@@ -1449,7 +1448,8 @@
     2,
     2,
     2,
-    5
+    5,
+    10
    ]
   }
  },
@@ -1465,7 +1465,7 @@
   "alex-bieliauskas",
   "gediminas-alisas",
   "kris-keinys",
-  "dominykas-daubaris"
+  "augustinas-kiudulas"
  ],
  "tags": {
   "progress": [

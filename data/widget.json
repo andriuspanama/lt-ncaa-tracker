@@ -1,28 +1,51 @@
 {
- "updated": "2026-12-23T02:37+00:00",
+ "updated": "2026-12-23T11:40+00:00",
  "title": "Vakaro žaidėjas",
- "id": "arminas-vilkas",
- "name": "Arminas Vilkas",
- "team": "UT Martin",
- "opponent": "Davidson Wildcats",
- "home": false,
- "vs": "@ Davidson Wildcats",
- "result": "L",
- "score": "79–98",
- "pts": 21,
+ "id": "mantas-juzenas",
+ "name": "Mantas Juzėnas",
+ "team": "Saint Mary's",
+ "opponent": "Harvard Crimson",
+ "home": true,
+ "vs": "prieš Harvard Crimson",
+ "result": "W",
+ "score": "87–72",
+ "pts": 24,
  "reb": 4,
- "ast": 0,
+ "ast": 5,
  "stl": 0,
  "blk": 0,
- "min": 29,
- "fg": "10/13",
- "line": "21 tšk. · 4 atk. · 0 perd.",
+ "min": 33,
+ "fg": "7/14",
+ "line": "24 tšk. · 4 atk. · 5 perd.",
  "tag": "",
  "date": "2026-12-22",
  "date_lt": "gruodžio 22 d.",
- "photo": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5462462.png",
- "url": "https://andriuspanama.github.io/lt-ncaa-tracker/players/arminas-vilkas.html",
+ "photo": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5313030.png",
+ "url": "https://andriuspanama.github.io/lt-ncaa-tracker/players/mantas-juzenas.html",
  "top3": [
+  {
+   "id": "mantas-juzenas",
+   "name": "Mantas Juzėnas",
+   "team": "Saint Mary's",
+   "opponent": "Harvard Crimson",
+   "home": true,
+   "vs": "prieš Harvard Crimson",
+   "result": "W",
+   "score": "87–72",
+   "pts": 24,
+   "reb": 4,
+   "ast": 5,
+   "stl": 0,
+   "blk": 0,
+   "min": 33,
+   "fg": "7/14",
+   "line": "24 tšk. · 4 atk. · 5 perd.",
+   "tag": "",
+   "date": "2026-12-22",
+   "date_lt": "gruodžio 22 d.",
+   "photo": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5313030.png",
+   "url": "https://andriuspanama.github.io/lt-ncaa-tracker/players/mantas-juzenas.html"
+  },
   {
    "id": "arminas-vilkas",
    "name": "Arminas Vilkas",
@@ -68,32 +91,19 @@
    "date_lt": "gruodžio 22 d.",
    "photo": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5462460.png",
    "url": "https://andriuspanama.github.io/lt-ncaa-tracker/players/gabrielius-bubnys.html"
-  },
-  {
-   "id": "nojus-indrusaitis",
-   "name": "Nojus Indrušaitis",
-   "team": "California",
-   "opponent": "Northeastern Huskies",
-   "home": true,
-   "vs": "prieš Northeastern Huskies",
-   "result": "W",
-   "score": "73–57",
-   "pts": 15,
-   "reb": 1,
-   "ast": 1,
-   "stl": 1,
-   "blk": 0,
-   "min": 34,
-   "fg": "4/13",
-   "line": "15 tšk. · 1 atk. · 1 perd.",
-   "tag": "",
-   "date": "2026-12-22",
-   "date_lt": "gruodžio 22 d.",
-   "photo": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5101664.png",
-   "url": "https://andriuspanama.github.io/lt-ncaa-tracker/players/nojus-indrusaitis.html"
   }
  ],
  "games": [
+  {
+   "team": "Saint Mary's",
+   "opp": "Harvard",
+   "home": true,
+   "result": "W",
+   "score": "87–72",
+   "players": [
+    "M. Juzėnas 24/4/5"
+   ]
+  },
   {
    "team": "UT Martin",
    "opp": "Davidson",
@@ -108,6 +118,16 @@
    ]
   },
   {
+   "team": "Houston Christian",
+   "opp": "TCU",
+   "home": false,
+   "result": "L",
+   "score": "79–99",
+   "players": [
+    "K. Keinys 10/6/0"
+   ]
+  },
+  {
    "team": "California",
    "opp": "Northeastern",
    "home": true,
@@ -117,6 +137,26 @@
     "N. Indrušaitis 15/1/1",
     "D. Daubaris 2/6/0",
     "M. Kočanas 0/0/0"
+   ]
+  },
+  {
+   "team": "Western Michigan",
+   "opp": "USC",
+   "home": false,
+   "result": "L",
+   "score": "62–82",
+   "players": [
+    "A. Kiudulas 14/6/1"
+   ]
+  },
+  {
+   "team": "UMBC",
+   "opp": "Grand Canyon",
+   "home": false,
+   "result": "L",
+   "score": "54–94",
+   "players": [
+    "R. Ciunys 6/2/1"
    ]
   },
   {
@@ -152,6 +192,16 @@
    ]
   },
   {
+   "team": "BYU",
+   "opp": "La Salle",
+   "home": true,
+   "result": "W",
+   "score": "78–49",
+   "players": [
+    "D. Buika 0/1/2"
+   ]
+  },
+  {
    "team": "Wright State",
    "opp": "Miami (OH)",
    "home": false,
@@ -163,15 +213,6 @@
   }
  ],
  "upcoming": [
-  {
-   "team": "Western Michigan",
-   "opp": "USC",
-   "home": false,
-   "when": "gruod. 23 d. 05:00",
-   "players": [
-    "A. Kiudulas"
-   ]
-  },
   {
    "team": "Boise State",
    "opp": "New Mexico",
@@ -191,8 +232,17 @@
     "P. Murauskas",
     "J. Rudaitis"
    ]
+  },
+  {
+   "team": "Longwood",
+   "opp": "Lynchburg Hornets",
+   "home": true,
+   "when": "gruod. 29 d. 00:00",
+   "players": [
+    "D. Kauzonas"
+   ]
   }
  ],
- "color": "FF6700",
+ "color": "d80024",
  "site": "https://andriuspanama.github.io/lt-ncaa-tracker/index.html"
 }

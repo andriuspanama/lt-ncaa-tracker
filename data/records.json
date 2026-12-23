@@ -663,7 +663,7 @@
    "new": []
   },
   "dovydas-buika": {
-   "gp": 2,
+   "gp": 3,
    "records": {
     "pts": {
      "v": 3,
@@ -680,10 +680,10 @@
      "home": true
     },
     "ast": {
-     "v": 1,
-     "date": "2026-12-15",
-     "eid": "401921744",
-     "opp": "Weber State Wildcats",
+     "v": 2,
+     "date": "2026-12-22",
+     "eid": "401921745",
+     "opp": "La Salle Explorers",
      "home": true
     },
     "blk": {
@@ -881,7 +881,7 @@
    "new": []
   },
   "regimantas-ciunys": {
-   "gp": 10,
+   "gp": 11,
    "records": {
     "pts": {
      "v": 11,
@@ -913,10 +913,10 @@
     },
     "blk": {
      "v": 2,
-     "date": "2026-12-08",
-     "eid": "401921090",
-     "opp": "Bucknell Bison",
-     "home": true
+     "date": "2026-12-22",
+     "eid": "401911354",
+     "opp": "Grand Canyon Lopes",
+     "home": false
     }
    },
    "counts": {},
@@ -1168,7 +1168,7 @@
    "new": []
   },
   "mantas-juzenas": {
-   "gp": 14,
+   "gp": 15,
    "records": {
     "pts": {
      "v": 32,
@@ -1215,20 +1215,12 @@
    },
    "counts": {
     "dd": 5,
-    "p20": 7,
+    "p20": 8,
     "p30": 1,
     "t3": 8,
-    "ft": 2
+    "ft": 3
    },
-   "new": [
-    {
-     "stat": "ast",
-     "v": 10,
-     "prev": 7,
-     "date": "2026-12-18",
-     "opp": "Iona Gaels"
-    }
-   ]
+   "new": []
   },
   "domas-kauzonas": {
    "gp": 7,
@@ -1266,7 +1258,7 @@
    "new": []
   },
   "augustinas-kiudulas": {
-   "gp": 12,
+   "gp": 13,
    "records": {
     "pts": {
      "v": 18,
@@ -2093,7 +2085,7 @@
    "new": []
   },
   "kris-keinys": {
-   "gp": 11,
+   "gp": 12,
    "records": {
     "pts": {
      "v": 12,
@@ -2118,10 +2110,10 @@
     },
     "stl": {
      "v": 1,
-     "date": "2026-12-19",
-     "eid": "401924958",
-     "opp": "LSU New Orleans Privateers",
-     "home": true
+     "date": "2026-12-22",
+     "eid": "401919054",
+     "opp": "TCU Horned Frogs",
+     "home": false
     },
     "blk": {
      "v": 1,
