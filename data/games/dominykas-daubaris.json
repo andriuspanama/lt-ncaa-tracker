@@ -240,5 +240,27 @@
   "tpa": 0,
   "ftm": 3,
   "fta": 4
+ },
+ {
+  "event_id": "401918063",
+  "date": "2026-12-22",
+  "opponent": "Northeastern Huskies",
+  "home": true,
+  "result": "W",
+  "score": "73-57",
+  "min": 10,
+  "pts": 2,
+  "reb": 6,
+  "ast": 0,
+  "stl": 0,
+  "blk": 0,
+  "to": 0,
+  "pf": 1,
+  "fgm": 1,
+  "fga": 2,
+  "tpm": 0,
+  "tpa": 1,
+  "ftm": 0,
+  "fta": 0
  }
 ]

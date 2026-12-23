@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T21:38+00:00",
+ "updated": "2026-12-23T02:15+00:00",
  "title": "Vakaro žaidėjas",
  "id": "arminas-vilkas",
  "name": "Arminas Vilkas",
@@ -70,27 +70,27 @@
    "url": "https://andriuspanama.github.io/lt-ncaa-tracker/players/gabrielius-bubnys.html"
   },
   {
-   "id": "armandas-bancevicius",
-   "name": "Armandas Bancevičius",
-   "team": "UT Martin",
-   "opponent": "Davidson Wildcats",
-   "home": false,
-   "vs": "@ Davidson Wildcats",
-   "result": "L",
-   "score": "79–98",
-   "pts": 6,
-   "reb": 2,
-   "ast": 0,
-   "stl": 2,
+   "id": "nojus-indrusaitis",
+   "name": "Nojus Indrušaitis",
+   "team": "California",
+   "opponent": "Northeastern Huskies",
+   "home": true,
+   "vs": "prieš Northeastern Huskies",
+   "result": "W",
+   "score": "73–57",
+   "pts": 15,
+   "reb": 1,
+   "ast": 1,
+   "stl": 1,
    "blk": 0,
-   "min": 15,
-   "fg": "2/3",
-   "line": "6 tšk. · 2 atk. · 0 perd.",
+   "min": 34,
+   "fg": "4/13",
+   "line": "15 tšk. · 1 atk. · 1 perd.",
    "tag": "",
    "date": "2026-12-22",
    "date_lt": "gruodžio 22 d.",
-   "photo": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5462455.png",
-   "url": "https://andriuspanama.github.io/lt-ncaa-tracker/players/armandas-bancevicius.html"
+   "photo": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5101664.png",
+   "url": "https://andriuspanama.github.io/lt-ncaa-tracker/players/nojus-indrusaitis.html"
   }
  ],
  "games": [
@@ -108,6 +108,40 @@
    ]
   },
   {
+   "team": "California",
+   "opp": "Northeastern",
+   "home": true,
+   "result": "W",
+   "score": "73–57",
+   "players": [
+    "N. Indrušaitis 15/1/1",
+    "D. Daubaris 2/6/0",
+    "M. Kočanas 0/0/0"
+   ]
+  },
+  {
+   "team": "Buffalo",
+   "opp": "Rhode Island",
+   "home": false,
+   "result": "L",
+   "score": "59–67",
+   "players": [
+    "N. Raupelis 4/5/1",
+    "M. Deniušas 8/5/0",
+    "M. Buteliauskas 0/1/0"
+   ]
+  },
+  {
+   "team": "South Carolina",
+   "opp": "North Carolina Central",
+   "home": true,
+   "result": "W",
+   "score": "98–62",
+   "players": [
+    "A. Bieliauskas 7/2/1"
+   ]
+  },
+  {
    "team": "Clemson",
    "opp": "Colgate",
    "home": true,
@@ -120,34 +154,32 @@
  ],
  "upcoming": [
   {
-   "team": "Buffalo",
-   "opp": "Rhode Island",
+   "team": "Western Michigan",
+   "opp": "USC",
    "home": false,
-   "when": "gruod. 23 d. 01:00",
+   "when": "gruod. 23 d. 05:00",
    "players": [
-    "M. Buteliauskas",
-    "N. Raupelis",
-    "M. Deniušas"
+    "A. Kiudulas"
    ]
   },
   {
-   "team": "California",
-   "opp": "Northeastern",
+   "team": "Boise State",
+   "opp": "New Mexico",
    "home": true,
-   "when": "gruod. 23 d. 01:00",
+   "when": "gruod. 23 d. 22:30",
    "players": [
-    "D. Daubaris",
-    "N. Indrušaitis",
-    "M. Kočanas"
+    "D. Butka",
+    "R. Petraitis"
    ]
   },
   {
-   "team": "Longwood",
-   "opp": "Georgia Tech",
-   "home": false,
-   "when": "gruod. 23 d. 02:00",
+   "team": "Arizona State",
+   "opp": "Idaho",
+   "home": true,
+   "when": "gruod. 24 d. 03:00",
    "players": [
-    "D. Kauzonas"
+    "P. Murauskas",
+    "J. Rudaitis"
    ]
   }
  ],

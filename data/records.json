@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "newest": "2026-12-22",
  "players": {
   "motiejus-krivas": {
@@ -462,7 +462,7 @@
    "new": []
   },
   "alex-bieliauskas": {
-   "gp": 12,
+   "gp": 13,
    "records": {
     "pts": {
      "v": 25,
@@ -487,10 +487,10 @@
     },
     "stl": {
      "v": 1,
-     "date": "2026-12-19",
-     "eid": "401916301",
-     "opp": "Maryland Terrapins",
-     "home": false
+     "date": "2026-12-22",
+     "eid": "401921823",
+     "opp": "North Carolina Central Eagles",
+     "home": true
     },
     "blk": {
      "v": 2,
@@ -561,7 +561,7 @@
    "new": []
   },
   "matas-buteliauskas": {
-   "gp": 12,
+   "gp": 13,
    "records": {
     "pts": {
      "v": 14,
@@ -837,7 +837,7 @@
    "new": []
   },
   "nedas-raupelis": {
-   "gp": 12,
+   "gp": 13,
    "records": {
     "pts": {
      "v": 11,
@@ -923,7 +923,7 @@
    "new": []
   },
   "dominykas-daubaris": {
-   "gp": 11,
+   "gp": 12,
    "records": {
     "pts": {
      "v": 9,
@@ -975,7 +975,7 @@
    "new": []
   },
   "matas-deniusas": {
-   "gp": 11,
+   "gp": 12,
    "records": {
     "pts": {
      "v": 21,
@@ -1014,10 +1014,10 @@
     },
     "tpm": {
      "v": 2,
-     "date": "2026-11-20",
-     "eid": "401920066",
-     "opp": "Liberty Flames",
-     "home": false
+     "date": "2026-12-22",
+     "eid": "401911062",
+     "opp": "Buffalo Bulls",
+     "home": true
     }
    },
    "counts": {
@@ -1028,7 +1028,7 @@
    "new": []
   },
   "nojus-indrusaitis": {
-   "gp": 12,
+   "gp": 13,
    "records": {
     "pts": {
      "v": 30,
@@ -1317,7 +1317,7 @@
    "new": []
   },
   "mantas-kocanas": {
-   "gp": 9,
+   "gp": 10,
    "records": {
     "pts": {
      "v": 10,

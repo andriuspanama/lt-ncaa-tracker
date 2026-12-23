@@ -240,5 +240,27 @@
   "tpa": 4,
   "ftm": 8,
   "fta": 12
+ },
+ {
+  "event_id": "401911062",
+  "date": "2026-12-22",
+  "opponent": "Buffalo Bulls",
+  "home": true,
+  "result": "W",
+  "score": "67-59",
+  "min": 26,
+  "pts": 8,
+  "reb": 5,
+  "ast": 0,
+  "stl": 0,
+  "blk": 1,
+  "to": 5,
+  "pf": 4,
+  "fgm": 2,
+  "fga": 3,
+  "tpm": 2,
+  "tpa": 2,
+  "ftm": 2,
+  "fta": 3
  }
 ]

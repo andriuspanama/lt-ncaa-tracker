@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "teams": {
   "Abilene Christian Wildcats": {
    "conf": "UAC",
@@ -1862,6 +1862,13 @@
    "location": "South Dakota",
    "color": "CD1241",
    "alt": "f0f0f0"
+  },
+  "South Dakota State Jackrabbits": {
+   "conf": "Summit",
+   "tier": "C",
+   "location": "South Dakota State",
+   "color": "0033a0",
+   "alt": "ffd100"
   },
   "Southeast Missouri State Redhawks": {
    "conf": "OVC",
@@ -4319,6 +4326,13 @@
    "location": "South Dakota",
    "color": "CD1241",
    "alt": "f0f0f0"
+  },
+  "South Dakota State": {
+   "conf": "Summit",
+   "tier": "C",
+   "location": "South Dakota State",
+   "color": "0033a0",
+   "alt": "ffd100"
   },
   "Southeast Missouri State": {
    "conf": "OVC",
