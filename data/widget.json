@@ -1,28 +1,51 @@
 {
- "updated": "2026-12-24T00:35+00:00",
+ "updated": "2026-12-24T09:00+00:00",
  "title": "Vakaro žaidėjas",
- "id": "dovydas-butka",
- "name": "Dovydas Butka",
- "team": "Boise State",
- "opponent": "New Mexico Lobos",
+ "id": "paulius-murauskas",
+ "name": "Paulius Murauskas",
+ "team": "Arizona State Sun Devils",
+ "opponent": "Idaho Vandals",
  "home": true,
- "vs": "prieš New Mexico Lobos",
- "result": "L",
- "score": "61–73",
- "pts": 13,
- "reb": 4,
- "ast": 1,
- "stl": 1,
- "blk": 0,
- "min": 28,
- "fg": "4/8",
- "line": "13 tšk. · 4 atk. · 1 perd.",
- "tag": "",
+ "vs": "prieš Idaho Vandals",
+ "result": "W",
+ "score": "72–60",
+ "pts": 20,
+ "reb": 10,
+ "ast": 2,
+ "stl": 0,
+ "blk": 2,
+ "min": 38,
+ "fg": "7/17",
+ "line": "20 tšk. · 10 atk. · 2 perd.",
+ "tag": "DOUBLE-DOUBLE",
  "date": "2026-12-23",
  "date_lt": "gruodžio 23 d.",
- "photo": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5240935.png",
- "url": "https://andriuspanama.github.io/lt-ncaa-tracker/players/dovydas-butka.html",
+ "photo": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5174955.png",
+ "url": "https://andriuspanama.github.io/lt-ncaa-tracker/players/paulius-murauskas.html",
  "top3": [
+  {
+   "id": "paulius-murauskas",
+   "name": "Paulius Murauskas",
+   "team": "Arizona State Sun Devils",
+   "opponent": "Idaho Vandals",
+   "home": true,
+   "vs": "prieš Idaho Vandals",
+   "result": "W",
+   "score": "72–60",
+   "pts": 20,
+   "reb": 10,
+   "ast": 2,
+   "stl": 0,
+   "blk": 2,
+   "min": 38,
+   "fg": "7/17",
+   "line": "20 tšk. · 10 atk. · 2 perd.",
+   "tag": "DOUBLE-DOUBLE",
+   "date": "2026-12-23",
+   "date_lt": "gruodžio 23 d.",
+   "photo": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5174955.png",
+   "url": "https://andriuspanama.github.io/lt-ncaa-tracker/players/paulius-murauskas.html"
+  },
   {
    "id": "dovydas-butka",
    "name": "Dovydas Butka",
@@ -72,6 +95,16 @@
  ],
  "games": [
   {
+   "team": "Arizona State",
+   "opp": "Idaho",
+   "home": true,
+   "result": "W",
+   "score": "72–60",
+   "players": [
+    "P. Murauskas 20/10/2"
+   ]
+  },
+  {
    "team": "Boise State",
    "opp": "New Mexico",
    "home": true,
@@ -84,16 +117,6 @@
   }
  ],
  "upcoming": [
-  {
-   "team": "Arizona State",
-   "opp": "Idaho",
-   "home": true,
-   "when": "gruod. 24 d. 03:00",
-   "players": [
-    "P. Murauskas",
-    "J. Rudaitis"
-   ]
-  },
   {
    "team": "Longwood",
    "opp": "Lynchburg Hornets",
@@ -111,8 +134,18 @@
    "players": [
     "E. Butkus"
    ]
+  },
+  {
+   "team": "Arizona",
+   "opp": "Incarnate Word",
+   "home": true,
+   "when": "gruod. 29 d. 04:00",
+   "players": [
+    "M. Krivas",
+    "U. Jaruševičius"
+   ]
   }
  ],
- "color": "0033a0",
+ "color": "ffc627",
  "site": "https://andriuspanama.github.io/lt-ncaa-tracker/index.html"
 }

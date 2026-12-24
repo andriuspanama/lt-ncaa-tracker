@@ -340,6 +340,17 @@
     "link": "http://www.espn.com/ncb/recap?gameId=401917585",
     "player": "mantas-juzenas"
    }
+  ],
+  "401921738": [
+   {
+    "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1224/1a6b009d-2f23-4e22-9ee5-8659f2b6505a/1a6b009d-2f23-4e22-9ee5-8659f2b6505a.jpg",
+    "caption": "Idaho Vandals vs. Arizona State Sun Devils: Game Highlights Idaho Vandals vs. Arizona State Sun Devils: Game Highlights",
+    "credit": null,
+    "w": 576,
+    "h": 324,
+    "link": "http://www.espn.com/ncb/recap?gameId=401921738",
+    "player": "paulius-murauskas"
+   }
   ]
  },
  "checked": {
@@ -715,7 +726,8 @@
   "401917585": "2026-12-24",
   "401926775": "2026-12-24",
   "401919054": "2026-12-24",
-  "401929173": "2026-12-24"
+  "401929173": "2026-12-24",
+  "401921738": "2026-12-24"
  },
  "videos": {
   "401920692": [
@@ -1522,6 +1534,13 @@
     "player": "mantas-juzenas",
     "headline": "Juzenas scores 24, Saint Mary's (CA) beats Harvard 87-72",
     "link": "http://www.espn.com/ncb/recap?gameId=401917585"
+   }
+  ],
+  "401921738": [
+   {
+    "player": "paulius-murauskas",
+    "headline": "Paulius Marauskas has 20 points and 10 rebounds for Arizona State in 72-60 win over Idaho",
+    "link": "http://www.espn.com/ncb/recap?gameId=401921738"
    }
   ]
  }

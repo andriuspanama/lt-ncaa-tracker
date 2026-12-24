@@ -5615,9 +5615,9 @@
   "team": "Arizona State Sun Devils",
   "opponent": "Idaho Vandals",
   "home": true,
-  "state": "pre",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "72",
+  "against": "60",
   "opp_rank": null
  },
  {

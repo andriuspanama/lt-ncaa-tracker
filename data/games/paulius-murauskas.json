@@ -262,5 +262,27 @@
   "tpa": 2,
   "ftm": 6,
   "fta": 9
+ },
+ {
+  "event_id": "401921738",
+  "date": "2026-12-23",
+  "opponent": "Idaho Vandals",
+  "home": true,
+  "result": "W",
+  "score": "72-60",
+  "min": 38,
+  "pts": 20,
+  "reb": 10,
+  "ast": 2,
+  "stl": 0,
+  "blk": 2,
+  "to": 2,
+  "pf": 3,
+  "fgm": 7,
+  "fga": 17,
+  "tpm": 0,
+  "tpa": 3,
+  "ftm": 6,
+  "fta": 7
  }
 ]

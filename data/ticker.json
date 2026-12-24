@@ -18,6 +18,22 @@
    "gs": 19.1
   },
   {
+   "id": "paulius-murauskas",
+   "name": "Paulius Murauskas",
+   "team": "Arizona State Sun Devils",
+   "date": "2026-12-23",
+   "opp": "Idaho Vandals",
+   "home": true,
+   "res": "W",
+   "score": "72-60",
+   "pts": 20,
+   "reb": 10,
+   "ast": 2,
+   "stl": 0,
+   "blk": 2,
+   "gs": 15.1
+  },
+  {
    "id": "arminas-vilkas",
    "name": "Arminas Vilkas",
    "team": "UT Martin",
@@ -144,22 +160,6 @@
    "stl": 0,
    "blk": 2,
    "gs": 6.8
-  },
-  {
-   "id": "nedas-raupelis",
-   "name": "Nedas Raupelis",
-   "team": "Rhode Island",
-   "date": "2026-12-22",
-   "opp": "Buffalo Bulls",
-   "home": true,
-   "res": "W",
-   "score": "67-59",
-   "pts": 4,
-   "reb": 5,
-   "ast": 1,
-   "stl": 1,
-   "blk": 0,
-   "gs": 6.2
   }
  ]
 }
