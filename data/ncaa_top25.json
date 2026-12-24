@@ -5,8 +5,8 @@
    {
     "cat": "ppg",
     "label": "Taškai per rungtynes",
-    "value": 25.75,
-    "rank": 5
+    "value": 25.307692,
+    "rank": 7
    }
   ],
   "motiejus-krivas": [
@@ -15,6 +15,12 @@
     "label": "Atkovoti kamuoliai per rungtynes",
     "value": 10.615385,
     "rank": 15
+   },
+   {
+    "cat": "fgp",
+    "label": "Metimų iš žaidimo taiklumas (FG%)",
+    "value": 71.65354490280151,
+    "rank": 24
    }
   ]
  },
@@ -63,15 +69,15 @@
   ],
   "spg": [
    [
+    "Adam Silas",
+    7.0
+   ],
+   [
     "Dimetri Iafrate",
     6.0
    ],
    [
     "Jalen Martinez",
-    5.0
-   ],
-   [
-    "Arzika Seibou",
     5.0
    ]
   ],
