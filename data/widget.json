@@ -1,228 +1,89 @@
 {
- "updated": "2026-12-23T19:08+00:00",
+ "updated": "2026-12-24T00:35+00:00",
  "title": "Vakaro žaidėjas",
- "id": "mantas-juzenas",
- "name": "Mantas Juzėnas",
- "team": "Saint Mary's",
- "opponent": "Harvard Crimson",
+ "id": "dovydas-butka",
+ "name": "Dovydas Butka",
+ "team": "Boise State",
+ "opponent": "New Mexico Lobos",
  "home": true,
- "vs": "prieš Harvard Crimson",
- "result": "W",
- "score": "87–72",
- "pts": 24,
+ "vs": "prieš New Mexico Lobos",
+ "result": "L",
+ "score": "61–73",
+ "pts": 13,
  "reb": 4,
- "ast": 5,
- "stl": 0,
+ "ast": 1,
+ "stl": 1,
  "blk": 0,
- "min": 33,
- "fg": "7/14",
- "line": "24 tšk. · 4 atk. · 5 perd.",
+ "min": 28,
+ "fg": "4/8",
+ "line": "13 tšk. · 4 atk. · 1 perd.",
  "tag": "",
- "date": "2026-12-22",
- "date_lt": "gruodžio 22 d.",
- "photo": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5313030.png",
- "url": "https://andriuspanama.github.io/lt-ncaa-tracker/players/mantas-juzenas.html",
+ "date": "2026-12-23",
+ "date_lt": "gruodžio 23 d.",
+ "photo": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5240935.png",
+ "url": "https://andriuspanama.github.io/lt-ncaa-tracker/players/dovydas-butka.html",
  "top3": [
   {
-   "id": "mantas-juzenas",
-   "name": "Mantas Juzėnas",
-   "team": "Saint Mary's",
-   "opponent": "Harvard Crimson",
+   "id": "dovydas-butka",
+   "name": "Dovydas Butka",
+   "team": "Boise State",
+   "opponent": "New Mexico Lobos",
    "home": true,
-   "vs": "prieš Harvard Crimson",
-   "result": "W",
-   "score": "87–72",
-   "pts": 24,
-   "reb": 4,
-   "ast": 5,
-   "stl": 0,
-   "blk": 0,
-   "min": 33,
-   "fg": "7/14",
-   "line": "24 tšk. · 4 atk. · 5 perd.",
-   "tag": "",
-   "date": "2026-12-22",
-   "date_lt": "gruodžio 22 d.",
-   "photo": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5313030.png",
-   "url": "https://andriuspanama.github.io/lt-ncaa-tracker/players/mantas-juzenas.html"
-  },
-  {
-   "id": "arminas-vilkas",
-   "name": "Arminas Vilkas",
-   "team": "UT Martin",
-   "opponent": "Davidson Wildcats",
-   "home": false,
-   "vs": "@ Davidson Wildcats",
+   "vs": "prieš New Mexico Lobos",
    "result": "L",
-   "score": "79–98",
-   "pts": 21,
+   "score": "61–73",
+   "pts": 13,
    "reb": 4,
-   "ast": 0,
-   "stl": 0,
-   "blk": 0,
-   "min": 29,
-   "fg": "10/13",
-   "line": "21 tšk. · 4 atk. · 0 perd.",
-   "tag": "",
-   "date": "2026-12-22",
-   "date_lt": "gruodžio 22 d.",
-   "photo": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5462462.png",
-   "url": "https://andriuspanama.github.io/lt-ncaa-tracker/players/arminas-vilkas.html"
-  },
-  {
-   "id": "gabrielius-bubnys",
-   "name": "Gabrielius Bubnys",
-   "team": "UT Martin",
-   "opponent": "Davidson Wildcats",
-   "home": false,
-   "vs": "@ Davidson Wildcats",
-   "result": "L",
-   "score": "79–98",
-   "pts": 17,
-   "reb": 1,
    "ast": 1,
    "stl": 1,
    "blk": 0,
-   "min": 33,
-   "fg": "5/8",
-   "line": "17 tšk. · 1 atk. · 1 perd.",
+   "min": 28,
+   "fg": "4/8",
+   "line": "13 tšk. · 4 atk. · 1 perd.",
    "tag": "",
-   "date": "2026-12-22",
-   "date_lt": "gruodžio 22 d.",
-   "photo": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5462460.png",
-   "url": "https://andriuspanama.github.io/lt-ncaa-tracker/players/gabrielius-bubnys.html"
+   "date": "2026-12-23",
+   "date_lt": "gruodžio 23 d.",
+   "photo": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5240935.png",
+   "url": "https://andriuspanama.github.io/lt-ncaa-tracker/players/dovydas-butka.html"
+  },
+  {
+   "id": "rytis-petraitis",
+   "name": "Rytis Petraitis",
+   "team": "New Mexico",
+   "opponent": "Boise State Broncos",
+   "home": false,
+   "vs": "@ Boise State Broncos",
+   "result": "W",
+   "score": "73–61",
+   "pts": 8,
+   "reb": 9,
+   "ast": 1,
+   "stl": 2,
+   "blk": 1,
+   "min": 20,
+   "fg": "3/7",
+   "line": "8 tšk. · 9 atk. · 1 perd.",
+   "tag": "",
+   "date": "2026-12-23",
+   "date_lt": "gruodžio 23 d.",
+   "photo": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5113388.png",
+   "url": "https://andriuspanama.github.io/lt-ncaa-tracker/players/rytis-petraitis.html"
   }
  ],
  "games": [
   {
-   "team": "Saint Mary's",
-   "opp": "Harvard",
+   "team": "Boise State",
+   "opp": "New Mexico",
    "home": true,
-   "result": "W",
-   "score": "87–72",
-   "players": [
-    "M. Juzėnas 24/4/5"
-   ]
-  },
-  {
-   "team": "UT Martin",
-   "opp": "Davidson",
-   "home": false,
    "result": "L",
-   "score": "79–98",
+   "score": "61–73",
    "players": [
-    "A. Vilkas 21/4/0",
-    "G. Bubnys 17/1/1",
-    "A. Bancevičius 6/2/0",
-    "N. Stuknys 0/2/8"
-   ]
-  },
-  {
-   "team": "Houston Christian",
-   "opp": "TCU",
-   "home": false,
-   "result": "L",
-   "score": "79–99",
-   "players": [
-    "K. Keinys 10/6/0"
-   ]
-  },
-  {
-   "team": "California",
-   "opp": "Northeastern",
-   "home": true,
-   "result": "W",
-   "score": "73–57",
-   "players": [
-    "N. Indrušaitis 15/1/1",
-    "D. Daubaris 2/6/0",
-    "M. Kočanas 0/0/0"
-   ]
-  },
-  {
-   "team": "Western Michigan",
-   "opp": "USC",
-   "home": false,
-   "result": "L",
-   "score": "62–82",
-   "players": [
-    "A. Kiudulas 14/6/1"
-   ]
-  },
-  {
-   "team": "UMBC",
-   "opp": "Grand Canyon",
-   "home": false,
-   "result": "L",
-   "score": "54–94",
-   "players": [
-    "R. Ciunys 6/2/1"
-   ]
-  },
-  {
-   "team": "Buffalo",
-   "opp": "Rhode Island",
-   "home": false,
-   "result": "L",
-   "score": "59–67",
-   "players": [
-    "N. Raupelis 4/5/1",
-    "M. Deniušas 8/5/0",
-    "M. Buteliauskas 0/1/0"
-   ]
-  },
-  {
-   "team": "South Carolina",
-   "opp": "North Carolina Central",
-   "home": true,
-   "result": "W",
-   "score": "98–62",
-   "players": [
-    "A. Bieliauskas 7/2/1"
-   ]
-  },
-  {
-   "team": "Clemson",
-   "opp": "Colgate",
-   "home": true,
-   "result": "W",
-   "score": "72–61",
-   "players": [
-    "L. Lelevičius 5/8/2"
-   ]
-  },
-  {
-   "team": "BYU",
-   "opp": "La Salle",
-   "home": true,
-   "result": "W",
-   "score": "78–49",
-   "players": [
-    "D. Buika 0/1/2"
-   ]
-  },
-  {
-   "team": "Wright State",
-   "opp": "Miami (OH)",
-   "home": false,
-   "result": "L",
-   "score": "61–70",
-   "players": [
-    "D. Pangonis 7/3/0"
+    "D. Butka 13/4/1",
+    "R. Petraitis 8/9/1"
    ]
   }
  ],
  "upcoming": [
-  {
-   "team": "Boise State",
-   "opp": "New Mexico",
-   "home": true,
-   "when": "gruod. 23 d. 22:30",
-   "players": [
-    "D. Butka",
-    "R. Petraitis"
-   ]
-  },
   {
    "team": "Arizona State",
    "opp": "Idaho",
@@ -241,8 +102,17 @@
    "players": [
     "D. Kauzonas"
    ]
+  },
+  {
+   "team": "Campbell",
+   "opp": "Mississippi State",
+   "home": false,
+   "when": "gruod. 29 d. 02:30",
+   "players": [
+    "E. Butkus"
+   ]
   }
  ],
- "color": "d80024",
+ "color": "0033a0",
  "site": "https://andriuspanama.github.io/lt-ncaa-tracker/index.html"
 }

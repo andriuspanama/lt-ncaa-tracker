@@ -25,7 +25,7 @@
   "id": "Y-XBxT657Y0"
  },
  "Eli Sports Simulation": {
-  "n": 16,
+  "n": 17,
   "pvz": "Arizona Wildcats vs Colorado State Rams | November 23, 2026 | College Basketball",
   "id": "9_8Q_9pBub4"
  },
@@ -35,7 +35,7 @@
   "id": "Vi8st1VetTs"
  },
  "All sports Highlights": {
-  "n": 57,
+  "n": 60,
   "pvz": "Buffalo vs St Bonaventure Highlights 11/19/26 2026 College Basketball Highlights",
   "id": "gVA-67NSAlQ"
  },
@@ -55,7 +55,7 @@
   "id": "uu7HtbDK2wY"
  },
  "Get Some MACtion": {
-  "n": 176,
+  "n": 178,
   "pvz": "MAC MBB: Western Michigan Highlights vs. Buffalo | 12.2.26",
   "id": "WOAp5G3ouxA"
  },
@@ -95,7 +95,7 @@
   "id": "f-FwFFivDF8"
  },
  "Cal Bears": {
-  "n": 19,
+  "n": 20,
   "pvz": "Cal Basketball vs Utah 12-2-26",
   "id": "NWODLTWUY9A"
  },
@@ -125,7 +125,7 @@
   "id": "DIuQD_rLsYk"
  },
  "WHIP Sports Radio": {
-  "n": 28,
+  "n": 30,
   "pvz": "Temple vs Dartmouth Men's Basketball : 12/16/2026",
   "id": "JaxQ7U6iiuE"
  },
@@ -135,18 +135,23 @@
   "id": "YJut1WIbJ-8"
  },
  "CHICAGO PLAY'S ": {
-  "n": 7,
+  "n": 8,
   "pvz": "Chicago State vs South Dakota & EIU vs NIU | College Basketball | 12/19/26 | LIV",
   "id": "JCkISKhn44c"
  },
  "Before The Bright Lights": {
-  "n": 2,
+  "n": 3,
   "pvz": "Quinnipiac vs UCLA | FULL GAME | NCAA Men's College Basketball | December 19, 20",
   "id": "r2kX2E5ZPtM"
  },
  "BTL SPORTS": {
-  "n": 10,
+  "n": 12,
   "pvz": "Nikola Kusturica Did EVERYTHING vs Quinnipiac 🤯 20 PTS, 8 REB, 7 AST | UCLA High",
   "id": "AMkSFXA31-U"
+ },
+ "USA Sports": {
+  "n": 2,
+  "pvz": "New Mexico vs. Boise State | FULL GAME HIGHLIGHTS | 12/23/26 | USA SPORTS",
+  "id": "pFfWGJ5DYb8"
  }
 }

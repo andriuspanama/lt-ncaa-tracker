@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-23",
- "newest": "2026-12-22",
+ "updated": "2026-12-24",
+ "newest": "2026-12-23",
  "players": {
   "motiejus-krivas": {
    "gp": 13,
@@ -610,7 +610,7 @@
    "new": []
   },
   "dovydas-butka": {
-   "gp": 13,
+   "gp": 14,
    "records": {
     "pts": {
      "v": 22,
@@ -1575,7 +1575,7 @@
    "new": []
   },
   "rytis-petraitis": {
-   "gp": 10,
+   "gp": 11,
    "records": {
     "pts": {
      "v": 19,
@@ -1586,10 +1586,10 @@
     },
     "reb": {
      "v": 9,
-     "date": "2026-12-15",
-     "eid": "401924900",
-     "opp": "Mercer Bears",
-     "home": true
+     "date": "2026-12-23",
+     "eid": "401929173",
+     "opp": "Boise State Broncos",
+     "home": false
     },
     "ast": {
      "v": 4,
@@ -1607,9 +1607,9 @@
     },
     "blk": {
      "v": 1,
-     "date": "2026-12-18",
-     "eid": "401929626",
-     "opp": "UC Irvine Anteaters",
+     "date": "2026-12-23",
+     "eid": "401929173",
+     "opp": "Boise State Broncos",
      "home": false
     }
    },

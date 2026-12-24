@@ -5593,9 +5593,9 @@
   "team": "Boise State",
   "opponent": "New Mexico Lobos",
   "home": true,
-  "state": "pre",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "61",
+  "against": "73",
   "opp_rank": null
  },
  {
@@ -5604,9 +5604,9 @@
   "team": "New Mexico",
   "opponent": "Boise State Broncos",
   "home": false,
-  "state": "pre",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "73",
+  "against": "61",
   "opp_rank": null
  },
  {

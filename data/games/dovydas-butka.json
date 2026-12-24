@@ -284,5 +284,27 @@
   "tpa": 0,
   "ftm": 1,
   "fta": 2
+ },
+ {
+  "event_id": "401929173",
+  "date": "2026-12-23",
+  "opponent": "New Mexico Lobos",
+  "home": true,
+  "result": "L",
+  "score": "61-73",
+  "min": 28,
+  "pts": 13,
+  "reb": 4,
+  "ast": 1,
+  "stl": 1,
+  "blk": 0,
+  "to": 2,
+  "pf": 2,
+  "fgm": 4,
+  "fga": 8,
+  "tpm": 0,
+  "tpa": 0,
+  "ftm": 5,
+  "fta": 9
  }
 ]
