@@ -1277,6 +1277,13 @@
     "id": "hzZrR5LdF0c",
     "title": "Colgate vs. Clemson Condensed Game | 2019-20 ACC Men's Basketball",
     "ch": "ACC Digital Network"
+   },
+   "full": {
+    "kind": "yt",
+    "id": "auFg2WWaOFs",
+    "title": "Colgate vs. Clemson Full Game Replay | 2026-27 ACC Men's Basketball",
+    "ch": "ACC Digital Network",
+    "pub": "2026-12-25T17:00:15+00:00"
    }
   },
   "401925778": {
@@ -1296,6 +1303,13 @@
     "title": "Northeastern vs. Cal Condensed Game | 2026-27 ACC Men's Basketball",
     "ch": "ACC Digital Network",
     "pub": "2026-12-23T01:16:51+00:00"
+   },
+   "full": {
+    "kind": "yt",
+    "id": "k_z9dqbGfAg",
+    "title": "Northeastern vs. Cal Full Game Replay | 2026-27 ACC Men's Basketball",
+    "ch": "ACC Digital Network",
+    "pub": "2026-12-25T17:00:33+00:00"
    }
   },
   "401911064": {
@@ -1338,5 +1352,5 @@
    }
   }
  },
- "updated": "2026-12-25T14:15:43+00:00"
+ "updated": "2026-12-25T19:56:47+00:00"
 }
