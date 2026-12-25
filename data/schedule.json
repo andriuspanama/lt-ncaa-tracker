@@ -6550,9 +6550,9 @@
   "team": "Georgia State",
   "opponent": "Troy Trojans",
   "home": false,
-  "state": "post",
-  "for": "0",
-  "against": "0",
+  "state": "pre",
+  "for": null,
+  "against": null,
   "opp_rank": null
  },
  {
