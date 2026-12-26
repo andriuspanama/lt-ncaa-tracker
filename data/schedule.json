@@ -5973,6 +5973,17 @@
   "opp_rank": null
  },
  {
+  "event_id": "401913429",
+  "date": "2026-12-31T21:00Z",
+  "team": "Portland State",
+  "opponent": "Montana State Bobcats",
+  "home": false,
+  "state": "pre",
+  "for": null,
+  "against": null,
+  "opp_rank": null
+ },
+ {
   "event_id": "401917390",
   "date": "2026-12-31T21:00Z",
   "team": "Utah Valley",
@@ -5989,17 +6000,6 @@
   "team": "California Baptist",
   "opponent": "UC Santa Barbara Gauchos",
   "home": true,
-  "state": "pre",
-  "for": null,
-  "against": null,
-  "opp_rank": null
- },
- {
-  "event_id": "401913429",
-  "date": "2027-01-01T02:00Z",
-  "team": "Portland State",
-  "opponent": "Montana State Bobcats",
-  "home": false,
   "state": "pre",
   "for": null,
   "against": null,
