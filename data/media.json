@@ -982,6 +982,13 @@
     "src": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1212/5c564e1b-f043-4ed1-9339-33590a1c5d66/5c564e1b-f043-4ed1-9339-33590a1c5d66.mp4",
     "link": "https://www.espn.com/video/clip/_/id/50764006/game-highlight",
     "dur": 73
+   },
+   "full": {
+    "kind": "yt",
+    "id": "FyEcQ_q4K1g",
+    "title": "Tennessee Tech vs. #13 Arizona Full Game Replay (12.12.26) | Monster Energy Big 12 Men's Basketball",
+    "ch": "Big 12 Conference",
+    "auto": true
    }
   },
   "401920757": {
@@ -1000,6 +1007,13 @@
     "id": "YqmWe-ZrN8w",
     "title": "TCU vs. Clemson Game Highlights | 2023-24 Men's Basketball",
     "ch": "ACC Digital Network"
+   },
+   "full": {
+    "kind": "yt",
+    "id": "ujuM9HeBpVY",
+    "title": "Clemson vs. TCU Full Game Replay (12.12.26) | 2026-27 Monster Energy Big 12 Men's Basketball",
+    "ch": "Big 12 Conference",
+    "auto": true
    }
   },
   "401906872": {
@@ -1357,7 +1371,16 @@
     "ch": "Sun Devil Athletics",
     "auto": true
    }
+  },
+  "401920162": {
+   "full": {
+    "kind": "yt",
+    "id": "BWaoTl_JspY",
+    "title": "Cal St. Fullerton vs. #19 BYU Full Game Replay (12.12.26) | Monster Energy Big 12 Men's Basketball",
+    "ch": "Big 12 Conference",
+    "auto": true
+   }
   }
  },
- "updated": "2026-12-27T12:54:49+00:00"
+ "updated": "2026-12-27T13:31:24+00:00"
 }
