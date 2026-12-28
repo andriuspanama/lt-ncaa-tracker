@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "teams": {
   "Abilene Christian Wildcats": {
    "conf": "UAC",
@@ -1359,6 +1359,13 @@
    "color": "0c8968",
    "alt": "fdb813"
   },
+  "North Alabama Lions": {
+   "conf": "UAC",
+   "tier": "D",
+   "location": "North Alabama",
+   "color": "663399",
+   "alt": null
+  },
   "North Carolina A&T Aggies": {
    "conf": "CAA",
    "tier": "C",
@@ -1729,6 +1736,13 @@
    "location": "Saint Joseph's",
    "color": "9e1b32",
    "alt": "6c6f70"
+  },
+  "Saint Louis Billikens": {
+   "conf": "A10",
+   "tier": "B",
+   "location": "Saint Louis",
+   "color": "00539C",
+   "alt": "ebebeb"
   },
   "Saint Mary's Gaels": {
    "conf": "WCC",
@@ -2233,6 +2247,13 @@
    "location": "Utah Tech",
    "color": "000000",
    "alt": null
+  },
+  "Utah Utes": {
+   "conf": "Big 12",
+   "tier": "A",
+   "location": "Utah",
+   "color": "be0000",
+   "alt": "ffffff"
   },
   "Utah Valley Wolverines": {
    "conf": "Big West",
@@ -3802,6 +3823,13 @@
    "color": "0c8968",
    "alt": "fdb813"
   },
+  "North Alabama": {
+   "conf": "UAC",
+   "tier": "D",
+   "location": "North Alabama",
+   "color": "663399",
+   "alt": null
+  },
   "North Carolina A&T": {
    "conf": "CAA",
    "tier": "C",
@@ -4172,6 +4200,13 @@
    "location": "Saint Joseph's",
    "color": "9e1b32",
    "alt": "6c6f70"
+  },
+  "Saint Louis": {
+   "conf": "A10",
+   "tier": "B",
+   "location": "Saint Louis",
+   "color": "00539C",
+   "alt": "ebebeb"
   },
   "Saint Mary's": {
    "conf": "WCC",
@@ -4676,6 +4711,13 @@
    "location": "Utah Tech",
    "color": "000000",
    "alt": null
+  },
+  "Utah": {
+   "conf": "Big 12",
+   "tier": "A",
+   "location": "Utah",
+   "color": "be0000",
+   "alt": "ffffff"
   },
   "Utah Valley": {
    "conf": "Big West",
