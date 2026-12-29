@@ -5626,9 +5626,9 @@
   "team": "Longwood",
   "opponent": "Lynchburg Hornets",
   "home": true,
-  "state": "pre",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "109",
+  "against": "49",
   "opp_rank": null
  },
  {
@@ -5637,9 +5637,9 @@
   "team": "Campbell",
   "opponent": "Mississippi State Bulldogs",
   "home": false,
-  "state": "pre",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "67",
+  "against": "89",
   "opp_rank": null
  },
  {
@@ -5648,9 +5648,9 @@
   "team": "Arizona Wildcats",
   "opponent": "Incarnate Word Cardinals",
   "home": true,
-  "state": "pre",
-  "for": null,
-  "against": null,
+  "state": "in",
+  "for": "55",
+  "against": "24",
   "opp_rank": null
  },
  {

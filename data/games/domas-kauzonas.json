@@ -152,5 +152,27 @@
   "tpa": 0,
   "ftm": 0,
   "fta": 0
+ },
+ {
+  "event_id": "401922053",
+  "date": "2026-12-28",
+  "opponent": "Lynchburg Hornets",
+  "home": true,
+  "result": "W",
+  "score": "109-49",
+  "min": 1,
+  "pts": 3,
+  "reb": 2,
+  "ast": 0,
+  "stl": 0,
+  "blk": 0,
+  "to": 0,
+  "pf": 1,
+  "fgm": 1,
+  "fga": 1,
+  "tpm": 0,
+  "tpa": 0,
+  "ftm": 1,
+  "fta": 1
  }
 ]

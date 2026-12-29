@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-28",
- "newest": "2026-12-23",
+ "updated": "2026-12-29",
+ "newest": "2026-12-28",
  "players": {
   "motiejus-krivas": {
    "gp": 13,
@@ -777,15 +777,7 @@
     "t3": 1,
     "s3": 1
    },
-   "new": [
-    {
-     "stat": "tpm",
-     "v": 3,
-     "prev": 1,
-     "date": "2026-12-19",
-     "opp": "Chicago State Cougars"
-    }
-   ]
+   "new": []
   },
   "nedas-cholevinskas": {
    "gp": 12,
@@ -1223,13 +1215,13 @@
    "new": []
   },
   "domas-kauzonas": {
-   "gp": 7,
+   "gp": 8,
    "records": {
     "pts": {
-     "v": 2,
-     "date": "2026-12-19",
-     "eid": "401922052",
-     "opp": "Morgan State Bears",
+     "v": 3,
+     "date": "2026-12-28",
+     "eid": "401922053",
+     "opp": "Lynchburg Hornets",
      "home": true
     },
     "reb": {
@@ -1445,15 +1437,7 @@
     "t3": 2,
     "ft": 1
    },
-   "new": [
-    {
-     "stat": "ast",
-     "v": 7,
-     "prev": 6,
-     "date": "2026-12-19",
-     "opp": "Chicago State Cougars"
-    }
-   ]
+   "new": []
   },
   "mantas-laurencikas": {
    "gp": 5,
