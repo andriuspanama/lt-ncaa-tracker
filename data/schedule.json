@@ -6413,10 +6413,10 @@
   "opp_rank": null
  },
  {
-  "event_id": "401925036",
-  "date": "2027-01-05T00:30Z",
-  "team": "Stephen F. Austin",
-  "opponent": "McNeese Cowboys",
+  "event_id": "401924960",
+  "date": "2027-01-05T01:00Z",
+  "team": "Houston Christian Huskies",
+  "opponent": "Texas A&M-Corpus Christi Islanders",
   "home": false,
   "state": "pre",
   "for": null,
@@ -6424,10 +6424,10 @@
   "opp_rank": null
  },
  {
-  "event_id": "401924960",
-  "date": "2027-01-05T01:00Z",
-  "team": "Houston Christian Huskies",
-  "opponent": "Texas A&M-Corpus Christi Islanders",
+  "event_id": "401925036",
+  "date": "2027-01-05T02:30Z",
+  "team": "Stephen F. Austin",
+  "opponent": "McNeese Cowboys",
   "home": false,
   "state": "pre",
   "for": null,
