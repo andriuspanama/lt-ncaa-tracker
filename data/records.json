@@ -3,7 +3,7 @@
  "newest": "2026-12-28",
  "players": {
   "motiejus-krivas": {
-   "gp": 13,
+   "gp": 14,
    "records": {
     "pts": {
      "v": 32,
@@ -53,28 +53,20 @@
     "td": 1,
     "p20": 7,
     "p30": 4,
-    "b3": 7,
+    "b3": 8,
     "s3": 1,
     "ft": 1
    },
-   "new": [
-    {
-     "stat": "stl",
-     "v": 3,
-     "prev": 2,
-     "date": "2026-12-21",
-     "opp": "Northern Illinois Huskies"
-    }
-   ]
+   "new": []
   },
   "ugnius-jarusevicius": {
-   "gp": 9,
+   "gp": 10,
    "records": {
     "pts": {
      "v": 4,
-     "date": "2026-12-01",
-     "eid": "401909744",
-     "opp": "LSU New Orleans Privateers",
+     "date": "2026-12-28",
+     "eid": "401909749",
+     "opp": "Incarnate Word Cardinals",
      "home": true
     },
     "reb": {
@@ -86,9 +78,9 @@
     },
     "ast": {
      "v": 1,
-     "date": "2026-12-19",
-     "eid": "401909747",
-     "opp": "Arkansas Razorbacks",
+     "date": "2026-12-28",
+     "eid": "401909749",
+     "opp": "Incarnate Word Cardinals",
      "home": true
     },
     "stl": {

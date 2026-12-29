@@ -13,14 +13,8 @@
    {
     "cat": "rpg",
     "label": "Atkovoti kamuoliai per rungtynes",
-    "value": 10.615385,
+    "value": 10.5,
     "rank": 15
-   },
-   {
-    "cat": "fgp",
-    "label": "Metimų iš žaidimo taiklumas (FG%)",
-    "value": 71.65354490280151,
-    "rank": 24
    }
   ]
  },
@@ -87,11 +81,11 @@
     5.0
    ],
    [
-    "Jermaine Lawrence",
-    5.0
+    "Myles Amason",
+    4.0
    ],
    [
-    "Myles Amason",
+    "Caleb Pennyfeather",
     4.0
    ]
   ],

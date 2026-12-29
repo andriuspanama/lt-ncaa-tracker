@@ -3,43 +3,41 @@
  "min_games": 10,
  "window": 5,
  "max_gp": 16,
- "eligible": 33,
+ "eligible": 34,
  "players": {
   "motiejus-krivas": {
-   "gp": 13,
+   "gp": 14,
    "season": {
-    "ppg": 21.3,
-    "mpg": 28.8,
-    "rpg": 10.6,
+    "ppg": 21.0,
+    "mpg": 28.4,
+    "rpg": 10.5,
     "apg": 2.8,
-    "imp": 22.9,
-    "fga": 9.7
+    "imp": 22.5,
+    "fga": 9.8
    },
    "last5": {
-    "ppg": 24.2,
-    "mpg": 28.0,
-    "rpg": 11.8,
-    "apg": 3.6,
-    "imp": 27.4,
-    "fga": 10.0
+    "ppg": 23.6,
+    "mpg": 28.8,
+    "rpg": 11.6,
+    "apg": 3.8,
+    "imp": 26.0,
+    "fga": 10.8
    },
    "prev": {
-    "ppg": 19.5,
-    "mpg": 29.4,
+    "ppg": 19.6,
+    "mpg": 28.1,
     "rpg": 9.9,
-    "apg": 2.4,
-    "imp": 20.0,
-    "fga": 9.5
+    "apg": 2.2,
+    "imp": 20.5,
+    "fga": 9.2
    },
-   "d_imp": 4.5,
-   "d_ppg": 2.9,
-   "d_mpg": -0.8,
+   "d_imp": 3.5,
+   "d_ppg": 2.6,
+   "d_mpg": 0.4,
    "tags": [
-    "progress",
-    "best"
+    "progress"
    ],
    "spark": [
-    16,
     18,
     17,
     20,
@@ -48,7 +46,51 @@
     12,
     26,
     32,
-    31
+    31,
+    17
+   ]
+  },
+  "ugnius-jarusevicius": {
+   "gp": 10,
+   "season": {
+    "ppg": 1.4,
+    "mpg": 7.9,
+    "rpg": 1.8,
+    "apg": 0.4,
+    "imp": 1.4,
+    "fga": 1.2
+   },
+   "last5": {
+    "ppg": 1.6,
+    "mpg": 7.8,
+    "rpg": 1.8,
+    "apg": 0.6,
+    "imp": 1.4,
+    "fga": 1.4
+   },
+   "prev": {
+    "ppg": 1.2,
+    "mpg": 8.0,
+    "rpg": 1.8,
+    "apg": 0.2,
+    "imp": 1.4,
+    "fga": 1.0
+   },
+   "d_imp": -0.0,
+   "d_ppg": 0.2,
+   "d_mpg": -0.1,
+   "tags": [],
+   "spark": [
+    0,
+    0,
+    2,
+    2,
+    2,
+    4,
+    0,
+    0,
+    0,
+    4
    ]
   },
   "paulius-murauskas": {
@@ -1454,9 +1496,9 @@
   }
  },
  "hot": [
-  "motiejus-krivas",
   "ernas-valauskas",
   "rytis-petraitis",
+  "motiejus-krivas",
   "gabrielius-bubnys",
   "titas-sargiunas"
  ],
@@ -1469,14 +1511,13 @@
  ],
  "tags": {
   "progress": [
-   "motiejus-krivas",
    "ernas-valauskas",
    "rytis-petraitis",
+   "motiejus-krivas",
    "gabrielius-bubnys",
    "titas-sargiunas"
   ],
   "best": [
-   "motiejus-krivas",
    "ernas-valauskas",
    "rytis-petraitis",
    "gabrielius-bubnys",

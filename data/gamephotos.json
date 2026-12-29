@@ -728,7 +728,8 @@
   "401919054": "2026-12-26",
   "401929173": "2026-12-27",
   "401921738": "2026-12-27",
-  "401922053": "2026-12-29"
+  "401922053": "2026-12-29",
+  "401909749": "2026-12-29"
  },
  "videos": {
   "401920692": [
@@ -1542,6 +1543,13 @@
     "player": "paulius-murauskas",
     "headline": "Paulius Marauskas has 20 points and 10 rebounds for Arizona State in 72-60 win over Idaho",
     "link": "http://www.espn.com/ncb/recap?gameId=401921738"
+   }
+  ],
+  "401909749": [
+   {
+    "player": "motiejus-krivas",
+    "headline": "Derek Dixon scores 21 points, No. 11 Arizona blows out Incarnate Word 91-61",
+    "link": "http://www.espn.com/ncb/recap?gameId=401909749"
    }
   ]
  }

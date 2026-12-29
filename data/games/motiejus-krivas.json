@@ -284,5 +284,27 @@
   "tpa": 0,
   "ftm": 19,
   "fta": 21
+ },
+ {
+  "event_id": "401909749",
+  "date": "2026-12-28",
+  "opponent": "Incarnate Word Cardinals",
+  "home": true,
+  "result": "W",
+  "score": "91-61",
+  "min": 22,
+  "pts": 17,
+  "reb": 9,
+  "ast": 2,
+  "stl": 1,
+  "blk": 3,
+  "to": 3,
+  "pf": 0,
+  "fgm": 6,
+  "fga": 11,
+  "tpm": 1,
+  "tpa": 2,
+  "ftm": 4,
+  "fta": 4
  }
 ]
