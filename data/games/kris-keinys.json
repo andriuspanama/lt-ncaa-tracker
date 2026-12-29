@@ -262,5 +262,27 @@
   "tpa": 3,
   "ftm": 1,
   "fta": 2
+ },
+ {
+  "event_id": "401919046",
+  "date": "2026-12-29",
+  "opponent": "Oklahoma State Cowboys",
+  "home": false,
+  "result": "L",
+  "score": "52-87",
+  "min": 21,
+  "pts": 5,
+  "reb": 4,
+  "ast": 1,
+  "stl": 0,
+  "blk": 0,
+  "to": 0,
+  "pf": 3,
+  "fgm": 2,
+  "fga": 3,
+  "tpm": 1,
+  "tpa": 2,
+  "ftm": 0,
+  "fta": 0
  }
 ]

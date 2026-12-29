@@ -1397,7 +1397,36 @@
     "link": "https://www.espn.com/video/clip/_/id/50904612/game-highlights",
     "dur": 81
    }
+  },
+  "401918095": {
+   "hl": {
+    "kind": "yt",
+    "id": "F_GWIR_z0x8",
+    "title": "Virginia vs. Clemson Game Highlights | 2026-27 ACC Men's Basketball",
+    "ch": "ACC Digital Network",
+    "pub": "2026-12-29T19:44:02+00:00"
+   }
+  },
+  "401919855": {
+   "hl": {
+    "kind": "espn",
+    "title": "Stonehill Skyhawks vs. Dartmouth Big Green: Game Highlights",
+    "thumb": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1229/58c9bade-def7-4349-be0d-14edeba173c1/58c9bade-def7-4349-be0d-14edeba173c1.jpg",
+    "src": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1229/58c9bade-def7-4349-be0d-14edeba173c1/58c9bade-def7-4349-be0d-14edeba173c1.mp4",
+    "link": "https://www.espn.com/video/clip/_/id/50912924/game-highlights",
+    "dur": 81
+   }
+  },
+  "401919046": {
+   "hl": {
+    "kind": "espn",
+    "title": "Houston Christian vs. Oklahoma State Cowboys: Game Highlights",
+    "thumb": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1229/970a33ee-3e0e-478a-846c-9617116fc4e5/970a33ee-3e0e-478a-846c-9617116fc4e5.jpg",
+    "src": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1229/970a33ee-3e0e-478a-846c-9617116fc4e5/970a33ee-3e0e-478a-846c-9617116fc4e5.mp4",
+    "link": "https://www.espn.com/video/clip/_/id/50912842/game-highlights",
+    "dur": 83
+   }
   }
  },
- "updated": "2026-12-29T15:24:17+00:00"
+ "updated": "2026-12-29T21:17:55+00:00"
 }

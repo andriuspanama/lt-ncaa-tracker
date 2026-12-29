@@ -5659,9 +5659,9 @@
   "team": "Clemson Tigers",
   "opponent": "Virginia Cavaliers",
   "home": true,
-  "state": "pre",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "65",
+  "against": "74",
   "opp_rank": 7
  },
  {
@@ -5670,9 +5670,9 @@
   "team": "Dartmouth Big Green",
   "opponent": "Stonehill Skyhawks",
   "home": true,
-  "state": "pre",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "47",
+  "against": "55",
   "opp_rank": null
  },
  {
@@ -5681,9 +5681,9 @@
   "team": "Houston Christian Huskies",
   "opponent": "Oklahoma State Cowboys",
   "home": false,
-  "state": "pre",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "52",
+  "against": "87",
   "opp_rank": null
  },
  {

@@ -1,150 +1,159 @@
 {
- "updated": "2026-12-29T15:31+00:00",
+ "updated": "2026-12-29T21:20+00:00",
  "title": "Vakaro žaidėjas",
- "id": "motiejus-krivas",
- "name": "Motiejus Krivas",
- "team": "Arizona Wildcats",
- "opponent": "Incarnate Word Cardinals",
+ "id": "liutauras-lelevicius",
+ "name": "Liutauras Lelevičius",
+ "team": "Clemson Tigers",
+ "opponent": "Virginia Cavaliers",
  "home": true,
- "vs": "prieš Incarnate Word Cardinals",
- "result": "W",
- "score": "91–61",
- "pts": 17,
- "reb": 9,
- "ast": 2,
+ "vs": "prieš Virginia Cavaliers",
+ "result": "L",
+ "score": "65–74",
+ "pts": 10,
+ "reb": 8,
+ "ast": 1,
  "stl": 1,
- "blk": 3,
- "min": 22,
- "fg": "6/11",
- "line": "17 tšk. · 9 atk. · 2 perd.",
+ "blk": 1,
+ "min": 37,
+ "fg": "4/7",
+ "line": "10 tšk. · 8 atk. · 1 perd.",
  "tag": "",
- "date": "2026-12-28",
- "date_lt": "gruodžio 28 d.",
- "photo": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5174954.png",
- "url": "https://andriuspanama.github.io/lt-ncaa-tracker/players/motiejus-krivas.html",
+ "date": "2026-12-29",
+ "date_lt": "gruodžio 29 d.",
+ "photo": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5245624.png",
+ "url": "https://andriuspanama.github.io/lt-ncaa-tracker/players/liutauras-lelevicius.html",
  "top3": [
   {
-   "id": "motiejus-krivas",
-   "name": "Motiejus Krivas",
-   "team": "Arizona Wildcats",
-   "opponent": "Incarnate Word Cardinals",
+   "id": "liutauras-lelevicius",
+   "name": "Liutauras Lelevičius",
+   "team": "Clemson Tigers",
+   "opponent": "Virginia Cavaliers",
    "home": true,
-   "vs": "prieš Incarnate Word Cardinals",
-   "result": "W",
-   "score": "91–61",
-   "pts": 17,
-   "reb": 9,
-   "ast": 2,
+   "vs": "prieš Virginia Cavaliers",
+   "result": "L",
+   "score": "65–74",
+   "pts": 10,
+   "reb": 8,
+   "ast": 1,
    "stl": 1,
-   "blk": 3,
-   "min": 22,
-   "fg": "6/11",
-   "line": "17 tšk. · 9 atk. · 2 perd.",
+   "blk": 1,
+   "min": 37,
+   "fg": "4/7",
+   "line": "10 tšk. · 8 atk. · 1 perd.",
    "tag": "",
-   "date": "2026-12-28",
-   "date_lt": "gruodžio 28 d.",
-   "photo": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5174954.png",
-   "url": "https://andriuspanama.github.io/lt-ncaa-tracker/players/motiejus-krivas.html"
+   "date": "2026-12-29",
+   "date_lt": "gruodžio 29 d.",
+   "photo": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5245624.png",
+   "url": "https://andriuspanama.github.io/lt-ncaa-tracker/players/liutauras-lelevicius.html"
   },
   {
-   "id": "ugnius-jarusevicius",
-   "name": "Ugnius Jaruševičius",
-   "team": "Arizona Wildcats",
-   "opponent": "Incarnate Word Cardinals",
+   "id": "ernas-valauskas",
+   "name": "Ernas Valauskas",
+   "team": "Dartmouth Big Green",
+   "opponent": "Stonehill Skyhawks",
    "home": true,
-   "vs": "prieš Incarnate Word Cardinals",
-   "result": "W",
-   "score": "91–61",
-   "pts": 4,
-   "reb": 0,
+   "vs": "prieš Stonehill Skyhawks",
+   "result": "L",
+   "score": "47–55",
+   "pts": 6,
+   "reb": 12,
+   "ast": 2,
+   "stl": 1,
+   "blk": 0,
+   "min": 23,
+   "fg": "2/9",
+   "line": "6 tšk. · 12 atk. · 2 perd.",
+   "tag": "",
+   "date": "2026-12-29",
+   "date_lt": "gruodžio 29 d.",
+   "photo": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5460683.png",
+   "url": "https://andriuspanama.github.io/lt-ncaa-tracker/players/ernas-valauskas.html"
+  },
+  {
+   "id": "kris-keinys",
+   "name": "Kris Keinys",
+   "team": "Houston Christian Huskies",
+   "opponent": "Oklahoma State Cowboys",
+   "home": false,
+   "vs": "@ Oklahoma State Cowboys",
+   "result": "L",
+   "score": "52–87",
+   "pts": 5,
+   "reb": 4,
    "ast": 1,
    "stl": 0,
    "blk": 0,
-   "min": 3,
-   "fg": "1/1",
-   "line": "4 tšk. · 0 atk. · 1 perd.",
+   "min": 21,
+   "fg": "2/3",
+   "line": "5 tšk. · 4 atk. · 1 perd.",
    "tag": "",
-   "date": "2026-12-28",
-   "date_lt": "gruodžio 28 d.",
-   "photo": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5108721.png",
-   "url": "https://andriuspanama.github.io/lt-ncaa-tracker/players/ugnius-jarusevicius.html"
-  },
-  {
-   "id": "domas-kauzonas",
-   "name": "Domas Kauzonas",
-   "team": "Longwood",
-   "opponent": "Lynchburg Hornets",
-   "home": true,
-   "vs": "prieš Lynchburg Hornets",
-   "result": "W",
-   "score": "109–49",
-   "pts": 3,
-   "reb": 2,
-   "ast": 0,
-   "stl": 0,
-   "blk": 0,
-   "min": 1,
-   "fg": "1/1",
-   "line": "3 tšk. · 2 atk. · 0 perd.",
-   "tag": "",
-   "date": "2026-12-28",
-   "date_lt": "gruodžio 28 d.",
-   "photo": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5176222.png",
-   "url": "https://andriuspanama.github.io/lt-ncaa-tracker/players/domas-kauzonas.html"
+   "date": "2026-12-29",
+   "date_lt": "gruodžio 29 d.",
+   "photo": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5174796.png",
+   "url": "https://andriuspanama.github.io/lt-ncaa-tracker/players/kris-keinys.html"
   }
  ],
  "games": [
   {
-   "team": "Arizona",
-   "opp": "Incarnate Word",
-   "home": true,
-   "result": "W",
-   "score": "91–61",
-   "players": [
-    "M. Krivas 17/9/2",
-    "U. Jaruševičius 4/0/1"
-   ]
-  },
-  {
-   "team": "Longwood",
-   "opp": "Lynchburg Hornets",
-   "home": true,
-   "result": "W",
-   "score": "109–49",
-   "players": [
-    "D. Kauzonas 3/2/0"
-   ]
-  }
- ],
- "upcoming": [
-  {
    "team": "Clemson",
    "opp": "Virginia",
    "home": true,
-   "when": "gruod. 29 d. 19:00",
+   "result": "L",
+   "score": "65–74",
    "players": [
-    "L. Lelevičius"
+    "L. Lelevičius 10/8/1"
    ]
   },
   {
    "team": "Dartmouth",
    "opp": "Stonehill",
    "home": true,
-   "when": "gruod. 29 d. 21:00",
+   "result": "L",
+   "score": "47–55",
    "players": [
-    "E. Valauskas"
+    "E. Valauskas 6/12/2"
    ]
   },
   {
    "team": "Houston Christian",
    "opp": "Oklahoma State",
    "home": false,
-   "when": "gruod. 29 d. 21:00",
+   "result": "L",
+   "score": "52–87",
    "players": [
-    "K. Keinys"
+    "K. Keinys 5/4/1"
    ]
   }
  ],
- "color": "cc0033",
+ "upcoming": [
+  {
+   "team": "Florida",
+   "opp": "Long Island University",
+   "home": true,
+   "when": "gruod. 30 d. 01:00",
+   "players": [
+    "A. Butajevas"
+   ]
+  },
+  {
+   "team": "South Carolina",
+   "opp": "South Carolina State",
+   "home": true,
+   "when": "gruod. 30 d. 01:00",
+   "players": [
+    "A. Bieliauskas"
+   ]
+  },
+  {
+   "team": "UMBC",
+   "opp": "Coppin State",
+   "home": true,
+   "when": "gruod. 30 d. 01:00",
+   "players": [
+    "R. Ciunys"
+   ]
+  }
+ ],
+ "color": "f56600",
  "site": "https://andriuspanama.github.io/lt-ncaa-tracker/index.html"
 }

@@ -218,5 +218,27 @@
   "tpa": 7,
   "ftm": 0,
   "fta": 0
+ },
+ {
+  "event_id": "401919855",
+  "date": "2026-12-29",
+  "opponent": "Stonehill Skyhawks",
+  "home": true,
+  "result": "L",
+  "score": "47-55",
+  "min": 23,
+  "pts": 6,
+  "reb": 12,
+  "ast": 2,
+  "stl": 1,
+  "blk": 0,
+  "to": 1,
+  "pf": 1,
+  "fgm": 2,
+  "fga": 9,
+  "tpm": 2,
+  "tpa": 6,
+  "ftm": 0,
+  "fta": 0
  }
 ]

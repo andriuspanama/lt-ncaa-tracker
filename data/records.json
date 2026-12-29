@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-29",
- "newest": "2026-12-28",
+ "newest": "2026-12-29",
  "players": {
   "motiejus-krivas": {
    "gp": 14,
@@ -277,7 +277,7 @@
    "new": []
   },
   "liutauras-lelevicius": {
-   "gp": 13,
+   "gp": 14,
    "records": {
     "pts": {
      "v": 21,
@@ -302,17 +302,17 @@
     },
     "stl": {
      "v": 1,
-     "date": "2026-12-15",
-     "eid": "401918080",
-     "opp": "South Carolina Gamecocks",
-     "home": false
+     "date": "2026-12-29",
+     "eid": "401918095",
+     "opp": "Virginia Cavaliers",
+     "home": true
     },
     "blk": {
      "v": 1,
-     "date": "2026-12-15",
-     "eid": "401918080",
-     "opp": "South Carolina Gamecocks",
-     "home": false
+     "date": "2026-12-29",
+     "eid": "401918095",
+     "opp": "Virginia Cavaliers",
+     "home": true
     },
     "tpm": {
      "v": 5,
@@ -2008,7 +2008,7 @@
    "new": []
   },
   "ernas-valauskas": {
-   "gp": 10,
+   "gp": 11,
    "records": {
     "pts": {
      "v": 24,
@@ -2018,10 +2018,10 @@
      "home": true
     },
     "reb": {
-     "v": 7,
-     "date": "2026-11-25",
-     "eid": "401920237",
-     "opp": "Holy Cross Crusaders",
+     "v": 12,
+     "date": "2026-12-29",
+     "eid": "401919855",
+     "opp": "Stonehill Skyhawks",
      "home": true
     },
     "ast": {
@@ -2058,10 +2058,18 @@
     "t3": 4,
     "ft": 1
    },
-   "new": []
+   "new": [
+    {
+     "stat": "reb",
+     "v": 12,
+     "prev": 7,
+     "date": "2026-12-29",
+     "opp": "Stonehill Skyhawks"
+    }
+   ]
   },
   "kris-keinys": {
-   "gp": 12,
+   "gp": 13,
    "records": {
     "pts": {
      "v": 12,
