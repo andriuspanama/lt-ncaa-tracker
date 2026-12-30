@@ -5824,9 +5824,9 @@
   "team": "California",
   "opponent": "North Carolina Tar Heels",
   "home": false,
-  "state": "pre",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "62",
+  "against": "79",
   "opp_rank": null
  },
  {
@@ -5835,7 +5835,7 @@
   "team": "Mercer",
   "opponent": "East Tennessee State Buccaneers",
   "home": true,
-  "state": "pre",
+  "state": "in",
   "for": null,
   "against": null,
   "opp_rank": null
@@ -5846,7 +5846,7 @@
   "team": "Northern Illinois Huskies",
   "opponent": "Youngstown State Penguins",
   "home": false,
-  "state": "pre",
+  "state": "in",
   "for": null,
   "against": null,
   "opp_rank": null
@@ -5857,7 +5857,7 @@
   "team": "VMI Keydets",
   "opponent": "Furman Paladins",
   "home": true,
-  "state": "pre",
+  "state": "in",
   "for": null,
   "against": null,
   "opp_rank": null

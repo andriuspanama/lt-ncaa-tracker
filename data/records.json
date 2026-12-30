@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-30",
- "newest": "2026-12-29",
+ "newest": "2026-12-30",
  "players": {
   "motiejus-krivas": {
    "gp": 14,
@@ -915,14 +915,14 @@
    "new": []
   },
   "dominykas-daubaris": {
-   "gp": 12,
+   "gp": 13,
    "records": {
     "pts": {
-     "v": 9,
-     "date": "2026-11-19",
-     "eid": "401918056",
-     "opp": "East Texas A&M Lions",
-     "home": true
+     "v": 15,
+     "date": "2026-12-30",
+     "eid": "401918096",
+     "opp": "North Carolina Tar Heels",
+     "home": false
     },
     "reb": {
      "v": 11,
@@ -964,7 +964,15 @@
     "b3": 2,
     "s3": 2
    },
-   "new": []
+   "new": [
+    {
+     "stat": "pts",
+     "v": 15,
+     "prev": 9,
+     "date": "2026-12-30",
+     "opp": "North Carolina Tar Heels"
+    }
+   ]
   },
   "matas-deniusas": {
    "gp": 12,
@@ -1020,7 +1028,7 @@
    "new": []
   },
   "nojus-indrusaitis": {
-   "gp": 13,
+   "gp": 14,
    "records": {
     "pts": {
      "v": 30,
@@ -1052,9 +1060,9 @@
     },
     "blk": {
      "v": 1,
-     "date": "2026-11-28",
-     "eid": "401916308",
-     "opp": "Minnesota Golden Gophers",
+     "date": "2026-12-30",
+     "eid": "401918096",
+     "opp": "North Carolina Tar Heels",
      "home": false
     },
     "tpm": {
@@ -1868,15 +1876,7 @@
     "dd": 1,
     "p20": 2
    },
-   "new": [
-    {
-     "stat": "pts",
-     "v": 21,
-     "prev": 20,
-     "date": "2026-12-22",
-     "opp": "Davidson Wildcats"
-    }
-   ]
+   "new": []
   },
   "matas-vokietaitis": {
    "gp": 14,

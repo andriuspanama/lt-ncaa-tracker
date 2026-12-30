@@ -663,37 +663,36 @@
    ]
   },
   "dominykas-daubaris": {
-   "gp": 12,
+   "gp": 13,
    "season": {
-    "ppg": 4.1,
-    "mpg": 13.9,
-    "rpg": 3.3,
-    "apg": 0.7,
-    "imp": 5.4,
-    "fga": 2.3
+    "ppg": 4.9,
+    "mpg": 14.5,
+    "rpg": 3.5,
+    "apg": 0.6,
+    "imp": 6.0,
+    "fga": 2.8
    },
    "last5": {
-    "ppg": 3.2,
-    "mpg": 13.0,
-    "rpg": 2.4,
-    "apg": 0.4,
-    "imp": 3.3,
-    "fga": 1.8
+    "ppg": 5.2,
+    "mpg": 14.2,
+    "rpg": 3.0,
+    "apg": 0.2,
+    "imp": 5.1,
+    "fga": 3.0
    },
    "prev": {
-    "ppg": 4.7,
-    "mpg": 14.6,
-    "rpg": 4.0,
+    "ppg": 4.8,
+    "mpg": 14.8,
+    "rpg": 3.8,
     "apg": 0.9,
-    "imp": 7.0,
-    "fga": 2.7
+    "imp": 6.6,
+    "fga": 2.8
    },
-   "d_imp": -2.2,
-   "d_ppg": -0.9,
-   "d_mpg": -0.9,
+   "d_imp": -0.9,
+   "d_ppg": 0.3,
+   "d_mpg": -0.3,
    "tags": [],
    "spark": [
-    3,
     9,
     7,
     6,
@@ -702,7 +701,8 @@
     4,
     0,
     5,
-    2
+    2,
+    15
    ]
   },
   "matas-deniusas": {
@@ -749,37 +749,36 @@
    ]
   },
   "nojus-indrusaitis": {
-   "gp": 13,
+   "gp": 14,
    "season": {
-    "ppg": 16.8,
-    "mpg": 30.4,
+    "ppg": 16.4,
+    "mpg": 30.2,
     "rpg": 3.3,
-    "apg": 2.6,
-    "imp": 13.2,
-    "fga": 11.8
+    "apg": 2.4,
+    "imp": 12.1,
+    "fga": 12.1
    },
    "last5": {
     "ppg": 16.2,
-    "mpg": 31.6,
-    "rpg": 2.8,
-    "apg": 3.2,
-    "imp": 12.7,
-    "fga": 11.6
-   },
-   "prev": {
-    "ppg": 17.2,
-    "mpg": 29.6,
-    "rpg": 3.6,
+    "mpg": 30.8,
+    "rpg": 2.6,
     "apg": 2.2,
-    "imp": 13.5,
+    "imp": 11.2,
     "fga": 12.0
    },
-   "d_imp": -0.5,
-   "d_ppg": -0.6,
-   "d_mpg": 1.2,
+   "prev": {
+    "ppg": 16.4,
+    "mpg": 29.9,
+    "rpg": 3.7,
+    "apg": 2.6,
+    "imp": 12.6,
+    "fga": 12.2
+   },
+   "d_imp": -0.9,
+   "d_ppg": -0.2,
+   "d_mpg": 0.6,
    "tags": [],
    "spark": [
-    13,
     21,
     23,
     18,
@@ -788,7 +787,8 @@
     11,
     24,
     21,
-    15
+    15,
+    10
    ]
   },
   "gabrielius-jokubauskas": {
@@ -1504,7 +1504,7 @@
   "gediminas-alisas",
   "alex-bieliauskas",
   "augustinas-kiudulas",
-  "dominykas-daubaris"
+  "paulius-murauskas"
  ],
  "tags": {
   "progress": [

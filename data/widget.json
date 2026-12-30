@@ -1,274 +1,118 @@
 {
- "updated": "2026-12-30T14:49+00:00",
+ "updated": "2026-12-30T23:34+00:00",
  "title": "Vakaro žaidėjas",
- "id": "mantas-juzenas",
- "name": "Mantas Juzėnas",
- "team": "Saint Mary's",
- "opponent": "Princeton Tigers",
- "home": true,
- "vs": "prieš Princeton Tigers",
- "result": "W",
- "score": "97–87",
- "pts": 23,
- "reb": 11,
- "ast": 3,
- "stl": 1,
+ "id": "dominykas-daubaris",
+ "name": "Dominykas Daubaris",
+ "team": "California",
+ "opponent": "North Carolina Tar Heels",
+ "home": false,
+ "vs": "@ North Carolina Tar Heels",
+ "result": "L",
+ "score": "62–79",
+ "pts": 15,
+ "reb": 5,
+ "ast": 0,
+ "stl": 0,
  "blk": 2,
- "min": 38,
+ "min": 22,
  "fg": "6/9",
- "line": "23 tšk. · 11 atk. · 3 perd.",
- "tag": "DOUBLE-DOUBLE",
- "date": "2026-12-29",
- "date_lt": "gruodžio 29 d.",
- "photo": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5313030.png",
- "url": "https://andriuspanama.github.io/lt-ncaa-tracker/players/mantas-juzenas.html",
+ "line": "15 tšk. · 5 atk. · 0 perd.",
+ "tag": "",
+ "date": "2026-12-30",
+ "date_lt": "gruodžio 30 d.",
+ "photo": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5351299.png",
+ "url": "https://andriuspanama.github.io/lt-ncaa-tracker/players/dominykas-daubaris.html",
  "top3": [
   {
-   "id": "mantas-juzenas",
-   "name": "Mantas Juzėnas",
-   "team": "Saint Mary's",
-   "opponent": "Princeton Tigers",
-   "home": true,
-   "vs": "prieš Princeton Tigers",
-   "result": "W",
-   "score": "97–87",
-   "pts": 23,
-   "reb": 11,
-   "ast": 3,
-   "stl": 1,
-   "blk": 2,
-   "min": 38,
-   "fg": "6/9",
-   "line": "23 tšk. · 11 atk. · 3 perd.",
-   "tag": "DOUBLE-DOUBLE",
-   "date": "2026-12-29",
-   "date_lt": "gruodžio 29 d.",
-   "photo": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5313030.png",
-   "url": "https://andriuspanama.github.io/lt-ncaa-tracker/players/mantas-juzenas.html"
-  },
-  {
-   "id": "dovydas-butka",
-   "name": "Dovydas Butka",
-   "team": "Boise State",
-   "opponent": "Lamar Cardinals",
-   "home": true,
-   "vs": "prieš Lamar Cardinals",
-   "result": "W",
-   "score": "118–106",
-   "pts": 25,
-   "reb": 12,
-   "ast": 1,
-   "stl": 1,
-   "blk": 0,
-   "min": 33,
-   "fg": "9/12",
-   "line": "25 tšk. · 12 atk. · 1 perd.",
-   "tag": "DOUBLE-DOUBLE",
-   "date": "2026-12-29",
-   "date_lt": "gruodžio 29 d.",
-   "photo": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5240935.png",
-   "url": "https://andriuspanama.github.io/lt-ncaa-tracker/players/dovydas-butka.html"
-  },
-  {
-   "id": "matas-vokietaitis",
-   "name": "Matas Vokietaitis",
-   "team": "Texas",
-   "opponent": "East Texas A&M Lions",
-   "home": true,
-   "vs": "prieš East Texas A&M Lions",
-   "result": "W",
-   "score": "97–66",
-   "pts": 22,
-   "reb": 11,
-   "ast": 2,
+   "id": "dominykas-daubaris",
+   "name": "Dominykas Daubaris",
+   "team": "California",
+   "opponent": "North Carolina Tar Heels",
+   "home": false,
+   "vs": "@ North Carolina Tar Heels",
+   "result": "L",
+   "score": "62–79",
+   "pts": 15,
+   "reb": 5,
+   "ast": 0,
    "stl": 0,
+   "blk": 2,
+   "min": 22,
+   "fg": "6/9",
+   "line": "15 tšk. · 5 atk. · 0 perd.",
+   "tag": "",
+   "date": "2026-12-30",
+   "date_lt": "gruodžio 30 d.",
+   "photo": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5351299.png",
+   "url": "https://andriuspanama.github.io/lt-ncaa-tracker/players/dominykas-daubaris.html"
+  },
+  {
+   "id": "nojus-indrusaitis",
+   "name": "Nojus Indrušaitis",
+   "team": "California",
+   "opponent": "North Carolina Tar Heels",
+   "home": false,
+   "vs": "@ North Carolina Tar Heels",
+   "result": "L",
+   "score": "62–79",
+   "pts": 10,
+   "reb": 3,
+   "ast": 0,
+   "stl": 1,
    "blk": 1,
-   "min": 27,
-   "fg": "7/8",
-   "line": "22 tšk. · 11 atk. · 2 perd.",
-   "tag": "DOUBLE-DOUBLE",
-   "date": "2026-12-29",
-   "date_lt": "gruodžio 29 d.",
-   "photo": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5239838.png",
-   "url": "https://andriuspanama.github.io/lt-ncaa-tracker/players/matas-vokietaitis.html"
+   "min": 28,
+   "fg": "2/16",
+   "line": "10 tšk. · 3 atk. · 0 perd.",
+   "tag": "",
+   "date": "2026-12-30",
+   "date_lt": "gruodžio 30 d.",
+   "photo": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5101664.png",
+   "url": "https://andriuspanama.github.io/lt-ncaa-tracker/players/nojus-indrusaitis.html"
   }
  ],
  "games": [
   {
-   "team": "Saint Mary's",
-   "opp": "Princeton",
-   "home": true,
-   "result": "W",
-   "score": "97–87",
-   "players": [
-    "M. Juzėnas 23/11/3"
-   ]
-  },
-  {
-   "team": "Boise State",
-   "opp": "Lamar",
-   "home": true,
-   "result": "W",
-   "score": "118–106",
-   "players": [
-    "D. Butka 25/12/1"
-   ]
-  },
-  {
-   "team": "Texas",
-   "opp": "East Texas A&M",
-   "home": true,
-   "result": "W",
-   "score": "97–66",
-   "players": [
-    "M. Vokietaitis 22/11/2",
-    "M. Laurenčikas 0/0/0"
-   ]
-  },
-  {
-   "team": "Arizona State",
-   "opp": "Southern Illinois",
-   "home": true,
-   "result": "W",
-   "score": "92–71",
-   "players": [
-    "P. Murauskas 20/12/4",
-    "J. Rudaitis 0/1/1"
-   ]
-  },
-  {
-   "team": "Clemson",
-   "opp": "Virginia",
-   "home": true,
-   "result": "L",
-   "score": "65–74",
-   "players": [
-    "L. Lelevičius 10/8/1"
-   ]
-  },
-  {
-   "team": "Iowa State",
-   "opp": "New Hampshire",
-   "home": true,
-   "result": "W",
-   "score": "97–41",
-   "players": [
-    "D. Pleta 4/7/2"
-   ]
-  },
-  {
-   "team": "Dartmouth",
-   "opp": "Stonehill",
-   "home": true,
-   "result": "L",
-   "score": "47–55",
-   "players": [
-    "E. Valauskas 6/12/2"
-   ]
-  },
-  {
-   "team": "South Dakota",
-   "opp": "Iowa",
+   "team": "California",
+   "opp": "North Carolina",
    "home": false,
    "result": "L",
-   "score": "45–72",
+   "score": "62–79",
    "players": [
-    "V. Buzelis 10/3/0",
-    "K. Kublickas 4/2/5"
-   ]
-  },
-  {
-   "team": "Houston Christian",
-   "opp": "Oklahoma State",
-   "home": false,
-   "result": "L",
-   "score": "52–87",
-   "players": [
-    "K. Keinys 5/4/1"
-   ]
-  },
-  {
-   "team": "South Carolina",
-   "opp": "South Carolina State",
-   "home": true,
-   "result": "W",
-   "score": "99–63",
-   "players": [
-    "A. Bieliauskas 6/5/2"
-   ]
-  },
-  {
-   "team": "Stephen F. Austin",
-   "opp": "Northwestern State",
-   "home": true,
-   "result": "L",
-   "score": "73–74",
-   "players": [
-    "G. Alisas 2/1/0"
-   ]
-  },
-  {
-   "team": "UMBC",
-   "opp": "Coppin State",
-   "home": true,
-   "result": "L",
-   "score": "63–75",
-   "players": [
-    "R. Ciunys 1/7/0"
-   ]
-  },
-  {
-   "team": "Quinnipiac",
-   "opp": "Rider",
-   "home": false,
-   "result": "W",
-   "score": "70–61",
-   "players": [
-    "N. Cholevinskas 0/1/0"
-   ]
-  },
-  {
-   "team": "Florida",
-   "opp": "Long Island University",
-   "home": true,
-   "result": "W",
-   "score": "77–48",
-   "players": [
-    "A. Butajevas 0/3/0"
+    "D. Daubaris 15/5/0",
+    "N. Indrušaitis 10/3/0"
    ]
   }
  ],
  "upcoming": [
   {
-   "team": "California",
-   "opp": "North Carolina",
-   "home": false,
-   "when": "gruod. 30 d. 23:00",
-   "players": [
-    "D. Daubaris",
-    "N. Indrušaitis",
-    "M. Kočanas"
-   ]
-  },
-  {
-   "team": "Mercer",
-   "opp": "East Tennessee State",
+   "team": "Northern Kentucky",
+   "opp": "IU Indianapolis",
    "home": true,
-   "when": "gruod. 31 d. 01:00",
+   "when": "gruod. 31 d. 02:00",
    "players": [
-    "P. Padegimas"
+    "G. Jokubauskas"
    ]
   },
   {
-   "team": "Northern Illinois",
-   "opp": "Youngstown State",
+   "team": "Rhode Island",
+   "opp": "Saint Joseph's",
    "home": false,
-   "when": "gruod. 31 d. 01:00",
+   "when": "gruod. 31 d. 02:00",
    "players": [
-    "M. Ivanauskas"
+    "N. Raupelis",
+    "M. Deniušas"
+   ]
+  },
+  {
+   "team": "Wright State",
+   "opp": "Cleveland State",
+   "home": false,
+   "when": "gruod. 31 d. 02:00",
+   "players": [
+    "D. Pangonis"
    ]
   }
  ],
- "color": "d80024",
+ "color": "041e42",
  "site": "https://andriuspanama.github.io/lt-ncaa-tracker/index.html"
 }
