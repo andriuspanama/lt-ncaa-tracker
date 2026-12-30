@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T21:20+00:00",
+ "updated": "2026-12-30T02:50+00:00",
  "title": "Vakaro žaidėjas",
  "id": "liutauras-lelevicius",
  "name": "Liutauras Lelevičius",
@@ -127,30 +127,32 @@
  ],
  "upcoming": [
   {
-   "team": "Florida",
-   "opp": "Long Island University",
+   "team": "Saint Mary's",
+   "opp": "Princeton",
    "home": true,
-   "when": "gruod. 30 d. 01:00",
+   "when": "gruod. 30 d. 05:00",
    "players": [
-    "A. Butajevas"
+    "M. Juzėnas"
    ]
   },
   {
-   "team": "South Carolina",
-   "opp": "South Carolina State",
-   "home": true,
-   "when": "gruod. 30 d. 01:00",
+   "team": "California",
+   "opp": "North Carolina",
+   "home": false,
+   "when": "gruod. 30 d. 23:00",
    "players": [
-    "A. Bieliauskas"
+    "D. Daubaris",
+    "N. Indrušaitis",
+    "M. Kočanas"
    ]
   },
   {
-   "team": "UMBC",
-   "opp": "Coppin State",
+   "team": "Mercer",
+   "opp": "East Tennessee State",
    "home": true,
-   "when": "gruod. 30 d. 01:00",
+   "when": "gruod. 31 d. 01:00",
    "players": [
-    "R. Ciunys"
+    "P. Padegimas"
    ]
   }
  ],
