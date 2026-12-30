@@ -306,5 +306,27 @@
   "tpa": 0,
   "ftm": 5,
   "fta": 9
+ },
+ {
+  "event_id": "401925019",
+  "date": "2026-12-29",
+  "opponent": "Lamar Cardinals",
+  "home": true,
+  "result": "W",
+  "score": "118-106",
+  "min": 33,
+  "pts": 25,
+  "reb": 12,
+  "ast": 1,
+  "stl": 1,
+  "blk": 0,
+  "to": 2,
+  "pf": 2,
+  "fgm": 9,
+  "fga": 12,
+  "tpm": 0,
+  "tpa": 0,
+  "ftm": 7,
+  "fta": 9
  }
 ]

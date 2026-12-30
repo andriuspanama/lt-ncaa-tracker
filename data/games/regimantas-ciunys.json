@@ -240,5 +240,27 @@
   "tpa": 1,
   "ftm": 0,
   "fta": 0
+ },
+ {
+  "event_id": "401921092",
+  "date": "2026-12-29",
+  "opponent": "Coppin State Eagles",
+  "home": true,
+  "result": "L",
+  "score": "63-75",
+  "min": 16,
+  "pts": 1,
+  "reb": 7,
+  "ast": 0,
+  "stl": 0,
+  "blk": 0,
+  "to": 1,
+  "pf": 1,
+  "fgm": 0,
+  "fga": 2,
+  "tpm": 0,
+  "tpa": 0,
+  "ftm": 1,
+  "fta": 4
  }
 ]

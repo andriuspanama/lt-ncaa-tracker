@@ -351,6 +351,28 @@
     "link": "http://www.espn.com/ncb/recap?gameId=401921738",
     "player": "paulius-murauskas"
    }
+  ],
+  "401917591": [
+   {
+    "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1230/335104f5-fcda-4aca-adea-6a4be2708f6d/335104f5-fcda-4aca-adea-6a4be2708f6d.jpg",
+    "caption": "Princeton Tigers vs. Saint Mary's Gaels: Game Highlights Princeton Tigers vs. Saint Mary's Gaels: Game Highlights",
+    "credit": null,
+    "w": 576,
+    "h": 324,
+    "link": "http://www.espn.com/ncb/recap?gameId=401917591",
+    "player": "mantas-juzenas"
+   }
+  ],
+  "401906875": [
+   {
+    "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1230/99de78cf-3d50-4955-b002-110067bd3489/99de78cf-3d50-4955-b002-110067bd3489.jpg",
+    "caption": "East Texas A&M Lions vs. Texas Longhorns: Game Highlights East Texas A&M Lions vs. Texas Longhorns: Game Highlights",
+    "credit": null,
+    "w": 576,
+    "h": 324,
+    "link": "http://www.espn.com/ncb/recap?gameId=401906875",
+    "player": "matas-vokietaitis"
+   }
   ]
  },
  "checked": {
@@ -732,7 +754,18 @@
   "401909749": "2026-12-30",
   "401918095": "2026-12-30",
   "401919855": "2026-12-30",
-  "401919046": "2026-12-30"
+  "401919046": "2026-12-30",
+  "401920958": "2026-12-30",
+  "401906778": "2026-12-30",
+  "401925082": "2026-12-30",
+  "401921824": "2026-12-30",
+  "401925019": "2026-12-30",
+  "401920731": "2026-12-30",
+  "401924864": "2026-12-30",
+  "401921092": "2026-12-30",
+  "401917591": "2026-12-30",
+  "401906875": "2026-12-30",
+  "401909782": "2026-12-30"
  },
  "videos": {
   "401920692": [
@@ -1230,6 +1263,16 @@
     "src": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1222/29115a73-1c93-4a4b-b480-d3cfafde52c9/29115a73-1c93-4a4b-b480-d3cfafde52c9.mp4",
     "link": "https://www.espn.com/video/clip/_/id/50853368/titas-sargiunas-somehow-gets-1-fall"
    }
+  ],
+  "401920958": [
+   {
+    "player": "paulius-murauskas",
+    "headline": "Paulius Murauskas throws down big slam dunk vs. Southern Illinois Salukis",
+    "duration": 17,
+    "thumb": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1230/7f591061-e9cd-4b5b-899a-040f6bf34d83/7f591061-e9cd-4b5b-899a-040f6bf34d83.jpg",
+    "src": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1230/7f591061-e9cd-4b5b-899a-040f6bf34d83/7f591061-e9cd-4b5b-899a-040f6bf34d83.mp4",
+    "link": "https://www.espn.com/video/clip/_/id/50916447/paulius-murauskas-throws-big-slam-dunk-vs-southern-illinois-salukis"
+   }
   ]
  },
  "news": {
@@ -1553,6 +1596,27 @@
     "player": "motiejus-krivas",
     "headline": "Derek Dixon scores 21 points, No. 11 Arizona blows out Incarnate Word 91-61",
     "link": "http://www.espn.com/ncb/recap?gameId=401909749"
+   }
+  ],
+  "401925019": [
+   {
+    "player": "dovydas-butka",
+    "headline": "Boise State defeats Lamar 118-106",
+    "link": "http://www.espn.com/ncb/recap?gameId=401925019"
+   }
+  ],
+  "401917591": [
+   {
+    "player": "mantas-juzenas",
+    "headline": "Juzenas' 23 help Saint Mary's (CA) down Princeton 97-87",
+    "link": "http://www.espn.com/ncb/recap?gameId=401917591"
+   }
+  ],
+  "401906875": [
+   {
+    "player": "matas-vokietaitis",
+    "headline": "Vokietaitis has 22 points and 11 rebounds, leading No. 2 Texas to a 97-66 win over East Texas A&M",
+    "link": "http://www.espn.com/ncb/recap?gameId=401906875"
    }
   ]
  }

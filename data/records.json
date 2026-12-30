@@ -102,7 +102,7 @@
    "new": []
   },
   "paulius-murauskas": {
-   "gp": 13,
+   "gp": 14,
    "records": {
     "pts": {
      "v": 33,
@@ -148,8 +148,8 @@
     }
    },
    "counts": {
-    "dd": 6,
-    "p20": 13,
+    "dd": 7,
+    "p20": 14,
     "p30": 2,
     "t3": 2,
     "b3": 1,
@@ -158,7 +158,7 @@
    "new": []
   },
   "jokubas-rudaitis": {
-   "gp": 4,
+   "gp": 5,
    "records": {
     "pts": {
      "v": 2,
@@ -169,16 +169,16 @@
     },
     "reb": {
      "v": 1,
-     "date": "2026-11-06",
-     "eid": "401921732",
-     "opp": "Northern Colorado Bears",
+     "date": "2026-12-29",
+     "eid": "401920958",
+     "opp": "Southern Illinois Salukis",
      "home": true
     },
     "ast": {
      "v": 1,
-     "date": "2026-11-10",
-     "eid": "401921733",
-     "opp": "Hofstra Pride",
+     "date": "2026-12-29",
+     "eid": "401920958",
+     "opp": "Southern Illinois Salukis",
      "home": true
     },
     "stl": {
@@ -193,7 +193,7 @@
    "new": []
   },
   "arturas-butajevas": {
-   "gp": 6,
+   "gp": 7,
    "records": {
     "pts": {
      "v": 4,
@@ -331,7 +331,7 @@
    "new": []
   },
   "gediminas-alisas": {
-   "gp": 13,
+   "gp": 14,
    "records": {
     "pts": {
      "v": 18,
@@ -454,7 +454,7 @@
    "new": []
   },
   "alex-bieliauskas": {
-   "gp": 13,
+   "gp": 14,
    "records": {
     "pts": {
      "v": 25,
@@ -602,14 +602,14 @@
    "new": []
   },
   "dovydas-butka": {
-   "gp": 14,
+   "gp": 15,
    "records": {
     "pts": {
-     "v": 22,
-     "date": "2026-12-05",
-     "eid": "401919035",
-     "opp": "Wichita State Shockers",
-     "home": false
+     "v": 25,
+     "date": "2026-12-29",
+     "eid": "401925019",
+     "opp": "Lamar Cardinals",
+     "home": true
     },
     "reb": {
      "v": 14,
@@ -648,11 +648,19 @@
     }
    },
    "counts": {
-    "dd": 3,
-    "p20": 3,
+    "dd": 4,
+    "p20": 4,
     "s3": 1
    },
-   "new": []
+   "new": [
+    {
+     "stat": "pts",
+     "v": 25,
+     "prev": 22,
+     "date": "2026-12-29",
+     "opp": "Lamar Cardinals"
+    }
+   ]
   },
   "dovydas-buika": {
    "gp": 3,
@@ -718,7 +726,7 @@
    "new": []
   },
   "vince-buzelis": {
-   "gp": 16,
+   "gp": 17,
    "records": {
     "pts": {
      "v": 26,
@@ -772,7 +780,7 @@
    "new": []
   },
   "nedas-cholevinskas": {
-   "gp": 12,
+   "gp": 13,
    "records": {
     "pts": {
      "v": 8,
@@ -865,7 +873,7 @@
    "new": []
   },
   "regimantas-ciunys": {
-   "gp": 11,
+   "gp": 12,
    "records": {
     "pts": {
      "v": 11,
@@ -876,9 +884,9 @@
     },
     "reb": {
      "v": 7,
-     "date": "2026-12-08",
-     "eid": "401921090",
-     "opp": "Bucknell Bison",
+     "date": "2026-12-29",
+     "eid": "401921092",
+     "opp": "Coppin State Eagles",
      "home": true
     },
     "ast": {
@@ -1152,7 +1160,7 @@
    "new": []
   },
   "mantas-juzenas": {
-   "gp": 15,
+   "gp": 16,
    "records": {
     "pts": {
      "v": 32,
@@ -1163,10 +1171,10 @@
     },
     "reb": {
      "v": 11,
-     "date": "2026-12-12",
-     "eid": "401917568",
-     "opp": "New Mexico Lobos",
-     "home": false
+     "date": "2026-12-29",
+     "eid": "401917591",
+     "opp": "Princeton Tigers",
+     "home": true
     },
     "ast": {
      "v": 10,
@@ -1183,10 +1191,10 @@
      "home": true
     },
     "blk": {
-     "v": 1,
-     "date": "2026-11-27",
-     "eid": "401921718",
-     "opp": "Texas Longhorns",
+     "v": 2,
+     "date": "2026-12-29",
+     "eid": "401917591",
+     "opp": "Princeton Tigers",
      "home": true
     },
     "tpm": {
@@ -1198,11 +1206,11 @@
     }
    },
    "counts": {
-    "dd": 5,
-    "p20": 8,
+    "dd": 6,
+    "p20": 9,
     "p30": 1,
     "t3": 8,
-    "ft": 3
+    "ft": 4
    },
    "new": []
   },
@@ -1379,7 +1387,7 @@
    "new": []
   },
   "kajus-kublickas": {
-   "gp": 15,
+   "gp": 16,
    "records": {
     "pts": {
      "v": 20,
@@ -1411,10 +1419,10 @@
     },
     "blk": {
      "v": 1,
-     "date": "2026-11-04",
-     "eid": "401928811",
-     "opp": "Northern Kentucky Norse",
-     "home": true
+     "date": "2026-12-29",
+     "eid": "401920731",
+     "opp": "Iowa Hawkeyes",
+     "home": false
     },
     "tpm": {
      "v": 3,
@@ -1432,7 +1440,7 @@
    "new": []
   },
   "mantas-laurencikas": {
-   "gp": 5,
+   "gp": 6,
    "records": {
     "pts": {
      "v": 2,
@@ -1595,7 +1603,7 @@
    "new": []
   },
   "dominykas-pleta": {
-   "gp": 11,
+   "gp": 12,
    "records": {
     "pts": {
      "v": 15,
@@ -1627,10 +1635,10 @@
     },
     "blk": {
      "v": 1,
-     "date": "2026-11-27",
-     "eid": "401920533",
-     "opp": "St. John's Red Storm",
-     "home": false
+     "date": "2026-12-29",
+     "eid": "401909782",
+     "opp": "New Hampshire Wildcats",
+     "home": true
     }
    },
    "counts": {
@@ -1871,7 +1879,7 @@
    ]
   },
   "matas-vokietaitis": {
-   "gp": 13,
+   "gp": 14,
    "records": {
     "pts": {
      "v": 29,
@@ -1910,8 +1918,8 @@
     }
    },
    "counts": {
-    "dd": 7,
-    "p20": 6,
+    "dd": 8,
+    "p20": 7,
     "s3": 1
    },
    "new": []

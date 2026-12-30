@@ -5,8 +5,8 @@
    {
     "cat": "ppg",
     "label": "Taškai per rungtynes",
-    "value": 25.307692,
-    "rank": 7
+    "value": 24.928572,
+    "rank": 10
    }
   ],
   "motiejus-krivas": [
@@ -14,7 +14,7 @@
     "cat": "rpg",
     "label": "Atkovoti kamuoliai per rungtynes",
     "value": 10.5,
-    "rank": 15
+    "rank": 17
    }
   ]
  },
@@ -54,7 +54,7 @@
    ],
    [
     "Jeremy Fears Jr.",
-    9.384615
+    9.928572
    ],
    [
     "Semaj Marshall",

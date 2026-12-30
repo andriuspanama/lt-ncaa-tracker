@@ -5692,9 +5692,9 @@
   "team": "Florida Gators",
   "opponent": "Long Island University Sharks",
   "home": true,
-  "state": "pre",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "77",
+  "against": "48",
   "opp_rank": null
  },
  {
@@ -5703,9 +5703,9 @@
   "team": "South Carolina",
   "opponent": "South Carolina State Bulldogs",
   "home": true,
-  "state": "pre",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "99",
+  "against": "63",
   "opp_rank": null
  },
  {
@@ -5714,9 +5714,9 @@
   "team": "UMBC",
   "opponent": "Coppin State Eagles",
   "home": true,
-  "state": "pre",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "63",
+  "against": "75",
   "opp_rank": null
  },
  {
@@ -5725,9 +5725,9 @@
   "team": "Quinnipiac",
   "opponent": "Rider Broncs",
   "home": false,
-  "state": "pre",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "70",
+  "against": "61",
   "opp_rank": null
  },
  {
@@ -5736,9 +5736,9 @@
   "team": "Stephen F. Austin",
   "opponent": "Northwestern State Demons",
   "home": true,
-  "state": "pre",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "73",
+  "against": "74",
   "opp_rank": null
  },
  {
@@ -5747,9 +5747,9 @@
   "team": "Iowa State",
   "opponent": "New Hampshire Wildcats",
   "home": true,
-  "state": "pre",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "97",
+  "against": "41",
   "opp_rank": null
  },
  {
@@ -5758,9 +5758,9 @@
   "team": "Texas",
   "opponent": "East Texas A&M Lions",
   "home": true,
-  "state": "pre",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "97",
+  "against": "66",
   "opp_rank": null
  },
  {
@@ -5769,9 +5769,9 @@
   "team": "South Dakota",
   "opponent": "Iowa Hawkeyes",
   "home": false,
-  "state": "pre",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "45",
+  "against": "72",
   "opp_rank": null
  },
  {
@@ -5780,9 +5780,9 @@
   "team": "Arizona State Sun Devils",
   "opponent": "Southern Illinois Salukis",
   "home": true,
-  "state": "pre",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "92",
+  "against": "71",
   "opp_rank": null
  },
  {
@@ -5791,9 +5791,9 @@
   "team": "Boise State",
   "opponent": "Lamar Cardinals",
   "home": true,
-  "state": "pre",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "118",
+  "against": "106",
   "opp_rank": null
  },
  {
@@ -5802,9 +5802,9 @@
   "team": "New Mexico",
   "opponent": "Northern New Mexico Eagles",
   "home": true,
-  "state": "pre",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "120",
+  "against": "58",
   "opp_rank": null
  },
  {
@@ -5813,9 +5813,9 @@
   "team": "Saint Mary's",
   "opponent": "Princeton Tigers",
   "home": true,
-  "state": "pre",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "97",
+  "against": "87",
   "opp_rank": null
  },
  {

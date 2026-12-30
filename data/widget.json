@@ -1,99 +1,141 @@
 {
- "updated": "2026-12-30T02:50+00:00",
+ "updated": "2026-12-30T12:01+00:00",
  "title": "Vakaro žaidėjas",
- "id": "liutauras-lelevicius",
- "name": "Liutauras Lelevičius",
- "team": "Clemson Tigers",
- "opponent": "Virginia Cavaliers",
+ "id": "mantas-juzenas",
+ "name": "Mantas Juzėnas",
+ "team": "Saint Mary's",
+ "opponent": "Princeton Tigers",
  "home": true,
- "vs": "prieš Virginia Cavaliers",
- "result": "L",
- "score": "65–74",
- "pts": 10,
- "reb": 8,
- "ast": 1,
+ "vs": "prieš Princeton Tigers",
+ "result": "W",
+ "score": "97–87",
+ "pts": 23,
+ "reb": 11,
+ "ast": 3,
  "stl": 1,
- "blk": 1,
- "min": 37,
- "fg": "4/7",
- "line": "10 tšk. · 8 atk. · 1 perd.",
- "tag": "",
+ "blk": 2,
+ "min": 38,
+ "fg": "6/9",
+ "line": "23 tšk. · 11 atk. · 3 perd.",
+ "tag": "DOUBLE-DOUBLE",
  "date": "2026-12-29",
  "date_lt": "gruodžio 29 d.",
- "photo": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5245624.png",
- "url": "https://andriuspanama.github.io/lt-ncaa-tracker/players/liutauras-lelevicius.html",
+ "photo": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5313030.png",
+ "url": "https://andriuspanama.github.io/lt-ncaa-tracker/players/mantas-juzenas.html",
  "top3": [
   {
-   "id": "liutauras-lelevicius",
-   "name": "Liutauras Lelevičius",
-   "team": "Clemson Tigers",
-   "opponent": "Virginia Cavaliers",
+   "id": "mantas-juzenas",
+   "name": "Mantas Juzėnas",
+   "team": "Saint Mary's",
+   "opponent": "Princeton Tigers",
    "home": true,
-   "vs": "prieš Virginia Cavaliers",
-   "result": "L",
-   "score": "65–74",
-   "pts": 10,
-   "reb": 8,
-   "ast": 1,
+   "vs": "prieš Princeton Tigers",
+   "result": "W",
+   "score": "97–87",
+   "pts": 23,
+   "reb": 11,
+   "ast": 3,
    "stl": 1,
-   "blk": 1,
-   "min": 37,
-   "fg": "4/7",
-   "line": "10 tšk. · 8 atk. · 1 perd.",
-   "tag": "",
+   "blk": 2,
+   "min": 38,
+   "fg": "6/9",
+   "line": "23 tšk. · 11 atk. · 3 perd.",
+   "tag": "DOUBLE-DOUBLE",
    "date": "2026-12-29",
    "date_lt": "gruodžio 29 d.",
-   "photo": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5245624.png",
-   "url": "https://andriuspanama.github.io/lt-ncaa-tracker/players/liutauras-lelevicius.html"
+   "photo": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5313030.png",
+   "url": "https://andriuspanama.github.io/lt-ncaa-tracker/players/mantas-juzenas.html"
   },
   {
-   "id": "ernas-valauskas",
-   "name": "Ernas Valauskas",
-   "team": "Dartmouth Big Green",
-   "opponent": "Stonehill Skyhawks",
+   "id": "dovydas-butka",
+   "name": "Dovydas Butka",
+   "team": "Boise State",
+   "opponent": "Lamar Cardinals",
    "home": true,
-   "vs": "prieš Stonehill Skyhawks",
-   "result": "L",
-   "score": "47–55",
-   "pts": 6,
+   "vs": "prieš Lamar Cardinals",
+   "result": "W",
+   "score": "118–106",
+   "pts": 25,
    "reb": 12,
-   "ast": 2,
+   "ast": 1,
    "stl": 1,
    "blk": 0,
-   "min": 23,
-   "fg": "2/9",
-   "line": "6 tšk. · 12 atk. · 2 perd.",
-   "tag": "",
+   "min": 33,
+   "fg": "9/12",
+   "line": "25 tšk. · 12 atk. · 1 perd.",
+   "tag": "DOUBLE-DOUBLE",
    "date": "2026-12-29",
    "date_lt": "gruodžio 29 d.",
-   "photo": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5460683.png",
-   "url": "https://andriuspanama.github.io/lt-ncaa-tracker/players/ernas-valauskas.html"
+   "photo": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5240935.png",
+   "url": "https://andriuspanama.github.io/lt-ncaa-tracker/players/dovydas-butka.html"
   },
   {
-   "id": "kris-keinys",
-   "name": "Kris Keinys",
-   "team": "Houston Christian Huskies",
-   "opponent": "Oklahoma State Cowboys",
-   "home": false,
-   "vs": "@ Oklahoma State Cowboys",
-   "result": "L",
-   "score": "52–87",
-   "pts": 5,
-   "reb": 4,
-   "ast": 1,
+   "id": "matas-vokietaitis",
+   "name": "Matas Vokietaitis",
+   "team": "Texas",
+   "opponent": "East Texas A&M Lions",
+   "home": true,
+   "vs": "prieš East Texas A&M Lions",
+   "result": "W",
+   "score": "97–66",
+   "pts": 22,
+   "reb": 11,
+   "ast": 2,
    "stl": 0,
-   "blk": 0,
-   "min": 21,
-   "fg": "2/3",
-   "line": "5 tšk. · 4 atk. · 1 perd.",
-   "tag": "",
+   "blk": 1,
+   "min": 27,
+   "fg": "7/8",
+   "line": "22 tšk. · 11 atk. · 2 perd.",
+   "tag": "DOUBLE-DOUBLE",
    "date": "2026-12-29",
    "date_lt": "gruodžio 29 d.",
-   "photo": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5174796.png",
-   "url": "https://andriuspanama.github.io/lt-ncaa-tracker/players/kris-keinys.html"
+   "photo": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5239838.png",
+   "url": "https://andriuspanama.github.io/lt-ncaa-tracker/players/matas-vokietaitis.html"
   }
  ],
  "games": [
+  {
+   "team": "Saint Mary's",
+   "opp": "Princeton",
+   "home": true,
+   "result": "W",
+   "score": "97–87",
+   "players": [
+    "M. Juzėnas 23/11/3"
+   ]
+  },
+  {
+   "team": "Boise State",
+   "opp": "Lamar",
+   "home": true,
+   "result": "W",
+   "score": "118–106",
+   "players": [
+    "D. Butka 25/12/1"
+   ]
+  },
+  {
+   "team": "Texas",
+   "opp": "East Texas A&M",
+   "home": true,
+   "result": "W",
+   "score": "97–66",
+   "players": [
+    "M. Vokietaitis 22/11/2",
+    "M. Laurenčikas 0/0/0"
+   ]
+  },
+  {
+   "team": "Arizona State",
+   "opp": "Southern Illinois",
+   "home": true,
+   "result": "W",
+   "score": "92–71",
+   "players": [
+    "P. Murauskas 20/12/4",
+    "J. Rudaitis 0/1/1"
+   ]
+  },
   {
    "team": "Clemson",
    "opp": "Virginia",
@@ -102,6 +144,16 @@
    "score": "65–74",
    "players": [
     "L. Lelevičius 10/8/1"
+   ]
+  },
+  {
+   "team": "Iowa State",
+   "opp": "New Hampshire",
+   "home": true,
+   "result": "W",
+   "score": "97–41",
+   "players": [
+    "D. Pleta 4/7/2"
    ]
   },
   {
@@ -115,6 +167,17 @@
    ]
   },
   {
+   "team": "South Dakota",
+   "opp": "Iowa",
+   "home": false,
+   "result": "L",
+   "score": "45–72",
+   "players": [
+    "V. Buzelis 10/3/0",
+    "K. Kublickas 4/2/5"
+   ]
+  },
+  {
    "team": "Houston Christian",
    "opp": "Oklahoma State",
    "home": false,
@@ -123,18 +186,59 @@
    "players": [
     "K. Keinys 5/4/1"
    ]
+  },
+  {
+   "team": "South Carolina",
+   "opp": "South Carolina State",
+   "home": true,
+   "result": "W",
+   "score": "99–63",
+   "players": [
+    "A. Bieliauskas 6/5/2"
+   ]
+  },
+  {
+   "team": "Stephen F. Austin",
+   "opp": "Northwestern State",
+   "home": true,
+   "result": "L",
+   "score": "73–74",
+   "players": [
+    "G. Alisas 2/1/0"
+   ]
+  },
+  {
+   "team": "UMBC",
+   "opp": "Coppin State",
+   "home": true,
+   "result": "L",
+   "score": "63–75",
+   "players": [
+    "R. Ciunys 1/7/0"
+   ]
+  },
+  {
+   "team": "Quinnipiac",
+   "opp": "Rider",
+   "home": false,
+   "result": "W",
+   "score": "70–61",
+   "players": [
+    "N. Cholevinskas 0/1/0"
+   ]
+  },
+  {
+   "team": "Florida",
+   "opp": "Long Island University",
+   "home": true,
+   "result": "W",
+   "score": "77–48",
+   "players": [
+    "A. Butajevas 0/3/0"
+   ]
   }
  ],
  "upcoming": [
-  {
-   "team": "Saint Mary's",
-   "opp": "Princeton",
-   "home": true,
-   "when": "gruod. 30 d. 05:00",
-   "players": [
-    "M. Juzėnas"
-   ]
-  },
   {
    "team": "California",
    "opp": "North Carolina",
@@ -154,8 +258,17 @@
    "players": [
     "P. Padegimas"
    ]
+  },
+  {
+   "team": "Northern Illinois",
+   "opp": "Youngstown State",
+   "home": false,
+   "when": "gruod. 31 d. 01:00",
+   "players": [
+    "M. Ivanauskas"
+   ]
   }
  ],
- "color": "f56600",
+ "color": "d80024",
  "site": "https://andriuspanama.github.io/lt-ncaa-tracker/index.html"
 }
