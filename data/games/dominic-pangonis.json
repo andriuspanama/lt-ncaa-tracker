@@ -152,5 +152,27 @@
   "tpa": 4,
   "ftm": 0,
   "fta": 4
+ },
+ {
+  "event_id": "401919218",
+  "date": "2026-12-30",
+  "opponent": "Cleveland State Vikings",
+  "home": false,
+  "result": "W",
+  "score": "100-66",
+  "min": 23,
+  "pts": 11,
+  "reb": 3,
+  "ast": 2,
+  "stl": 1,
+  "blk": 0,
+  "to": 0,
+  "pf": 0,
+  "fgm": 3,
+  "fga": 9,
+  "tpm": 1,
+  "tpa": 4,
+  "ftm": 4,
+  "fta": 4
  }
 ]

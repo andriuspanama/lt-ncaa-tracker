@@ -284,5 +284,27 @@
   "tpa": 2,
   "ftm": 2,
   "fta": 2
+ },
+ {
+  "event_id": "401919217",
+  "date": "2026-12-30",
+  "opponent": "IU Indianapolis Jaguars",
+  "home": true,
+  "result": "L",
+  "score": "78-79",
+  "min": 15,
+  "pts": 6,
+  "reb": 6,
+  "ast": 0,
+  "stl": 1,
+  "blk": 0,
+  "to": 3,
+  "pf": 1,
+  "fgm": 1,
+  "fga": 2,
+  "tpm": 0,
+  "tpa": 0,
+  "ftm": 4,
+  "fta": 4
  }
 ]

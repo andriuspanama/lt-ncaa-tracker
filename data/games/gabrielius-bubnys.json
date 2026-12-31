@@ -284,5 +284,27 @@
   "tpa": 6,
   "ftm": 3,
   "fta": 3
+ },
+ {
+  "event_id": "401911577",
+  "date": "2026-12-30",
+  "opponent": "Morehead State Eagles",
+  "home": true,
+  "result": "W",
+  "score": "84-67",
+  "min": 16,
+  "pts": 0,
+  "reb": 2,
+  "ast": 1,
+  "stl": 0,
+  "blk": 0,
+  "to": 1,
+  "pf": 3,
+  "fgm": 0,
+  "fga": 3,
+  "tpm": 0,
+  "tpa": 1,
+  "ftm": 0,
+  "fta": 0
  }
 ]

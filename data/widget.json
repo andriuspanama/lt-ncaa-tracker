@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T01:09+00:00",
+ "updated": "2026-12-31T04:57+00:00",
  "title": "Vakaro žaidėjas",
  "id": "dominykas-daubaris",
  "name": "Dominykas Daubaris",
@@ -47,27 +47,50 @@
    "url": "https://andriuspanama.github.io/lt-ncaa-tracker/players/dominykas-daubaris.html"
   },
   {
-   "id": "nojus-indrusaitis",
-   "name": "Nojus Indrušaitis",
-   "team": "California",
-   "opponent": "North Carolina Tar Heels",
+   "id": "dominic-pangonis",
+   "name": "Dominic Pangonis",
+   "team": "Wright State Raiders",
+   "opponent": "Cleveland State Vikings",
    "home": false,
-   "vs": "@ North Carolina Tar Heels",
-   "result": "L",
-   "score": "62–79",
-   "pts": 10,
+   "vs": "@ Cleveland State Vikings",
+   "result": "W",
+   "score": "100–66",
+   "pts": 11,
    "reb": 3,
-   "ast": 0,
+   "ast": 2,
    "stl": 1,
-   "blk": 1,
-   "min": 28,
-   "fg": "2/16",
-   "line": "10 tšk. · 3 atk. · 0 perd.",
+   "blk": 0,
+   "min": 23,
+   "fg": "3/9",
+   "line": "11 tšk. · 3 atk. · 2 perd.",
    "tag": "",
    "date": "2026-12-30",
    "date_lt": "gruodžio 30 d.",
-   "photo": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5101664.png",
-   "url": "https://andriuspanama.github.io/lt-ncaa-tracker/players/nojus-indrusaitis.html"
+   "photo": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5243109.png",
+   "url": "https://andriuspanama.github.io/lt-ncaa-tracker/players/dominic-pangonis.html"
+  },
+  {
+   "id": "nedas-raupelis",
+   "name": "Nedas Raupelis",
+   "team": "Rhode Island",
+   "opponent": "Saint Joseph's Hawks",
+   "home": false,
+   "vs": "@ Saint Joseph's Hawks",
+   "result": "L",
+   "score": "62–75",
+   "pts": 6,
+   "reb": 3,
+   "ast": 2,
+   "stl": 1,
+   "blk": 0,
+   "min": 20,
+   "fg": "2/2",
+   "line": "6 tšk. · 3 atk. · 2 perd.",
+   "tag": "",
+   "date": "2026-12-30",
+   "date_lt": "gruodžio 30 d.",
+   "photo": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5458225.png",
+   "url": "https://andriuspanama.github.io/lt-ncaa-tracker/players/nedas-raupelis.html"
   }
  ],
  "games": [
@@ -81,30 +104,73 @@
     "D. Daubaris 15/5/0",
     "N. Indrušaitis 10/3/0"
    ]
-  }
- ],
- "upcoming": [
+  },
   {
-   "team": "Kansas City",
-   "opp": "Lincoln (MO) Blue Tigers",
-   "home": true,
-   "when": "gruod. 31 d. 03:30",
+   "team": "Wright State",
+   "opp": "Cleveland State",
+   "home": false,
+   "result": "W",
+   "score": "100–66",
    "players": [
-    "D. Jencius"
+    "D. Pangonis 11/3/2"
+   ]
+  },
+  {
+   "team": "Rhode Island",
+   "opp": "Saint Joseph's",
+   "home": false,
+   "result": "L",
+   "score": "62–75",
+   "players": [
+    "N. Raupelis 6/3/2",
+    "M. Deniušas 5/5/0"
    ]
   },
   {
    "team": "UT Martin",
    "opp": "Morehead State",
    "home": true,
-   "when": "gruod. 31 d. 04:00",
+   "result": "W",
+   "score": "84–67",
    "players": [
-    "A. Bancevičius",
-    "G. Bubnys",
-    "N. Stuknys",
-    "A. Vilkas"
+    "A. Bancevičius 4/3/0",
+    "A. Vilkas 5/8/0",
+    "N. Stuknys 4/0/2",
+    "G. Bubnys 0/2/1"
    ]
   },
+  {
+   "team": "Northern Kentucky",
+   "opp": "IU Indianapolis",
+   "home": true,
+   "result": "L",
+   "score": "78–79",
+   "players": [
+    "G. Jokubauskas 6/6/0"
+   ]
+  },
+  {
+   "team": "Northern Illinois",
+   "opp": "Youngstown State",
+   "home": false,
+   "result": "W",
+   "score": "77–74",
+   "players": [
+    "M. Ivanauskas 4/1/0"
+   ]
+  },
+  {
+   "team": "VMI",
+   "opp": "Furman",
+   "home": true,
+   "result": "L",
+   "score": "78–83",
+   "players": [
+    "P. Narvilas 4/2/0"
+   ]
+  }
+ ],
+ "upcoming": [
   {
    "team": "Georgia State",
    "opp": "Southern Miss",
@@ -112,6 +178,24 @@
    "when": "gruod. 31 d. 20:00",
    "players": [
     "J. Sirtautas"
+   ]
+  },
+  {
+   "team": "Campbell",
+   "opp": "UNC Wilmington",
+   "home": false,
+   "when": "gruod. 31 d. 21:00",
+   "players": [
+    "E. Butkus"
+   ]
+  },
+  {
+   "team": "Lipscomb",
+   "opp": "West Georgia",
+   "home": true,
+   "when": "gruod. 31 d. 22:00",
+   "players": [
+    "T. Sargiūnas"
    ]
   }
  ],

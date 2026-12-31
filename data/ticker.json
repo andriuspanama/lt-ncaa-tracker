@@ -98,6 +98,22 @@
    "gs": 12.1
   },
   {
+   "id": "dominic-pangonis",
+   "name": "Dominic Pangonis",
+   "team": "Wright State Raiders",
+   "date": "2026-12-30",
+   "opp": "Cleveland State Vikings",
+   "home": false,
+   "res": "W",
+   "score": "100-66",
+   "pts": 11,
+   "reb": 3,
+   "ast": 2,
+   "stl": 1,
+   "blk": 0,
+   "gs": 9.8
+  },
+  {
    "id": "dominykas-pleta",
    "name": "Dominykas Pleta",
    "team": "Iowa State",
@@ -114,6 +130,22 @@
    "gs": 8.9
   },
   {
+   "id": "nedas-raupelis",
+   "name": "Nedas Raupelis",
+   "team": "Rhode Island",
+   "date": "2026-12-30",
+   "opp": "Saint Joseph's Hawks",
+   "home": false,
+   "res": "L",
+   "score": "62-75",
+   "pts": 6,
+   "reb": 3,
+   "ast": 2,
+   "stl": 1,
+   "blk": 0,
+   "gs": 7.9
+  },
+  {
    "id": "ernas-valauskas",
    "name": "Ernas Valauskas",
    "team": "Dartmouth Big Green",
@@ -128,38 +160,6 @@
    "stl": 1,
    "blk": 0,
    "gs": 7.5
-  },
-  {
-   "id": "vince-buzelis",
-   "name": "Vince Buzelis",
-   "team": "South Dakota",
-   "date": "2026-12-29",
-   "opp": "Iowa Hawkeyes",
-   "home": false,
-   "res": "L",
-   "score": "45-72",
-   "pts": 10,
-   "reb": 3,
-   "ast": 0,
-   "stl": 1,
-   "blk": 0,
-   "gs": 5.7
-  },
-  {
-   "id": "kris-keinys",
-   "name": "Kris Keinys",
-   "team": "Houston Christian Huskies",
-   "date": "2026-12-29",
-   "opp": "Oklahoma State Cowboys",
-   "home": false,
-   "res": "L",
-   "score": "52-87",
-   "pts": 5,
-   "reb": 4,
-   "ast": 1,
-   "stl": 0,
-   "blk": 0,
-   "gs": 5.2
   }
  ]
 }
