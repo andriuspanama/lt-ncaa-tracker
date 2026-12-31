@@ -5868,7 +5868,7 @@
   "team": "Northern Kentucky",
   "opponent": "IU Indianapolis Jaguars",
   "home": true,
-  "state": "pre",
+  "state": "in",
   "for": null,
   "against": null,
   "opp_rank": null
@@ -5879,7 +5879,7 @@
   "team": "Rhode Island",
   "opponent": "Saint Joseph's Hawks",
   "home": false,
-  "state": "pre",
+  "state": "in",
   "for": null,
   "against": null,
   "opp_rank": null
@@ -5890,9 +5890,9 @@
   "team": "Wright State Raiders",
   "opponent": "Cleveland State Vikings",
   "home": false,
-  "state": "pre",
-  "for": null,
-  "against": null,
+  "state": "in",
+  "for": "55",
+  "against": "39",
   "opp_rank": null
  },
  {

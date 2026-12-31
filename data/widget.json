@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T23:34+00:00",
+ "updated": "2026-12-31T01:09+00:00",
  "title": "Vakaro žaidėjas",
  "id": "dominykas-daubaris",
  "name": "Dominykas Daubaris",
@@ -85,31 +85,33 @@
  ],
  "upcoming": [
   {
-   "team": "Northern Kentucky",
-   "opp": "IU Indianapolis",
+   "team": "Kansas City",
+   "opp": "Lincoln (MO) Blue Tigers",
    "home": true,
-   "when": "gruod. 31 d. 02:00",
+   "when": "gruod. 31 d. 03:30",
    "players": [
-    "G. Jokubauskas"
+    "D. Jencius"
    ]
   },
   {
-   "team": "Rhode Island",
-   "opp": "Saint Joseph's",
-   "home": false,
-   "when": "gruod. 31 d. 02:00",
+   "team": "UT Martin",
+   "opp": "Morehead State",
+   "home": true,
+   "when": "gruod. 31 d. 04:00",
    "players": [
-    "N. Raupelis",
-    "M. Deniušas"
+    "A. Bancevičius",
+    "G. Bubnys",
+    "N. Stuknys",
+    "A. Vilkas"
    ]
   },
   {
-   "team": "Wright State",
-   "opp": "Cleveland State",
-   "home": false,
-   "when": "gruod. 31 d. 02:00",
+   "team": "Georgia State",
+   "opp": "Southern Miss",
+   "home": true,
+   "when": "gruod. 31 d. 20:00",
    "players": [
-    "D. Pangonis"
+    "J. Sirtautas"
    ]
   }
  ],
