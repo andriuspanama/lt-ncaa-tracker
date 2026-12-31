@@ -5923,9 +5923,9 @@
   "team": "Georgia State",
   "opponent": "Southern Miss Golden Eagles",
   "home": true,
-  "state": "pre",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "82",
+  "against": "64",
   "opp_rank": null
  },
  {
@@ -5934,9 +5934,9 @@
   "team": "Campbell",
   "opponent": "UNC Wilmington Seahawks",
   "home": false,
-  "state": "pre",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "78",
+  "against": "85",
   "opp_rank": null
  },
  {
@@ -5945,9 +5945,9 @@
   "team": "Lipscomb",
   "opponent": "West Georgia Wolves",
   "home": true,
-  "state": "pre",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "83",
+  "against": "74",
   "opp_rank": null
  },
  {
@@ -5956,9 +5956,9 @@
   "team": "UT Arlington",
   "opponent": "Jacksonville Dolphins",
   "home": true,
-  "state": "pre",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "65",
+  "against": "76",
   "opp_rank": null
  },
  {
@@ -5967,9 +5967,9 @@
   "team": "FIU",
   "opponent": "New Mexico State Aggies",
   "home": false,
-  "state": "pre",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "82",
+  "against": "71",
   "opp_rank": null
  },
  {
@@ -5978,9 +5978,9 @@
   "team": "Portland State",
   "opponent": "Montana State Bobcats",
   "home": false,
-  "state": "pre",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "74",
+  "against": "79",
   "opp_rank": null
  },
  {
@@ -5989,9 +5989,9 @@
   "team": "Utah Valley",
   "opponent": "Cal State Bakersfield Roadrunners",
   "home": true,
-  "state": "pre",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "77",
+  "against": "64",
   "opp_rank": null
  },
  {

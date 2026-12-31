@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-31",
- "newest": "2026-12-30",
+ "newest": "2026-12-31",
  "players": {
   "motiejus-krivas": {
    "gp": 14,
@@ -1360,7 +1360,7 @@
    "new": []
   },
   "gantas-krizanauskas": {
-   "gp": 7,
+   "gp": 8,
    "records": {
     "pts": {
      "v": 13,
@@ -1492,7 +1492,7 @@
    "new": []
   },
   "kajus-mikalauskas": {
-   "gp": 6,
+   "gp": 7,
    "records": {
     "pts": {
      "v": 8,
@@ -1503,9 +1503,9 @@
     },
     "reb": {
      "v": 3,
-     "date": "2026-12-21",
-     "eid": "401929363",
-     "opp": "Arlington Baptist Patriots",
+     "date": "2026-12-31",
+     "eid": "401920885",
+     "opp": "Jacksonville Dolphins",
      "home": true
     },
     "ast": {
@@ -1665,7 +1665,7 @@
    "new": []
   },
   "titas-sargiunas": {
-   "gp": 16,
+   "gp": 17,
    "records": {
     "pts": {
      "v": 20,

@@ -350,5 +350,27 @@
   "tpa": 6,
   "ftm": 6,
   "fta": 6
+ },
+ {
+  "event_id": "401917911",
+  "date": "2026-12-31",
+  "opponent": "West Georgia Wolves",
+  "home": true,
+  "result": "W",
+  "score": "83-74",
+  "min": 27,
+  "pts": 6,
+  "reb": 5,
+  "ast": 1,
+  "stl": 1,
+  "blk": 0,
+  "to": 0,
+  "pf": 4,
+  "fgm": 1,
+  "fga": 4,
+  "tpm": 1,
+  "tpa": 2,
+  "ftm": 3,
+  "fta": 4
  }
 ]

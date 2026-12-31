@@ -130,5 +130,27 @@
   "tpa": 6,
   "ftm": 2,
   "fta": 2
+ },
+ {
+  "event_id": "401920885",
+  "date": "2026-12-31",
+  "opponent": "Jacksonville Dolphins",
+  "home": true,
+  "result": "L",
+  "score": "65-76",
+  "min": 14,
+  "pts": 0,
+  "reb": 3,
+  "ast": 1,
+  "stl": 0,
+  "blk": 0,
+  "to": 0,
+  "pf": 0,
+  "fgm": 0,
+  "fga": 0,
+  "tpm": 0,
+  "tpa": 0,
+  "ftm": 0,
+  "fta": 0
  }
 ]

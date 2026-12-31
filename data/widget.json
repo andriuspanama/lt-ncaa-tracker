@@ -1,204 +1,159 @@
 {
- "updated": "2026-12-31T17:59+00:00",
+ "updated": "2026-12-31T23:48+00:00",
  "title": "Vakaro žaidėjas",
- "id": "dominykas-daubaris",
- "name": "Dominykas Daubaris",
- "team": "California",
- "opponent": "North Carolina Tar Heels",
- "home": false,
- "vs": "@ North Carolina Tar Heels",
- "result": "L",
- "score": "62–79",
- "pts": 15,
+ "id": "titas-sargiunas",
+ "name": "Titas Sargiūnas",
+ "team": "Lipscomb",
+ "opponent": "West Georgia Wolves",
+ "home": true,
+ "vs": "prieš West Georgia Wolves",
+ "result": "W",
+ "score": "83–74",
+ "pts": 6,
  "reb": 5,
- "ast": 0,
- "stl": 0,
- "blk": 2,
- "min": 22,
- "fg": "6/9",
- "line": "15 tšk. · 5 atk. · 0 perd.",
+ "ast": 1,
+ "stl": 1,
+ "blk": 0,
+ "min": 27,
+ "fg": "1/4",
+ "line": "6 tšk. · 5 atk. · 1 perd.",
  "tag": "",
- "date": "2026-12-30",
- "date_lt": "gruodžio 30 d.",
- "photo": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5351299.png",
- "url": "https://andriuspanama.github.io/lt-ncaa-tracker/players/dominykas-daubaris.html",
+ "date": "2026-12-31",
+ "date_lt": "gruodžio 31 d.",
+ "photo": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5175660.png",
+ "url": "https://andriuspanama.github.io/lt-ncaa-tracker/players/titas-sargiunas.html",
  "top3": [
   {
-   "id": "dominykas-daubaris",
-   "name": "Dominykas Daubaris",
-   "team": "California",
-   "opponent": "North Carolina Tar Heels",
-   "home": false,
-   "vs": "@ North Carolina Tar Heels",
-   "result": "L",
-   "score": "62–79",
-   "pts": 15,
+   "id": "titas-sargiunas",
+   "name": "Titas Sargiūnas",
+   "team": "Lipscomb",
+   "opponent": "West Georgia Wolves",
+   "home": true,
+   "vs": "prieš West Georgia Wolves",
+   "result": "W",
+   "score": "83–74",
+   "pts": 6,
    "reb": 5,
+   "ast": 1,
+   "stl": 1,
+   "blk": 0,
+   "min": 27,
+   "fg": "1/4",
+   "line": "6 tšk. · 5 atk. · 1 perd.",
+   "tag": "",
+   "date": "2026-12-31",
+   "date_lt": "gruodžio 31 d.",
+   "photo": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5175660.png",
+   "url": "https://andriuspanama.github.io/lt-ncaa-tracker/players/titas-sargiunas.html"
+  },
+  {
+   "id": "kajus-mikalauskas",
+   "name": "Kajus Mikalauskas",
+   "team": "UT Arlington",
+   "opponent": "Jacksonville Dolphins",
+   "home": true,
+   "vs": "prieš Jacksonville Dolphins",
+   "result": "L",
+   "score": "65–76",
+   "pts": 0,
+   "reb": 3,
+   "ast": 1,
+   "stl": 0,
+   "blk": 0,
+   "min": 14,
+   "fg": "0/0",
+   "line": "0 tšk. · 3 atk. · 1 perd.",
+   "tag": "",
+   "date": "2026-12-31",
+   "date_lt": "gruodžio 31 d.",
+   "photo": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5460834.png",
+   "url": "https://andriuspanama.github.io/lt-ncaa-tracker/players/kajus-mikalauskas.html"
+  },
+  {
+   "id": "gantas-krizanauskas",
+   "name": "Gantas Križanauskas",
+   "team": "Portland State",
+   "opponent": "Montana State Bobcats",
+   "home": false,
+   "vs": "@ Montana State Bobcats",
+   "result": "L",
+   "score": "74–79",
+   "pts": 0,
+   "reb": 1,
    "ast": 0,
    "stl": 0,
-   "blk": 2,
-   "min": 22,
-   "fg": "6/9",
-   "line": "15 tšk. · 5 atk. · 0 perd.",
-   "tag": "",
-   "date": "2026-12-30",
-   "date_lt": "gruodžio 30 d.",
-   "photo": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5351299.png",
-   "url": "https://andriuspanama.github.io/lt-ncaa-tracker/players/dominykas-daubaris.html"
-  },
-  {
-   "id": "dominic-pangonis",
-   "name": "Dominic Pangonis",
-   "team": "Wright State Raiders",
-   "opponent": "Cleveland State Vikings",
-   "home": false,
-   "vs": "@ Cleveland State Vikings",
-   "result": "W",
-   "score": "100–66",
-   "pts": 11,
-   "reb": 3,
-   "ast": 2,
-   "stl": 1,
    "blk": 0,
-   "min": 23,
-   "fg": "3/9",
-   "line": "11 tšk. · 3 atk. · 2 perd.",
+   "min": 5,
+   "fg": "0/1",
+   "line": "0 tšk. · 1 atk. · 0 perd.",
    "tag": "",
-   "date": "2026-12-30",
-   "date_lt": "gruodžio 30 d.",
-   "photo": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5243109.png",
-   "url": "https://andriuspanama.github.io/lt-ncaa-tracker/players/dominic-pangonis.html"
-  },
-  {
-   "id": "nedas-raupelis",
-   "name": "Nedas Raupelis",
-   "team": "Rhode Island",
-   "opponent": "Saint Joseph's Hawks",
-   "home": false,
-   "vs": "@ Saint Joseph's Hawks",
-   "result": "L",
-   "score": "62–75",
-   "pts": 6,
-   "reb": 3,
-   "ast": 2,
-   "stl": 1,
-   "blk": 0,
-   "min": 20,
-   "fg": "2/2",
-   "line": "6 tšk. · 3 atk. · 2 perd.",
-   "tag": "",
-   "date": "2026-12-30",
-   "date_lt": "gruodžio 30 d.",
-   "photo": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5458225.png",
-   "url": "https://andriuspanama.github.io/lt-ncaa-tracker/players/nedas-raupelis.html"
+   "date": "2026-12-31",
+   "date_lt": "gruodžio 31 d.",
+   "photo": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5455858.png",
+   "url": "https://andriuspanama.github.io/lt-ncaa-tracker/players/gantas-krizanauskas.html"
   }
  ],
  "games": [
   {
-   "team": "California",
-   "opp": "North Carolina",
-   "home": false,
-   "result": "L",
-   "score": "62–79",
-   "players": [
-    "D. Daubaris 15/5/0",
-    "N. Indrušaitis 10/3/0"
-   ]
-  },
-  {
-   "team": "Wright State",
-   "opp": "Cleveland State",
-   "home": false,
-   "result": "W",
-   "score": "100–66",
-   "players": [
-    "D. Pangonis 11/3/2"
-   ]
-  },
-  {
-   "team": "Rhode Island",
-   "opp": "Saint Joseph's",
-   "home": false,
-   "result": "L",
-   "score": "62–75",
-   "players": [
-    "N. Raupelis 6/3/2",
-    "M. Deniušas 5/5/0"
-   ]
-  },
-  {
-   "team": "UT Martin",
-   "opp": "Morehead State",
+   "team": "Lipscomb",
+   "opp": "West Georgia",
    "home": true,
    "result": "W",
-   "score": "84–67",
+   "score": "83–74",
    "players": [
-    "A. Bancevičius 4/3/0",
-    "A. Vilkas 5/8/0",
-    "N. Stuknys 4/0/2",
-    "G. Bubnys 0/2/1"
+    "T. Sargiūnas 6/5/1"
    ]
   },
   {
-   "team": "Northern Kentucky",
-   "opp": "IU Indianapolis",
+   "team": "UT Arlington",
+   "opp": "Jacksonville",
    "home": true,
    "result": "L",
-   "score": "78–79",
+   "score": "65–76",
    "players": [
-    "G. Jokubauskas 6/6/0"
+    "K. Mikalauskas 0/3/1"
    ]
   },
   {
-   "team": "Northern Illinois",
-   "opp": "Youngstown State",
+   "team": "Portland State",
+   "opp": "Montana State",
    "home": false,
-   "result": "W",
-   "score": "77–74",
-   "players": [
-    "M. Ivanauskas 4/1/0"
-   ]
-  },
-  {
-   "team": "VMI",
-   "opp": "Furman",
-   "home": true,
    "result": "L",
-   "score": "78–83",
+   "score": "74–79",
    "players": [
-    "P. Narvilas 4/2/0"
+    "G. Križanauskas 0/1/0"
    ]
   }
  ],
  "upcoming": [
   {
-   "team": "Georgia State",
-   "opp": "Southern Miss",
+   "team": "California Baptist",
+   "opp": "UC Santa Barbara",
    "home": true,
-   "when": "gruod. 31 d. 20:00",
+   "when": "saus. 1 d. 04:00",
    "players": [
-    "J. Sirtautas"
+    "J. Stonkus"
    ]
   },
   {
-   "team": "Campbell",
-   "opp": "UNC Wilmington",
-   "home": false,
-   "when": "gruod. 31 d. 21:00",
+   "team": "Quinnipiac",
+   "opp": "Saint Peter's",
+   "home": true,
+   "when": "saus. 1 d. 21:00",
    "players": [
-    "E. Butkus"
+    "N. Cholevinskas"
    ]
   },
   {
-   "team": "Lipscomb",
-   "opp": "West Georgia",
+   "team": "Longwood",
+   "opp": "Charleston Southern",
    "home": true,
-   "when": "gruod. 31 d. 22:00",
+   "when": "saus. 2 d. 00:00",
    "players": [
-    "T. Sargiūnas"
+    "D. Kauzonas"
    ]
   }
  ],
- "color": "041e42",
+ "color": "20366C",
  "site": "https://andriuspanama.github.io/lt-ncaa-tracker/index.html"
 }
