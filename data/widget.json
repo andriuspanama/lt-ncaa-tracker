@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T23:48+00:00",
+ "updated": "2027-01-01T07:09+00:00",
  "title": "Vakaro žaidėjas",
  "id": "titas-sargiunas",
  "name": "Titas Sargiūnas",
@@ -47,6 +47,29 @@
    "url": "https://andriuspanama.github.io/lt-ncaa-tracker/players/titas-sargiunas.html"
   },
   {
+   "id": "justas-stonkus",
+   "name": "Justas Stonkus",
+   "team": "California Baptist",
+   "opponent": "UC Santa Barbara Gauchos",
+   "home": true,
+   "vs": "prieš UC Santa Barbara Gauchos",
+   "result": "L",
+   "score": "57–64",
+   "pts": 7,
+   "reb": 2,
+   "ast": 5,
+   "stl": 0,
+   "blk": 0,
+   "min": 29,
+   "fg": "3/10",
+   "line": "7 tšk. · 2 atk. · 5 perd.",
+   "tag": "",
+   "date": "2026-12-31",
+   "date_lt": "gruodžio 31 d.",
+   "photo": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5239612.png",
+   "url": "https://andriuspanama.github.io/lt-ncaa-tracker/players/justas-stonkus.html"
+  },
+  {
    "id": "kajus-mikalauskas",
    "name": "Kajus Mikalauskas",
    "team": "UT Arlington",
@@ -68,29 +91,6 @@
    "date_lt": "gruodžio 31 d.",
    "photo": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5460834.png",
    "url": "https://andriuspanama.github.io/lt-ncaa-tracker/players/kajus-mikalauskas.html"
-  },
-  {
-   "id": "gantas-krizanauskas",
-   "name": "Gantas Križanauskas",
-   "team": "Portland State",
-   "opponent": "Montana State Bobcats",
-   "home": false,
-   "vs": "@ Montana State Bobcats",
-   "result": "L",
-   "score": "74–79",
-   "pts": 0,
-   "reb": 1,
-   "ast": 0,
-   "stl": 0,
-   "blk": 0,
-   "min": 5,
-   "fg": "0/1",
-   "line": "0 tšk. · 1 atk. · 0 perd.",
-   "tag": "",
-   "date": "2026-12-31",
-   "date_lt": "gruodžio 31 d.",
-   "photo": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5455858.png",
-   "url": "https://andriuspanama.github.io/lt-ncaa-tracker/players/gantas-krizanauskas.html"
   }
  ],
  "games": [
@@ -102,6 +102,16 @@
    "score": "83–74",
    "players": [
     "T. Sargiūnas 6/5/1"
+   ]
+  },
+  {
+   "team": "California Baptist",
+   "opp": "UC Santa Barbara",
+   "home": true,
+   "result": "L",
+   "score": "57–64",
+   "players": [
+    "J. Stonkus 7/2/5"
    ]
   },
   {
@@ -127,15 +137,6 @@
  ],
  "upcoming": [
   {
-   "team": "California Baptist",
-   "opp": "UC Santa Barbara",
-   "home": true,
-   "when": "saus. 1 d. 04:00",
-   "players": [
-    "J. Stonkus"
-   ]
-  },
-  {
    "team": "Quinnipiac",
    "opp": "Saint Peter's",
    "home": true,
@@ -151,6 +152,17 @@
    "when": "saus. 2 d. 00:00",
    "players": [
     "D. Kauzonas"
+   ]
+  },
+  {
+   "team": "Arizona",
+   "opp": "Iowa State",
+   "home": false,
+   "when": "saus. 2 d. 19:00",
+   "players": [
+    "M. Krivas",
+    "U. Jaruševičius",
+    "D. Pleta"
    ]
   }
  ],

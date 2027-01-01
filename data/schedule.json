@@ -6000,9 +6000,9 @@
   "team": "California Baptist",
   "opponent": "UC Santa Barbara Gauchos",
   "home": true,
-  "state": "pre",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "57",
+  "against": "64",
   "opp_rank": null
  },
  {

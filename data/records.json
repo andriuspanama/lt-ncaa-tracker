@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "newest": "2026-12-31",
  "players": {
   "motiejus-krivas": {
@@ -1753,7 +1753,7 @@
    "new": []
   },
   "justas-stonkus": {
-   "gp": 12,
+   "gp": 13,
    "records": {
     "pts": {
      "v": 22,
@@ -1770,11 +1770,11 @@
      "home": true
     },
     "ast": {
-     "v": 3,
-     "date": "2026-12-03",
-     "eid": "401917377",
-     "opp": "UC San Diego Tritons",
-     "home": false
+     "v": 5,
+     "date": "2026-12-31",
+     "eid": "401917389",
+     "opp": "UC Santa Barbara Gauchos",
+     "home": true
     },
     "stl": {
      "v": 3,
@@ -1796,7 +1796,15 @@
     "t3": 4,
     "s3": 1
    },
-   "new": []
+   "new": [
+    {
+     "stat": "ast",
+     "v": 5,
+     "prev": 3,
+     "date": "2026-12-31",
+     "opp": "UC Santa Barbara Gauchos"
+    }
+   ]
   },
   "nikas-stuknys": {
    "gp": 17,
