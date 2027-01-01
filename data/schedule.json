@@ -6011,9 +6011,9 @@
   "team": "Quinnipiac",
   "opponent": "Saint Peter's Peacocks",
   "home": true,
-  "state": "pre",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "61",
+  "against": "60",
   "opp_rank": null
  },
  {
@@ -6022,7 +6022,7 @@
   "team": "Longwood",
   "opponent": "Charleston Southern Buccaneers",
   "home": true,
-  "state": "pre",
+  "state": "in",
   "for": null,
   "against": null,
   "opp_rank": null

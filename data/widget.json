@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T16:50+00:00",
+ "updated": "2027-01-01T23:53+00:00",
  "title": "Vakaro žaidėjas",
  "id": "titas-sargiunas",
  "name": "Titas Sargiūnas",
@@ -137,24 +137,6 @@
  ],
  "upcoming": [
   {
-   "team": "Quinnipiac",
-   "opp": "Saint Peter's",
-   "home": true,
-   "when": "saus. 1 d. 21:00",
-   "players": [
-    "N. Cholevinskas"
-   ]
-  },
-  {
-   "team": "Longwood",
-   "opp": "Charleston Southern",
-   "home": true,
-   "when": "saus. 2 d. 00:00",
-   "players": [
-    "D. Kauzonas"
-   ]
-  },
-  {
    "team": "Arizona",
    "opp": "Iowa State",
    "home": false,
@@ -163,6 +145,24 @@
     "M. Krivas",
     "U. Jaruševičius",
     "D. Pleta"
+   ]
+  },
+  {
+   "team": "Campbell",
+   "opp": "Towson",
+   "home": true,
+   "when": "saus. 2 d. 19:00",
+   "players": [
+    "E. Butkus"
+   ]
+  },
+  {
+   "team": "Clemson",
+   "opp": "NC State",
+   "home": false,
+   "when": "saus. 2 d. 20:00",
+   "players": [
+    "L. Lelevičius"
    ]
   }
  ],
