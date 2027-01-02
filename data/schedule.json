@@ -6022,9 +6022,9 @@
   "team": "Longwood",
   "opponent": "Charleston Southern Buccaneers",
   "home": true,
-  "state": "in",
-  "for": null,
-  "against": null,
+  "state": "post",
+  "for": "71",
+  "against": "75",
   "opp_rank": null
  },
  {
@@ -9526,28 +9526,6 @@
   "opp_rank": null
  },
  {
-  "event_id": "401902377",
-  "date": "2027-02-02T05:00Z",
-  "team": "Florida Gators",
-  "opponent": "South Carolina Gamecocks",
-  "home": true,
-  "state": "pre",
-  "for": null,
-  "against": null,
-  "opp_rank": null
- },
- {
-  "event_id": "401902377",
-  "date": "2027-02-02T05:00Z",
-  "team": "South Carolina",
-  "opponent": "Florida Gators",
-  "home": false,
-  "state": "pre",
-  "for": null,
-  "against": null,
-  "opp_rank": 8
- },
- {
   "event_id": "401911127",
   "date": "2027-02-02T23:30Z",
   "team": "Buffalo",
@@ -9568,6 +9546,28 @@
   "for": null,
   "against": null,
   "opp_rank": null
+ },
+ {
+  "event_id": "401902377",
+  "date": "2027-02-03T00:00Z",
+  "team": "Florida Gators",
+  "opponent": "South Carolina Gamecocks",
+  "home": true,
+  "state": "pre",
+  "for": null,
+  "against": null,
+  "opp_rank": null
+ },
+ {
+  "event_id": "401902377",
+  "date": "2027-02-03T00:00Z",
+  "team": "South Carolina",
+  "opponent": "Florida Gators",
+  "home": false,
+  "state": "pre",
+  "for": null,
+  "against": null,
+  "opp_rank": 8
  },
  {
   "event_id": "401911125",
@@ -9867,17 +9867,6 @@
   "opp_rank": null
  },
  {
-  "event_id": "401922710",
-  "date": "2027-02-06T05:00Z",
-  "team": "Arizona Wildcats",
-  "opponent": "Houston Cougars",
-  "home": true,
-  "state": "pre",
-  "for": null,
-  "against": null,
-  "opp_rank": 3
- },
- {
   "event_id": "401918182",
   "date": "2027-02-06T17:00Z",
   "team": "California",
@@ -9986,6 +9975,17 @@
   "for": null,
   "against": null,
   "opp_rank": null
+ },
+ {
+  "event_id": "401922710",
+  "date": "2027-02-06T21:00Z",
+  "team": "Arizona Wildcats",
+  "opponent": "Houston Cougars",
+  "home": true,
+  "state": "pre",
+  "for": null,
+  "against": null,
+  "opp_rank": 3
  },
  {
   "event_id": "401911895",
@@ -11330,6 +11330,17 @@
   "opp_rank": null
  },
  {
+  "event_id": "401905445",
+  "date": "2027-02-19T23:00Z",
+  "team": "Lipscomb",
+  "opponent": "Bellarmine Knights",
+  "home": false,
+  "state": "pre",
+  "for": null,
+  "against": null,
+  "opp_rank": null
+ },
+ {
   "event_id": "401922734",
   "date": "2027-02-20T03:00Z",
   "team": "Arizona State Sun Devils",
@@ -11350,17 +11361,6 @@
   "for": null,
   "against": null,
   "opp_rank": null
- },
- {
-  "event_id": "401922736",
-  "date": "2027-02-20T05:00Z",
-  "team": "Arizona Wildcats",
-  "opponent": "Kansas Jayhawks",
-  "home": true,
-  "state": "pre",
-  "for": null,
-  "against": null,
-  "opp_rank": 12
  },
  {
   "event_id": "401918213",
@@ -11440,6 +11440,17 @@
   "opp_rank": null
  },
  {
+  "event_id": "401911916",
+  "date": "2027-02-20T19:00Z",
+  "team": "Mercer",
+  "opponent": "Chattanooga Mocs",
+  "home": true,
+  "state": "pre",
+  "for": null,
+  "against": null,
+  "opp_rank": null
+ },
+ {
   "event_id": "401927307",
   "date": "2027-02-20T19:00Z",
   "team": "Rhode Island",
@@ -11484,17 +11495,6 @@
   "opp_rank": null
  },
  {
-  "event_id": "401911916",
-  "date": "2027-02-20T20:00Z",
-  "team": "Mercer",
-  "opponent": "Chattanooga Mocs",
-  "home": true,
-  "state": "pre",
-  "for": null,
-  "against": null,
-  "opp_rank": null
- },
- {
   "event_id": "401905864",
   "date": "2027-02-20T20:00Z",
   "team": "UT Arlington",
@@ -11515,6 +11515,17 @@
   "for": null,
   "against": null,
   "opp_rank": 19
+ },
+ {
+  "event_id": "401922736",
+  "date": "2027-02-20T21:00Z",
+  "team": "Arizona Wildcats",
+  "opponent": "Kansas Jayhawks",
+  "home": true,
+  "state": "pre",
+  "for": null,
+  "against": null,
+  "opp_rank": 12
  },
  {
   "event_id": "401925076",
@@ -11566,17 +11577,6 @@
   "team": "Boise State",
   "opponent": "Texas State Bobcats",
   "home": true,
-  "state": "pre",
-  "for": null,
-  "against": null,
-  "opp_rank": null
- },
- {
-  "event_id": "401905445",
-  "date": "2027-02-21T00:00Z",
-  "team": "Lipscomb",
-  "opponent": "Bellarmine Knights",
-  "home": false,
   "state": "pre",
   "for": null,
   "against": null,
@@ -11979,17 +11979,6 @@
   "opp_rank": null
  },
  {
-  "event_id": "401927813",
-  "date": "2027-02-25T05:00Z",
-  "team": "Boise State",
-  "opponent": "Washington State Cougars",
-  "home": false,
-  "state": "pre",
-  "for": null,
-  "against": null,
-  "opp_rank": null
- },
- {
   "event_id": "401905315",
   "date": "2027-02-26T00:00Z",
   "team": "Campbell",
@@ -12050,6 +12039,17 @@
   "team": "South Dakota",
   "opponent": "St. Thomas Tommies",
   "home": true,
+  "state": "pre",
+  "for": null,
+  "against": null,
+  "opp_rank": null
+ },
+ {
+  "event_id": "401927813",
+  "date": "2027-02-26T02:00Z",
+  "team": "Boise State",
+  "opponent": "Washington State Cougars",
+  "home": false,
   "state": "pre",
   "for": null,
   "against": null,
@@ -12120,17 +12120,6 @@
   "for": null,
   "against": null,
   "opp_rank": null
- },
- {
-  "event_id": "401902430",
-  "date": "2027-02-27T05:00Z",
-  "team": "Texas",
-  "opponent": "Tennessee Volunteers",
-  "home": true,
-  "state": "pre",
-  "for": null,
-  "against": null,
-  "opp_rank": 24
  },
  {
   "event_id": "401922751",
@@ -12408,6 +12397,17 @@
   "opp_rank": null
  },
  {
+  "event_id": "401902430",
+  "date": "2027-02-27T23:30Z",
+  "team": "Texas",
+  "opponent": "Tennessee Volunteers",
+  "home": true,
+  "state": "pre",
+  "for": null,
+  "against": null,
+  "opp_rank": 24
+ },
+ {
   "event_id": "401924905",
   "date": "2027-02-28T00:00Z",
   "team": "New Mexico",
@@ -12453,7 +12453,7 @@
  },
  {
   "event_id": "401917667",
-  "date": "2027-02-28T03:00Z",
+  "date": "2027-02-28T03:30Z",
   "team": "Saint Mary's",
   "opponent": "Santa Clara Broncos",
   "home": false,
